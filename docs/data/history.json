@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-08-31",
-    "totalInvested": 14302,
-    "totalCurrentValue": 20249.32,
-    "totalPnL": 5947.32,
-    "stocks": [
-      {
-        "ticker": "PYPL",
-        "price": 53.23,
-        "pnlPct": -75.12616822429908
-      },
-      {
-        "ticker": "SNDK",
-        "price": 1533.79,
-        "pnlPct": 72.52980877390326
-      },
-      {
-        "ticker": "BP",
-        "price": 42.475,
-        "pnlPct": -5.862145390070913
-      },
-      {
-        "ticker": "REPX",
-        "price": 38.43,
-        "pnlPct": 11.133603238866401
-      },
-      {
-        "ticker": "MU",
-        "price": 940.8,
-        "pnlPct": 110.46979865771812
-      }
-    ]
-  },
-  {
     "date": "2026-09-01",
     "totalInvested": 14302,
     "totalCurrentValue": 20615.11,
@@ -2966,6 +2933,39 @@
         "ticker": "MU",
         "price": 646.95,
         "pnlPct": 44.731543624161084
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "totalInvested": 14302,
+    "totalCurrentValue": 10794.4481,
+    "totalPnL": -3507.5519000000004,
+    "stocks": [
+      {
+        "ticker": "PYPL",
+        "price": 59.1999,
+        "pnlPct": -72.3364953271028
+      },
+      {
+        "ticker": "SNDK",
+        "price": 90.0399,
+        "pnlPct": -89.87177727784027
+      },
+      {
+        "ticker": "BP",
+        "price": 43.67,
+        "pnlPct": -3.213652482269494
+      },
+      {
+        "ticker": "REPX",
+        "price": 41.005,
+        "pnlPct": 18.58010410641991
+      },
+      {
+        "ticker": "MU",
+        "price": 697.52,
+        "pnlPct": 56.044742729306485
       }
     ]
   }
