@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 48.37167217512126,
+  "cash": 49.996824916014475,
   "positions": [
     {
       "symbol": "SMCI",
       "shares": 39.72669508253328,
       "avgCost": 28.5709,
-      "currentPrice": 23.755,
+      "currentPrice": 23.78,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 23.76
@@ -16,7 +16,7 @@
       "symbol": "PR",
       "shares": 41.16710335700052,
       "avgCost": 21.1084,
-      "currentPrice": 21.88,
+      "currentPrice": 21.82,
       "type": "stock",
       "boughtAt": "2026-11-24",
       "previousClose": 21.54
@@ -25,112 +25,55 @@
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 62.445,
+      "currentPrice": 62.22,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 61.67
     },
     {
-      "symbol": "SCHD",
-      "shares": 26.281979498904406,
-      "avgCost": 35.295,
-      "currentPrice": 35.565,
-      "type": "etf",
-      "boughtAt": "2026-11-25",
-      "previousClose": 35.67
-    },
-    {
-      "symbol": "AXTI",
-      "shares": 25.125831703865657,
-      "avgCost": 35.22,
-      "currentPrice": 38.18,
-      "type": "stock",
-      "boughtAt": "2026-11-27",
-      "previousClose": 36.37
-    },
-    {
       "symbol": "VG",
       "shares": 73.46880802076782,
       "avgCost": 12.045,
-      "currentPrice": 12.235,
+      "currentPrice": 12.28,
       "type": "stock",
       "boughtAt": "2026-11-27",
       "previousClose": 12.07
     },
     {
-      "symbol": "SA",
-      "shares": 41.40031778293092,
-      "avgCost": 21.375,
-      "currentPrice": 21.01,
-      "type": "stock",
-      "boughtAt": "2026-11-27",
-      "previousClose": 21.52
-    },
-    {
       "symbol": "EWY",
       "shares": 6.803329419848279,
       "avgCost": 135.09,
-      "currentPrice": 145.01,
+      "currentPrice": 144.75,
       "type": "etf",
       "boughtAt": "2026-11-27",
       "previousClose": 135.86
+    },
+    {
+      "symbol": "LSCC",
+      "shares": 7.897875203192851,
+      "avgCost": 114.41,
+      "currentPrice": 114.41,
+      "type": "stock",
+      "boughtAt": "2026-12-01"
+    },
+    {
+      "symbol": "WDC",
+      "shares": 2.809426676607574,
+      "avgCost": 321.63,
+      "currentPrice": 321.63,
+      "type": "stock",
+      "boughtAt": "2026-12-01"
+    },
+    {
+      "symbol": "SOXX",
+      "shares": 6.8881130694240715,
+      "avgCost": 137.91,
+      "currentPrice": 137.91,
+      "type": "etf",
+      "boughtAt": "2026-12-01"
     }
   ],
   "trades": [
-    {
-      "date": "2026-10-29",
-      "symbol": "PRCH",
-      "action": "BUY",
-      "shares": 62.2676,
-      "price": 20.52,
-      "total": 1277.73,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "GKOS",
-      "action": "BUY",
-      "shares": 5.5251,
-      "price": 231.26,
-      "total": 1277.73,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "MRVL",
-      "action": "BUY",
-      "shares": 5.8092,
-      "price": 219.95,
-      "total": 1277.73,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "XLE",
-      "action": "BUY",
-      "shares": 20.6202,
-      "price": 68.85,
-      "total": 1419.7,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "SCHD",
-      "action": "BUY",
-      "shares": 40.1216,
-      "price": 35.385,
-      "total": 1419.7,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-10-29",
-      "symbol": "XLV",
-      "action": "BUY",
-      "shares": 7.185,
-      "price": 183.56,
-      "total": 1318.89,
-      "reason": "Top 3 ETF pick"
-    },
     {
       "date": "2026-10-30",
       "symbol": "PRCH",
@@ -1968,6 +1911,63 @@
       "price": 135.09,
       "total": 919.06,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "SCHD",
+      "action": "SELL",
+      "shares": 26.282,
+      "price": 35.44,
+      "total": 931.43,
+      "realizedPnL": 3.81,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "AXTI",
+      "action": "SELL",
+      "shares": 25.1258,
+      "price": 37.96,
+      "total": 953.78,
+      "realizedPnL": 68.84,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "SA",
+      "action": "SELL",
+      "shares": 41.4003,
+      "price": 21.1,
+      "total": 873.55,
+      "realizedPnL": -11.39,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "LSCC",
+      "action": "BUY",
+      "shares": 7.8979,
+      "price": 114.41,
+      "total": 903.6,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "WDC",
+      "action": "BUY",
+      "shares": 2.8094,
+      "price": 321.63,
+      "total": 903.6,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "SOXX",
+      "action": "BUY",
+      "shares": 6.8881,
+      "price": 137.91,
+      "total": 949.94,
+      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3292,6 +3292,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2026-12-01",
+      "totalValue": 7529.97,
+      "cash": 50,
+      "positionsValue": 7479.97,
+      "positionCount": 8,
+      "tradesExecuted": 6,
+      "session": "open"
     }
   ]
 }
