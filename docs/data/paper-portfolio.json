@@ -1,7 +1,7 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 49.996824916014475,
+  "cash": 49.624822856157266,
   "positions": [
     {
       "symbol": "SMCI",
@@ -11,15 +11,6 @@
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 23.78
-    },
-    {
-      "symbol": "PR",
-      "shares": 41.16710335700052,
-      "avgCost": 21.1084,
-      "currentPrice": 22.32,
-      "type": "stock",
-      "boughtAt": "2026-11-24",
-      "previousClose": 21.82
     },
     {
       "symbol": "XLE",
@@ -49,24 +40,6 @@
       "previousClose": 144.75
     },
     {
-      "symbol": "LSCC",
-      "shares": 7.897875203192851,
-      "avgCost": 114.41,
-      "currentPrice": 121.81,
-      "type": "stock",
-      "boughtAt": "2026-12-01",
-      "previousClose": 114.41
-    },
-    {
-      "symbol": "WDC",
-      "shares": 2.809426676607574,
-      "avgCost": 321.63,
-      "currentPrice": 337.22,
-      "type": "stock",
-      "boughtAt": "2026-12-01",
-      "previousClose": 321.63
-    },
-    {
       "symbol": "SOXX",
       "shares": 6.8881130694240715,
       "avgCost": 137.91,
@@ -74,6 +47,30 @@
       "type": "etf",
       "boughtAt": "2026-12-01",
       "previousClose": 137.91
+    },
+    {
+      "symbol": "POWL",
+      "shares": 5.167100934643932,
+      "avgCost": 182.48,
+      "currentPrice": 182.48,
+      "type": "stock",
+      "boughtAt": "2026-12-02"
+    },
+    {
+      "symbol": "CBRS",
+      "shares": 8.07478443567547,
+      "avgCost": 116.77,
+      "currentPrice": 116.77,
+      "type": "stock",
+      "boughtAt": "2026-12-02"
+    },
+    {
+      "symbol": "FPS",
+      "shares": 40.711210460578044,
+      "avgCost": 23.16,
+      "currentPrice": 23.16,
+      "type": "stock",
+      "boughtAt": "2026-12-02"
     }
   ],
   "trades": [
@@ -1914,6 +1911,63 @@
       "price": 135.09,
       "total": 919.06,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "PR",
+      "action": "SELL",
+      "shares": 41.1671,
+      "price": 22.32,
+      "total": 918.85,
+      "realizedPnL": 49.88,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "LSCC",
+      "action": "SELL",
+      "shares": 7.8979,
+      "price": 121.81,
+      "total": 962.04,
+      "realizedPnL": 58.44,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "WDC",
+      "action": "SELL",
+      "shares": 2.8094,
+      "price": 337.22,
+      "total": 947.39,
+      "realizedPnL": 43.8,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "POWL",
+      "action": "BUY",
+      "shares": 5.1671,
+      "price": 182.48,
+      "total": 942.89,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "CBRS",
+      "action": "BUY",
+      "shares": 8.0748,
+      "price": 116.77,
+      "total": 942.89,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "FPS",
+      "action": "BUY",
+      "shares": 40.7112,
+      "price": 23.16,
+      "total": 942.87,
+      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3251,11 +3305,11 @@
     {
       "date": "2026-12-02",
       "totalValue": 7857.44,
-      "cash": 50,
-      "positionsValue": 7807.44,
+      "cash": 49.62,
+      "positionsValue": 7807.81,
       "positionCount": 8,
-      "tradesExecuted": 0,
-      "session": "close"
+      "tradesExecuted": 6,
+      "session": "open"
     }
   ]
 }
