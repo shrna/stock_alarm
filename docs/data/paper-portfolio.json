@@ -7,70 +7,73 @@
       "symbol": "SMCI",
       "shares": 39.72669508253328,
       "avgCost": 28.5709,
-      "currentPrice": 23.78,
+      "currentPrice": 25.625,
       "type": "stock",
       "boughtAt": "2026-11-12",
-      "previousClose": 23.76
+      "previousClose": 23.78
     },
     {
       "symbol": "PR",
       "shares": 41.16710335700052,
       "avgCost": 21.1084,
-      "currentPrice": 21.82,
+      "currentPrice": 22.32,
       "type": "stock",
       "boughtAt": "2026-11-24",
-      "previousClose": 21.54
+      "previousClose": 21.82
     },
     {
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 62.22,
+      "currentPrice": 63.09,
       "type": "etf",
       "boughtAt": "2026-11-24",
-      "previousClose": 61.67
+      "previousClose": 62.22
     },
     {
       "symbol": "VG",
       "shares": 73.46880802076782,
       "avgCost": 12.045,
-      "currentPrice": 12.28,
+      "currentPrice": 12.83,
       "type": "stock",
       "boughtAt": "2026-11-27",
-      "previousClose": 12.07
+      "previousClose": 12.28
     },
     {
       "symbol": "EWY",
       "shares": 6.803329419848279,
       "avgCost": 135.09,
-      "currentPrice": 144.75,
+      "currentPrice": 149.04,
       "type": "etf",
       "boughtAt": "2026-11-27",
-      "previousClose": 135.86
+      "previousClose": 144.75
     },
     {
       "symbol": "LSCC",
       "shares": 7.897875203192851,
       "avgCost": 114.41,
-      "currentPrice": 114.41,
+      "currentPrice": 121.81,
       "type": "stock",
-      "boughtAt": "2026-12-01"
+      "boughtAt": "2026-12-01",
+      "previousClose": 114.41
     },
     {
       "symbol": "WDC",
       "shares": 2.809426676607574,
       "avgCost": 321.63,
-      "currentPrice": 321.63,
+      "currentPrice": 337.22,
       "type": "stock",
-      "boughtAt": "2026-12-01"
+      "boughtAt": "2026-12-01",
+      "previousClose": 321.63
     },
     {
       "symbol": "SOXX",
       "shares": 6.8881130694240715,
       "avgCost": 137.91,
-      "currentPrice": 137.91,
+      "currentPrice": 144.86,
       "type": "etf",
-      "boughtAt": "2026-12-01"
+      "boughtAt": "2026-12-01",
+      "previousClose": 137.91
     }
   ],
   "trades": [
@@ -3244,6 +3247,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "open"
+    },
+    {
+      "date": "2026-12-02",
+      "totalValue": 7857.44,
+      "cash": 50,
+      "positionsValue": 7807.44,
+      "positionCount": 8,
+      "tradesExecuted": 0,
+      "session": "close"
     }
   ]
 }
