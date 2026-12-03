@@ -7,7 +7,7 @@
       "symbol": "SMCI",
       "shares": 36.78046399032946,
       "avgCost": 28.5709,
-      "currentPrice": 25.58,
+      "currentPrice": 26.31,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 23.78
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 63.64,
+      "currentPrice": 63.31,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 62.22
@@ -25,7 +25,7 @@
       "symbol": "VG",
       "shares": 73.46880802076782,
       "avgCost": 12.045,
-      "currentPrice": 13.04,
+      "currentPrice": 12.9999,
       "type": "stock",
       "boughtAt": "2026-11-27",
       "previousClose": 12.28
@@ -34,7 +34,7 @@
       "symbol": "HNGE",
       "shares": 7.985510106427695,
       "avgCost": 118.38,
-      "currentPrice": 118.38,
+      "currentPrice": 115.795,
       "type": "stock",
       "boughtAt": "2026-12-03"
     },
@@ -42,7 +42,7 @@
       "symbol": "CDNA",
       "shares": 10.864552193988168,
       "avgCost": 87.01,
-      "currentPrice": 87.01,
+      "currentPrice": 86,
       "type": "stock",
       "boughtAt": "2026-12-03"
     },
@@ -50,7 +50,7 @@
       "symbol": "QNT",
       "shares": 21.489535949054567,
       "avgCost": 43.99,
-      "currentPrice": 43.99,
+      "currentPrice": 46.9107,
       "type": "stock",
       "boughtAt": "2026-12-03"
     },
@@ -58,7 +58,7 @@
       "symbol": "XBI",
       "shares": 6.393333511872034,
       "avgCost": 164.29,
-      "currentPrice": 164.29,
+      "currentPrice": 162.985,
       "type": "etf",
       "boughtAt": "2026-12-03"
     },
@@ -66,7 +66,7 @@
       "symbol": "ARKG",
       "shares": 22.135322906236663,
       "avgCost": 46.22,
-      "currentPrice": 46.22,
+      "currentPrice": 46.12,
       "type": "etf",
       "boughtAt": "2026-12-03"
     }
@@ -1871,101 +1871,6 @@
       "total": 75.13,
       "realizedPnL": -9.05,
       "reason": "Rebalance: 8.0% drift"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "EWY",
-      "action": "SELL",
-      "shares": 6.8033,
-      "price": 148.3,
-      "total": 1008.93,
-      "realizedPnL": 89.87,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "SOXX",
-      "action": "SELL",
-      "shares": 6.8881,
-      "price": 141.16,
-      "total": 972.33,
-      "realizedPnL": 22.39,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "POWL",
-      "action": "SELL",
-      "shares": 5.1671,
-      "price": 181.99,
-      "total": 940.36,
-      "realizedPnL": -2.53,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "CBRS",
-      "action": "SELL",
-      "shares": 8.0748,
-      "price": 122.29,
-      "total": 987.47,
-      "realizedPnL": 44.57,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "FPS",
-      "action": "SELL",
-      "shares": 40.7112,
-      "price": 22.83,
-      "total": 929.44,
-      "realizedPnL": -13.43,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "HNGE",
-      "action": "BUY",
-      "shares": 7.9855,
-      "price": 118.38,
-      "total": 945.32,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "CDNA",
-      "action": "BUY",
-      "shares": 10.8646,
-      "price": 87.01,
-      "total": 945.32,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "QNT",
-      "action": "BUY",
-      "shares": 21.4895,
-      "price": 43.99,
-      "total": 945.32,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "XBI",
-      "action": "BUY",
-      "shares": 6.3933,
-      "price": 164.29,
-      "total": 1050.36,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-12-03",
-      "symbol": "ARKG",
-      "action": "BUY",
-      "shares": 22.1353,
-      "price": 46.22,
-      "total": 1023.09,
-      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3311,11 +3216,11 @@
     },
     {
       "date": "2026-12-03",
-      "totalValue": 7877.71,
+      "totalValue": 7916.94,
       "cash": 53.85,
-      "positionsValue": 7823.86,
+      "positionsValue": 7863.09,
       "positionCount": 8,
-      "tradesExecuted": 10,
+      "tradesExecuted": 0,
       "session": "open"
     }
   ]
