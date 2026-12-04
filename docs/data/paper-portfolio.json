@@ -7,69 +7,73 @@
       "symbol": "SMCI",
       "shares": 36.78046399032946,
       "avgCost": 28.5709,
-      "currentPrice": 24.3,
+      "currentPrice": 24.37,
       "type": "stock",
       "boughtAt": "2026-11-12",
-      "previousClose": 26.31
+      "previousClose": 24.3
     },
     {
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 62.64,
+      "currentPrice": 62.785,
       "type": "etf",
       "boughtAt": "2026-11-24",
-      "previousClose": 63.31
+      "previousClose": 62.64
     },
     {
       "symbol": "VG",
       "shares": 73.46880802076782,
       "avgCost": 12.045,
-      "currentPrice": 12.16,
+      "currentPrice": 12.265,
       "type": "stock",
       "boughtAt": "2026-11-27",
-      "previousClose": 12.9999
+      "previousClose": 12.16
     },
     {
       "symbol": "XBI",
       "shares": 6.393333511872034,
       "avgCost": 164.29,
-      "currentPrice": 165.5699,
+      "currentPrice": 164.68,
       "type": "etf",
       "boughtAt": "2026-12-03",
-      "previousClose": 162.985
+      "previousClose": 165.5699
     },
     {
       "symbol": "PR",
       "shares": 44.54725327482977,
       "avgCost": 21.5702,
-      "currentPrice": 21.5702,
+      "currentPrice": 21.675,
       "type": "stock",
-      "boughtAt": "2026-12-04"
+      "boughtAt": "2026-12-04",
+      "previousClose": 21.5702
     },
     {
       "symbol": "ATRC",
       "shares": 15.15683249425811,
       "avgCost": 63.3967,
-      "currentPrice": 63.3967,
+      "currentPrice": 66.05,
       "type": "stock",
-      "boughtAt": "2026-12-04"
+      "boughtAt": "2026-12-04",
+      "previousClose": 63.3967
     },
     {
       "symbol": "OXY",
       "shares": 17.756503050701898,
       "avgCost": 54.115,
-      "currentPrice": 54.115,
+      "currentPrice": 54.365,
       "type": "stock",
-      "boughtAt": "2026-12-04"
+      "boughtAt": "2026-12-04",
+      "previousClose": 54.115
     },
     {
       "symbol": "SCHD",
       "shares": 29.748093328031118,
       "avgCost": 35.89,
-      "currentPrice": 35.89,
+      "currentPrice": 35.725,
       "type": "etf",
-      "boughtAt": "2026-12-04"
+      "boughtAt": "2026-12-04",
+      "previousClose": 35.89
     }
   ],
   "trades": [
@@ -3302,12 +3306,12 @@
     },
     {
       "date": "2026-12-04",
-      "totalValue": 8007.44,
+      "totalValue": 8058.77,
       "cash": 211.82,
-      "positionsValue": 7795.62,
+      "positionsValue": 7846.95,
       "positionCount": 8,
-      "tradesExecuted": 8,
-      "session": "open"
+      "tradesExecuted": 0,
+      "session": "close"
     }
   ]
 }
