@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-06T16:30:27.357Z",
-  "dateStr": "Sunday, December 6, 2026",
+  "date": "2026-12-07T20:56:19.990Z",
+  "dateStr": "Monday, December 7, 2026",
   "totalInvested": 14302,
-  "totalCurrentValue": 11095.34,
-  "totalPnL": -3206.66,
-  "totalPnLPct": -22.421059991609564,
+  "totalCurrentValue": 10571.0045,
+  "totalPnL": -3730.995500000001,
+  "totalPnLPct": -26.08722905887289,
   "stocks": [
     {
       "ticker": "PYPL",
       "name": "PayPal Holdings, Inc.",
-      "price": 57.51,
-      "dayChangePct": -0.656419,
+      "price": 57.8,
+      "dayChangePct": 0.50426173,
       "avgCost": 214,
       "quantity": 14,
-      "value": 805.14,
-      "pnl": -2190.86,
-      "pnlPct": -73.12616822429906,
+      "value": 809.1999999999999,
+      "pnl": -2186.7999999999997,
+      "pnlPct": -72.99065420560747,
       "fiftyTwoWeekHigh": 62.82,
       "fiftyTwoWeekLow": 38.46,
       "fiftyTwoWeekChangePct": -5.906415,
       "fiftyDayAvg": 56.8551,
       "twoHundredDayAvg": 51.1986,
-      "marketCap": 47771156480,
-      "pe": 10.975191,
-      "forwardPE": 9.741546,
-      "volume": 7619899,
+      "marketCap": 48012050432,
+      "pe": 11.030535,
+      "forwardPE": 9.7906685,
+      "volume": 6119796,
       "signal": "BUY",
-      "signalScore": 18.5,
+      "signalScore": 11.5,
       "reasons": [
         "Above 50 & 200 day avg (bullish trend)",
-        "Sentiment: Positive 🟢",
+        "Sentiment: Negative 🔴",
         "Zacks Rank: #3 Hold",
-        "Deep loss: -73.1% — consider averaging down or cutting"
+        "Deep loss: -73.0% — consider averaging down or cutting"
       ],
       "zacks": {
         "rank": 3,
         "label": "Hold"
       },
-      "sentiment": "Positive",
+      "sentiment": "Negative",
       "earningsDate": "2027-02-02T13:30:00.000Z",
       "news": [
+        {
+          "title": "Here is What to Know Beyond Why PayPal Holdings, Inc. (PYPL) is a Trending Stock - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa0ZDTlpSWGxMTHRUS3BKY05XbXh0QVk0eGx2WFlWUHdLaUVJb0JCNGpSTWU2dXVMTWNfN2Z0Q3oxdFJwT1pPY0M0S1dMakU3U2tQMGtjLXo4NFBSZmRkODlXTWJUdVBtZUdiSmQ0bUEwNGJuMjBRV1F4aU0tX0VpTlA2Nk5JWmRpQWNIOU91X0JfbktMOXRrcG9fMHM?oc=5"
+        },
+        {
+          "title": "PayPal (PYPL) Stock May Be Undervalued As Executive Reshuffle Unfolds - Webull",
+          "source": "Webull",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xb1BKaVdUMXVaT1phRTc0ZW0xZ1dDMVNOOEZ1Vk1pVlFjLVRPRXlEQTgzY0xCcEF0MU5PWENzYjRjd1JnZE1MRUdPdzJ0S0s0VG9UT2h5S2U?oc=5"
+        },
         {
           "title": "PayPal (PYPL) Stock Still Looks Like A Bargain Despite A 70% Slump - Yahoo Finance",
           "source": "Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTN0M1Nabl9uazRxbFg0YWkwRG02QlowN1pnUk94MmY3TndMVXVIMnd6YUFRN0h0WC1IRFZtWHgwdGpnTkhxZHlHNVU5U25KdS1NZnQyRjFyRFNyS09QYWI4MXA5OTBxcWJaVFF4d3MtLTc5RDY3aXVHSWVMUmVhRG9ya3FWb0E5bElDOUFHcGVOUG9WbEl4Um5R?oc=5"
-        },
-        {
-          "title": "PayPal: The Cheaper, The More Powerful (NASDAQ:PYPL) - Seeking Alpha",
-          "source": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTFcyRkhFT1pZbnUyUk5ONDYwYnlVbWd5NGlEeE1vMW53Rkxwanh1U25xS255OFJpbkMwcUNLMUNXNUVrOFk3eGE1ZEJNaWd3YXhFRnk0alJKY0NzMUZEMFFjQmJ2OWxBdXBMYUs3YmgzalVsTUFjczF0TkxmTXlCc3pvQQ?oc=5"
-        },
-        {
-          "title": "PayPal (PYPL) Stock May Be Undervalued As Executive Reshuffle Unfolds - Simply Wall St",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORzZ2OExtVUs1a3hCajZieG1BTjhNb2RIWkNXaE5WaVdROWxFRzF2a0lZalZWRmtVMFE1T3loOUJ6YjlpMk9fTkI2OFZ6QklBRDhCR0djcUdTS3cyc0ItZEpDdGoxZXdkYlFXMzBJcU10ZURtT0FDcXRkeXA3T2JaSGMtQXZnZTJ6TFh2VUFwbzRUOHhuRDM3NUlpVEZ1aU55UzlscHRPNFpLNWwxYkxfUzBWUjd2LWxCeUR0SUluMHlRYWVaZ1NlTk5velpKRnY0emlYaVNvOWs5T1R1Q2k2Z9IB5gFBVV95cUxQTDk3T1k4OWVZVC1UYUhwVWViTFVxeWJhUjQ5bXlPcUR0SXh4cXVRUDQ2RUJ6ZU55bkYtQWlremo1SVIyMkFVVm9oWnpQYkctSHd2WkZ5UTRTcTlESEtCVkpidUJNd0RUSUR4OFZIRWJBYUFyQjhRWWp5Umd1dVVsYXB2SmxnS2VxeWplcnRvOTNlMmVmTnJsUXNnRXc3S1pxVm5obW5oS19Benc0UW1MTVRjUVVzX1UwWVZDTzgzX2tnQjlLUjhoMExfdnN3dC1fNnpScVFFejdIMFdReXUtSUVNVExYQQ?oc=5"
         }
       ],
       "analysts": {
@@ -71,53 +71,52 @@
     {
       "ticker": "SNDK",
       "name": "Sandisk Corporation",
-      "price": 102.46,
-      "dayChangePct": 1.32515,
+      "price": 91.0099,
+      "dayChangePct": -11.175722,
       "avgCost": 889,
       "quantity": 5,
-      "value": 512.3,
-      "pnl": -3932.7,
-      "pnlPct": -88.47469066366703,
+      "value": 455.0495,
+      "pnl": -3989.9505,
+      "pnlPct": -89.7626659167604,
       "fiftyTwoWeekHigh": 294.29874,
       "fiftyTwoWeekLow": 24.9375,
       "fiftyTwoWeekChangePct": 263.54282,
       "fiftyDayAvg": 146.1448,
       "twoHundredDayAvg": 161.36578,
-      "marketCap": 116631740416,
-      "pe": 6.551151,
-      "forwardPE": 2.8878639,
-      "volume": 152822615,
+      "marketCap": 103597924352,
+      "pe": 5.8190475,
+      "forwardPE": 2.5651398,
+      "volume": 108132384,
       "signal": "STRONG BUY",
-      "signalScore": 36.5,
+      "signalScore": 26,
       "reasons": [
         "Analysts: 21 buy vs 0 sell",
-        "Target upside: +130.3%",
+        "Target upside: +159.3%",
         "Below 50 & 200 day avg (bearish trend)",
-        "Sentiment: Very Positive 🟢",
         "Zacks Rank: #3 Hold",
-        "Deep loss: -88.5% — consider averaging down or cutting"
+        "Deep loss: -89.8% — consider averaging down or cutting"
       ],
       "zacks": {
         "rank": 3,
         "label": "Hold"
       },
-      "sentiment": "Very Positive",
+      "sentiment": "Neutral",
       "earningsDate": "2027-02-10T21:00:00.000Z",
       "news": [
         {
-          "title": "Here's What a $10,000 Investment in Sandisk (SNDK) Stock -- Which Recently Split 8 for 1 -- Could Be Worth in 2027, 2030, and 2035 - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDkyNmNRUGJlR3lsRFdKUDBCV0hWbVdDSDEtekpWblo1TUhIRV9VcDZrdXU5eDBwbWxSeXdLQUwtSVlEZGlqR1g0QkRGcjRjU2E1Mlh0bGpmZFJPbFNybWsxYjZrZ0w2SXFaYmRhUEI5QmhCemQxbnB0dTFQUE1MZGhSRFo3NzVZa0o0c1BTT1FaS0RYZ3E2R0FWYlc?oc=5"
-        },
-        {
-          "title": "Why Sandisk Stock Dropped -- Then Popped -- on Friday - The Motley Fool",
+          "title": "Is Sandisk Stock a Buy Right Now? - The Motley Fool",
           "source": "The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT3huTFRDOHN0eElOTktKdTJ1dl9HUWJTMEc2UWJnb1o3a1dkcDFEaVYwUnhOMk5QR1U1clljQ2RGUC04Q0taQ2twLWl1VEVzcGVvWDB4OG0wQzc3cnFkNlhJUFhyMGxDV2hMb0RFckQwYTNXT0ZVTkhvdUQxUWFPM0tBd05rNzRpU0hBZklNc1d0eXNN?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXl1ZDVDS3F4c3luVU9xTUJkWXJfRWYzR0x5ZXZMa1dXdlN6Nkh3TElkQmFCd3VtRmVyTGtKX0NYZ3Ewa2x3Yk9mcUtsckFJbWpXS05OeUVseWN0M3FYRGFqd1EwVkNzdlprY3dQSDdNSGVaaGpid3RleHVYYlFlSw?oc=5"
         },
         {
-          "title": "SanDisk Stock Moves Higher Despite OpenAI's Revenue Woes - Benzinga",
+          "title": "SanDisk Corp. (SNDK) is One of the 10 Stocks That Will Make You Rich in 2027 - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3htcTBrUTZmTzlUdlZFRndUczZqdi05YVg3UmdFSjhsUHhpYkFZTEJFWHB5dkRITmxPdVdDSFdsbVBiVHlNblExSjZ1YVljMTZzT2lPR2xaT2YwRk14bnJSSXRJSy1qOEpJc0tWV3pYdjdmbWRmSENZWlZObzlkTW11ZEVkSGl4TXN4Sm5PNmJCc1E?oc=5"
+        },
+        {
+          "title": "SanDisk Stock Drops 12% Today — And Why Some Strategists See 25% Rebound - Benzinga",
           "source": "Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0hPVnVzMzMtc29mNGk1Z0RZdnltd01ELVhwY3lHUDRyck5iSktlc1lPNWViWlQ1RWhhV1poWFlHdk9WVUN2ZmtZQTlrcTluOTJObU1jUDJ6cGtkWEdhRU1FQURBalY0RC1UNWZLeHNqX0RfdnAwaE5FTkUxdm9HcldJWUVoRnQ2bzRabHE4MjM3WGdPTDluZHBseGoxdW1SNHN6OWdRb3BYTC1wY2NlZllXX2czTnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY25JN3Q5ZXhvWnA1ZEZwTXRmRXUzbXpHQURPYWNfNzUtc0gzaWhiTXJIZ1RwQmVQcWNYWk1aVWRiZUN2NzZHeFVaaU1RSkxjbTViLWN5OGpQamdWa3Jxb25TTkF1VU4tYjUtZXNaZ3k2cEV6THotVWRFeE9mSFFYSGN5SWhPTFlic3ZOZjM5VWNoMHFRRE1nMHVfT3VENGpSN0lCUnhJX2RoWFVBcThROVpCc2psV3prU1B5UHR3?oc=5"
         }
       ],
       "analysts": {
@@ -135,51 +134,51 @@
     {
       "ticker": "BP",
       "name": "BP p.l.c.",
-      "price": 44.23,
-      "dayChangePct": 0.340285,
+      "price": 44.445,
+      "dayChangePct": 0.48609576,
       "avgCost": 45.12,
       "quantity": 30,
-      "value": 1326.8999999999999,
-      "pnl": -26.700000000000017,
-      "pnlPct": -1.9725177304964554,
+      "value": 1333.35,
+      "pnl": -20.249999999999915,
+      "pnlPct": -1.4960106382978662,
       "fiftyTwoWeekHigh": 51.49,
       "fiftyTwoWeekLow": 33.22,
       "fiftyTwoWeekChangePct": 23.61654,
       "fiftyDayAvg": 46.0568,
       "twoHundredDayAvg": 43.84995,
-      "marketCap": 113923760128,
-      "pe": 21.57561,
-      "forwardPE": 7.1404586,
-      "volume": 5585557,
+      "marketCap": 114477539328,
+      "pe": 21.680489,
+      "forwardPE": 7.17606,
+      "volume": 3926994,
       "signal": "STRONG BUY",
-      "signalScore": 48.84210526315789,
+      "signalScore": 35.34210526315789,
       "reasons": [
         "Analysts: 11 buy vs 2 sell",
-        "Target upside: +25.8%",
-        "Sentiment: Very Positive 🟢",
-        "Zacks Rank: #2 Buy"
+        "Target upside: +25.2%",
+        "Sentiment: Positive 🟢",
+        "Zacks Rank: #3 Hold"
       ],
       "zacks": {
-        "rank": 2,
-        "label": "Buy"
+        "rank": 3,
+        "label": "Hold"
       },
-      "sentiment": "Very Positive",
+      "sentiment": "Positive",
       "earningsDate": "2027-02-09T13:30:00.000Z",
       "news": [
         {
-          "title": "BP Chair Who Sped Up Company’s Turnaround Fired Over Conduct - EnergyNow.com",
-          "source": "EnergyNow.com",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWnR2WEprRTVYVkppX3RZQUtZbU16SVBuQVBidTFXTFBUTzc1UHdrc1h1aDFsT3U3a2RqS2tGMFJuTTB1VjRmSEVSSDY1RFF5em9JMmVtajlrUkpETzlfcFBYSHUzdnBUS0h5eVRVMWY1NDA2azZoWE1MYklud2d0UnFIMGZvbEJ1aGNaVEZjbmFWYWJq?oc=5"
-        },
-        {
-          "title": "BP PLC (BP) Stock Price, Quote, News & History - Benzinga",
+          "title": "What's Going On With BP Stock Monday? - Benzinga",
           "source": "Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zcXZ5RjhMQWpsakdKdzJKcmR6RWNnUUstS0psN1dpc0dmc3FJaE1IM1g0Z0N6OVJvajM1NTV1Uk00M3dwaGJaZg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1YzVEVaUG9SaUtuOGVQWGZVUnFQclFtbzdOaGItZnRIcUZOeE5QODZBX21wbkRwR0IzazVfb3pfOVZic21wNGltUjJ6OV9kVHhDZVl0aGFyeE5ER3ppTTBjeGJmbnpudmYtYmg2UWtOT3k5YjF0ek5WMjctOTRFVnVVUEhrOXVaX3FCbm5SMUUwV2Q5VDA5UQ?oc=5"
         },
         {
-          "title": "bp confirms plans for remaining Deepwater Horizon payments - Nasdaq",
-          "source": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNWk5blhVdExNWFVKY0dVSzQxSEtrcm1CbjNPQ0xuTFZnQjM1UnQ4ZHpZN2lUUFFvQkVVWGFMSS1XSWEzTkFqVXBRdTZsTlM5U1g0Y282TVR6anFZU1UwdTB2cUhsTzZpTVlyUnNXWE5LcTZETldIa1NiZXZDX0MyNDQ4aGJaaXY1cWxSVVZpMA?oc=5"
+          "title": "What's Going On With BP Stock Monday? - TradingView",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkppNWJxbGMwZ1BLRVVTeXVhdXpmZDdpN0ROOWRBRHByQ3VWV3ZqV0dGWFJvcHN2YksxLUp1ckNDWTE1VVE0YTREUzNxa3NlbDVXRklBQldyWU1UZXFKQWlYdnBRdmthR2R0WGJUN2VrOGdYN1pRU2Eta1RqRk1uZERqRmNWN0NlQWtDbExhcUJJNV9yN0JRdDVLcw?oc=5"
+        },
+        {
+          "title": "Here is What to Know Beyond Why BP p.l.c. (BP) is a Trending Stock - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamNZOTI0blozcUl5TWx2dmJoeExiV3hfREVZcE54YUNScUpDbFFiOHNyd3Nua1BUVm9XczFOaUotdThVLU1maXh1bkFTUm4zTF9HSHRFRzB5YXR0RVVhSWlINjlrQUxvOWJMNU44S1pkNUxmQzdkQkxWcnhLb0diR1Fsd01wbmxtdHhtcDBB?oc=5"
         }
       ],
       "analysts": {
@@ -197,51 +196,51 @@
     {
       "ticker": "REPX",
       "name": "Riley Exploration Permian, Inc.",
-      "price": 39.34,
-      "dayChangePct": 0.152753,
+      "price": 39.32,
+      "dayChangePct": -0.050840005,
       "avgCost": 34.58,
       "quantity": 30,
-      "value": 1180.2,
-      "pnl": 142.80000000000015,
-      "pnlPct": 13.765182186234833,
+      "value": 1179.6,
+      "pnl": 142.20000000000005,
+      "pnlPct": 13.70734528629266,
       "fiftyTwoWeekHigh": 54.57,
       "fiftyTwoWeekLow": 24.09,
       "fiftyTwoWeekChangePct": 46.299744,
       "fiftyDayAvg": 44.3434,
       "twoHundredDayAvg": 37.8679,
-      "marketCap": 870259584,
-      "pe": 8.317124,
-      "forwardPE": 3.2948074,
-      "volume": 204334,
+      "marketCap": 869817152,
+      "pe": 8.312897,
+      "forwardPE": 3.2931323,
+      "volume": 142390,
       "signal": "STRONG BUY",
-      "signalScore": 72,
+      "signalScore": 68.5,
       "reasons": [
         "Analysts: 4 buy vs 0 sell",
-        "Target upside: +44.9%",
-        "Sentiment: Very Positive 🟢",
+        "Target upside: +45.0%",
+        "Sentiment: Positive 🟢",
         "Zacks Rank: #1 Strong Buy"
       ],
       "zacks": {
         "rank": 1,
         "label": "Strong Buy"
       },
-      "sentiment": "Very Positive",
+      "sentiment": "Positive",
       "earningsDate": "2027-03-03T21:00:00.000Z",
       "news": [
-        {
-          "title": "Riley Exploration Permian, Inc. (REPX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fZG8yY3AycWdUT0ZUWWR3WUxJazlIdXJGQjl4TVJwdUJfdFpNdVZfYUNycHZDSHNWR0ZoRVctUVlBV3ZKbjhLUzhEZUJmV3JuZUE?oc=5"
-        },
-        {
-          "title": "Riley Exploration-permian Stock Price Forecast. Should You Buy REPX? - StockInvest.us",
-          "source": "StockInvest.us",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92S1VNMjQ4c3l5NWkzQUhPQjgyTVZGbzlOQ3RYRDhsRkd2VV9hSzM4YU54NkJGczk5YjhmRTJacVJ5dWpuRzBlbw?oc=5"
-        },
         {
           "title": "Riley Exploration Permian (REPX) is an Incredible Growth Stock: 3 Reasons Why - Yahoo Finance",
           "source": "Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGNZTzhnQ21lS25yVmF5WUptMURuLUt3U2dTSGpMakZkWmpQTVVFOWFESHZIbk1IdVMyTFd1SHF2ZXk3OVdRTk1hcXdRbk1OTk1GaVN3RDBfRmp2Yl9Xckp5QTRkUFB5QzBuUEVCbm5IQW5zZkRaRVh5X1lWakFzaU1JQkRGVDh6ZUxLX3h2VENGWHE2X2RKMDRBQm40YTNRVGJ4NEk4T3ZSZw?oc=5"
+        },
+        {
+          "title": "Riley Exploration Permian CEO sells $996,519 in company stock By Investing.com - Investing.com Australia",
+          "source": "Investing.com Australia",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU2ZUNldJQW15MjVjVnh4TWllcjBNajgxTnl5QUktLWt1LVZ6QUNmVi03SDZjZTI5Q0UtaU00OWR2RVhkZDcxY1N3akFUd0xkcDRxdXB0ZmUzZS1uQXVVN1FxcUJCNTNJaGI4eGxRWWRTb1VFcmlwZ25ZRXFCT2VfOUtMLWtHNXIxUkZYZGthSjZqaHRhZzhzZm1EaUtUTW0tOHlIX3BvdDV1eDNmM3pkQzB2amxnalZfV2Fabw?oc=5"
+        },
+        {
+          "title": "Riley Exploration Permian (REPX) Stock Chart - Stock Titan",
+          "source": "Stock Titan",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Dc2JoQkFCcnFkcnY4TEYzT2dKakxnbW1TV3o2WHhTVmcxczIxSHV1Wmt5NEVXYktYT3FMUWpJU0cxbmxZZ294U0V2Rm9QTk9T?oc=5"
         }
       ],
       "analysts": {
@@ -259,63 +258,62 @@
     {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "price": 727.08,
-      "dayChangePct": -4.46984,
+      "price": 679.3805,
+      "dayChangePct": -6.5593443,
       "avgCost": 447,
       "quantity": 10,
-      "value": 7270.8,
-      "pnl": 2800.8,
-      "pnlPct": 62.657718120805384,
+      "value": 6793.805,
+      "pnl": 2323.805,
+      "pnlPct": 51.98668903803132,
       "fiftyTwoWeekHigh": 1255,
       "fiftyTwoWeekLow": 221.69,
       "fiftyTwoWeekChangePct": 194.45975,
       "fiftyDayAvg": 855.2922,
       "twoHundredDayAvg": 785.4924,
-      "marketCap": 825188024320,
-      "pe": 9.781784,
-      "forwardPE": 3.5660942,
-      "volume": 35517236,
+      "marketCap": 771052208128,
+      "pe": 9.140058,
+      "forwardPE": 3.3154395,
+      "volume": 27427307,
       "signal": "STRONG BUY",
-      "signalScore": 44.95918367346939,
+      "signalScore": 37.44897959183673,
       "reasons": [
-        "Analysts: 45 buy vs 0 sell",
-        "Target upside: +106.3%",
-        "Sentiment: Very Positive 🟢",
+        "Analysts: 44 buy vs 0 sell",
+        "Target upside: +118.0%",
         "Zacks Rank: #3 Hold",
-        "Good gains: +62.7% — consider taking profits"
+        "Good gains: +52.0% — consider taking profits"
       ],
       "zacks": {
         "rank": 3,
         "label": "Hold"
       },
-      "sentiment": "Very Positive",
+      "sentiment": "Neutral",
       "earningsDate": "2026-12-17T21:00:00.000Z",
       "news": [
         {
-          "title": "Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist? - Yahoo Finance",
+          "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come. - Barron's",
+          "source": "Barron's",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwVkxmdlRDaWtteHlJci1mSmZoWWM0WkNlVWlQVG5yUEpZdzNXQ3g4VUwybEE2aHprVVhRZXBscTk3XzI1TW9BTlVVaElaM1FZMUxEbjFGVHAxRUpTZnFNUWZHZm94cUtwYjdKZFJBM0NLaS1aSUFDWQ?oc=5"
+        },
+        {
+          "title": "Micron Technology (MU) is Amongst the Names That Will Make You Rich in 2027 - Yahoo Finance",
           "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLWhUWHJkZmw1d3RZUFJYOE94ZmV1X3Y3R016VEVJSzQwZHFpTVVMb2xKU182ZXlxcERuOGZtTThpN2J2UmFmLVpEUHY4UE9lclBwTW5INEVlM3NVU3ZRY3JvQ1ZrUEdZc2x6TFlRNEU5THZQbm84Mk1hVGs4Sl9nV2s4VVZQRUtfblFUenZ1Tk5semFTMlRIWDgxbXdKaFZwOWZwbWptbFNfQVlS?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFSRHlGUkUtaVBMRXU1WW1zT3NoR0xUS2NYS2cwMExmd2J5cWpaT1NWWkhtWTNyazhhX3dyaGZTaHpFNXRXNkdCV0ljbUZLVjh6SVYwSGF6RFpMU2dJNGJkNmRaMEdWRDlqMGFwUHBLeWtCbUdSNHJhRjZTVVNjV3d0NjdBaWhrMEVtVDlCZzk4aDBQcXRrYnpUZmhoT0V3?oc=5"
         },
         {
-          "title": "Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist? - The Motley Fool",
-          "source": "The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOG5qamJxZTFyY29CYjNsNk9VWWxCd1A4bWFqQk5Lczl3SXhNOVZxR0FxQWVMMzgxclFNVzk3cTNKT0oxd1NsUzRJM19sZlotYjFZemVCYjZtMVJKVmZON1NJSEVIMGxpb3B0RUZWSUg3cnZZUURJQ2lPRDZBbldDcnZ4VVYyZWRQdExPV2ExUzAzbDlvM3RTTUV5c0lVNHA2cGFiaTJ0T09NSEplV2NCdWVCVjRENnVtNWZ0azJ1UmNTTXhnWUpGa2Y0VnBvTi1VdzBYOE9pQ0NEN1U?oc=5"
-        },
-        {
-          "title": "Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17 - Nasdaq",
-          "source": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkRtOHRTbkJCZkxTVjRPRmNSblU2WEc5M1FTWDVDdHBfSHBTOU93REVQaTBvZW5DdjJkZnN2S2hmTDNmOXdFQW93U0IyZHdXaTJlY2tUVDhQT0JTZ0czRy1WT1NZT2lQYXZackVQWG9ONWZmRjVCVTNfQUxEMXNDTXFJS2VWZ2RHVk0xQXI1SXhzRGJqcnQ2c01peE9HZw?oc=5"
+          "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip - MarketWatch",
+          "source": "MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3JTR1F0RnAweTctb20yZzVoNXE5VWJ3bFBsVndVTnd4QlktdFY4My1tcDJzdWNvOUloYXJpUktOUFJtTjFSd3ZWMGRvM0pPSTVQWG5BdHB0ODE5aENOc09xVWxtN1RZMHRYbXQwUkZTVjZ1OU9HcDhoRGxKZ1owanVXNU5oY0lLNFc4N1ZNRDVPOU5qLWEydGlPcDlYOXgxSTIzMk84QU93aE9tNjNTakxFSEsycEVXNHh1ekpmZ3Z4QQ?oc=5"
         }
       ],
       "analysts": {
         "strongBuy": 8,
-        "buy": 37,
-        "hold": 4,
+        "buy": 36,
+        "hold": 5,
         "sell": 0,
         "strongSell": 0,
         "total": 45,
         "targetLow": 361,
-        "targetMean": 1499.6888,
+        "targetMean": 1481.0222,
         "targetHigh": 3000
       }
     }
