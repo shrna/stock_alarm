@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 211.82098822073317,
+  "cash": 23.961274146398523,
   "positions": [
     {
       "symbol": "SMCI",
-      "shares": 36.78046399032946,
-      "avgCost": 28.5709,
-      "currentPrice": 23.085,
+      "shares": 40.92414566514702,
+      "avgCost": 28.0149313575652,
+      "currentPrice": 23.08,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 24.37
@@ -16,16 +16,16 @@
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 62.485,
+      "currentPrice": 62.49,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 62.785
     },
     {
       "symbol": "VG",
-      "shares": 73.46880802076782,
-      "avgCost": 12.045,
-      "currentPrice": 11.665,
+      "shares": 80.79805662545708,
+      "avgCost": 12.012797700052046,
+      "currentPrice": 11.69,
       "type": "stock",
       "boughtAt": "2026-11-27",
       "previousClose": 12.265
@@ -34,7 +34,7 @@
       "symbol": "XBI",
       "shares": 6.393333511872034,
       "avgCost": 164.29,
-      "currentPrice": 161.366,
+      "currentPrice": 161.6,
       "type": "etf",
       "boughtAt": "2026-12-03",
       "previousClose": 164.68
@@ -43,78 +43,38 @@
       "symbol": "PR",
       "shares": 44.54725327482977,
       "avgCost": 21.5702,
-      "currentPrice": 21.645,
+      "currentPrice": 21.66,
       "type": "stock",
       "boughtAt": "2026-12-04",
       "previousClose": 21.675
     },
     {
-      "symbol": "ATRC",
-      "shares": 15.15683249425811,
-      "avgCost": 63.3967,
-      "currentPrice": 61.52,
-      "type": "stock",
-      "boughtAt": "2026-12-04",
-      "previousClose": 66.05
-    },
-    {
       "symbol": "OXY",
       "shares": 17.756503050701898,
       "avgCost": 54.115,
-      "currentPrice": 54.53,
+      "currentPrice": 54.56,
       "type": "stock",
       "boughtAt": "2026-12-04",
       "previousClose": 54.365
     },
     {
-      "symbol": "SCHD",
-      "shares": 29.748093328031118,
-      "avgCost": 35.89,
-      "currentPrice": 35.4389,
+      "symbol": "ZLAB",
+      "shares": 37.82656315384835,
+      "avgCost": 24.97,
+      "currentPrice": 24.97,
+      "type": "stock",
+      "boughtAt": "2026-12-08"
+    },
+    {
+      "symbol": "SOXX",
+      "shares": 7.959024571107346,
+      "avgCost": 131.86,
+      "currentPrice": 131.86,
       "type": "etf",
-      "boughtAt": "2026-12-04",
-      "previousClose": 35.725
+      "boughtAt": "2026-12-08"
     }
   ],
   "trades": [
-    {
-      "date": "2026-10-30",
-      "symbol": "BMNR",
-      "action": "BUY",
-      "shares": 60.7691,
-      "price": 20.1386,
-      "total": 1223.8,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-10-30",
-      "symbol": "INTC",
-      "action": "BUY",
-      "shares": 2.0709,
-      "price": 65.67,
-      "total": 136,
-      "reason": "Rebalance: 26.6% drift"
-    },
-    {
-      "date": "2026-11-02",
-      "symbol": "XLV",
-      "action": "SELL",
-      "shares": 7.185,
-      "price": 184.31,
-      "total": 1324.27,
-      "realizedPnL": 5.39,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-02",
-      "symbol": "MEOH",
-      "action": "SELL",
-      "shares": 17.7492,
-      "price": 68.905,
-      "total": 1223.01,
-      "realizedPnL": -0.8,
-      "reason": "Dropped out of top 8 picks"
-    },
     {
       "date": "2026-11-02",
       "symbol": "RIG",
@@ -1952,6 +1912,62 @@
       "price": 35.89,
       "total": 1067.66,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "ATRC",
+      "action": "SELL",
+      "shares": 15.1568,
+      "price": 61.51,
+      "total": 932.3,
+      "realizedPnL": -28.6,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "SCHD",
+      "action": "SELL",
+      "shares": 29.7481,
+      "price": 35.47,
+      "total": 1055.16,
+      "realizedPnL": -12.49,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "ZLAB",
+      "action": "BUY",
+      "shares": 37.8266,
+      "price": 24.97,
+      "total": 944.53,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "SOXX",
+      "action": "BUY",
+      "shares": 7.959,
+      "price": 131.86,
+      "total": 1049.48,
+      "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "SMCI",
+      "action": "BUY",
+      "shares": 4.1437,
+      "price": 23.08,
+      "total": 95.64,
+      "reason": "Rebalance: 10.1% drift"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "VG",
+      "action": "BUY",
+      "shares": 7.3292,
+      "price": 11.69,
+      "total": 85.68,
+      "reason": "Rebalance: 9.1% drift"
     }
   ],
   "history": [
@@ -3321,6 +3337,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2026-12-08",
+      "totalValue": 7871.08,
+      "cash": 23.96,
+      "positionsValue": 7847.12,
+      "positionCount": 8,
+      "tradesExecuted": 6,
+      "session": "open"
     }
   ]
 }
