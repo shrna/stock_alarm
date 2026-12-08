@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 23.961274146398523,
+  "cash": 52.298721232573484,
   "positions": [
     {
       "symbol": "SMCI",
       "shares": 40.92414566514702,
       "avgCost": 28.0149313575652,
-      "currentPrice": 23.08,
+      "currentPrice": 22.2701,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 24.37
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 62.49,
+      "currentPrice": 62.745,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 62.785
@@ -25,25 +25,16 @@
       "symbol": "VG",
       "shares": 80.79805662545708,
       "avgCost": 12.012797700052046,
-      "currentPrice": 11.69,
+      "currentPrice": 11.455,
       "type": "stock",
       "boughtAt": "2026-11-27",
       "previousClose": 12.265
     },
     {
-      "symbol": "XBI",
-      "shares": 6.393333511872034,
-      "avgCost": 164.29,
-      "currentPrice": 161.6,
-      "type": "etf",
-      "boughtAt": "2026-12-03",
-      "previousClose": 164.68
-    },
-    {
       "symbol": "PR",
       "shares": 44.54725327482977,
       "avgCost": 21.5702,
-      "currentPrice": 21.66,
+      "currentPrice": 21.765,
       "type": "stock",
       "boughtAt": "2026-12-04",
       "previousClose": 21.675
@@ -52,24 +43,32 @@
       "symbol": "OXY",
       "shares": 17.756503050701898,
       "avgCost": 54.115,
-      "currentPrice": 54.56,
+      "currentPrice": 54.51,
       "type": "stock",
       "boughtAt": "2026-12-04",
       "previousClose": 54.365
     },
     {
-      "symbol": "ZLAB",
-      "shares": 37.82656315384835,
-      "avgCost": 24.97,
-      "currentPrice": 24.97,
+      "symbol": "EXTR",
+      "shares": 30.357626995906493,
+      "avgCost": 30.82,
+      "currentPrice": 30.82,
       "type": "stock",
       "boughtAt": "2026-12-08"
     },
     {
-      "symbol": "SOXX",
-      "shares": 7.959024571107346,
-      "avgCost": 131.86,
-      "currentPrice": 131.86,
+      "symbol": "EWY",
+      "shares": 7.102897452353695,
+      "avgCost": 146.36,
+      "currentPrice": 146.36,
+      "type": "etf",
+      "boughtAt": "2026-12-08"
+    },
+    {
+      "symbol": "EEM",
+      "shares": 17.02665701540261,
+      "avgCost": 58.36,
+      "currentPrice": 58.36,
       "type": "etf",
       "boughtAt": "2026-12-08"
     }
@@ -1912,6 +1911,63 @@
       "price": 35.89,
       "total": 1067.66,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "XBI",
+      "action": "SELL",
+      "shares": 6.3933,
+      "price": 157.425,
+      "total": 1006.47,
+      "realizedPnL": -43.89,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "ZLAB",
+      "action": "SELL",
+      "shares": 37.8266,
+      "price": 25.05,
+      "total": 947.56,
+      "realizedPnL": 3.03,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "SOXX",
+      "action": "SELL",
+      "shares": 7.959,
+      "price": 131.07,
+      "total": 1043.19,
+      "realizedPnL": -6.29,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "EXTR",
+      "action": "BUY",
+      "shares": 30.3576,
+      "price": 30.82,
+      "total": 935.62,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "EWY",
+      "action": "BUY",
+      "shares": 7.1029,
+      "price": 146.36,
+      "total": 1039.58,
+      "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-08",
+      "symbol": "EEM",
+      "action": "BUY",
+      "shares": 17.0267,
+      "price": 58.36,
+      "total": 993.68,
+      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3284,11 +3340,11 @@
     },
     {
       "date": "2026-12-08",
-      "totalValue": 7871.08,
-      "cash": 23.96,
-      "positionsValue": 7847.12,
+      "totalValue": 7796.85,
+      "cash": 52.3,
+      "positionsValue": 7744.55,
       "positionCount": 8,
-      "tradesExecuted": 0,
+      "tradesExecuted": 6,
       "session": "open"
     }
   ]
