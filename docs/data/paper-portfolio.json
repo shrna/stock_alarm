@@ -1912,62 +1912,6 @@
       "price": 35.89,
       "total": 1067.66,
       "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "ATRC",
-      "action": "SELL",
-      "shares": 15.1568,
-      "price": 61.51,
-      "total": 932.3,
-      "realizedPnL": -28.6,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "SCHD",
-      "action": "SELL",
-      "shares": 29.7481,
-      "price": 35.47,
-      "total": 1055.16,
-      "realizedPnL": -12.49,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "ZLAB",
-      "action": "BUY",
-      "shares": 37.8266,
-      "price": 24.97,
-      "total": 944.53,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "SOXX",
-      "action": "BUY",
-      "shares": 7.959,
-      "price": 131.86,
-      "total": 1049.48,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "SMCI",
-      "action": "BUY",
-      "shares": 4.1437,
-      "price": 23.08,
-      "total": 95.64,
-      "reason": "Rebalance: 10.1% drift"
-    },
-    {
-      "date": "2026-12-08",
-      "symbol": "VG",
-      "action": "BUY",
-      "shares": 7.3292,
-      "price": 11.69,
-      "total": 85.68,
-      "reason": "Rebalance: 9.1% drift"
     }
   ],
   "history": [
@@ -3344,7 +3288,7 @@
       "cash": 23.96,
       "positionsValue": 7847.12,
       "positionCount": 8,
-      "tradesExecuted": 6,
+      "tradesExecuted": 0,
       "session": "open"
     }
   ]
