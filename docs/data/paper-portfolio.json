@@ -1,7 +1,7 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 52.298721232573484,
+  "cash": 51.41572971943492,
   "positions": [
     {
       "symbol": "SMCI",
@@ -31,15 +31,6 @@
       "previousClose": 11.42
     },
     {
-      "symbol": "PR",
-      "shares": 44.54725327482977,
-      "avgCost": 21.5702,
-      "currentPrice": 21.87,
-      "type": "stock",
-      "boughtAt": "2026-12-04",
-      "previousClose": 21.81
-    },
-    {
       "symbol": "OXY",
       "shares": 17.756503050701898,
       "avgCost": 54.115,
@@ -47,15 +38,6 @@
       "type": "stock",
       "boughtAt": "2026-12-04",
       "previousClose": 54.42
-    },
-    {
-      "symbol": "EXTR",
-      "shares": 30.357626995906493,
-      "avgCost": 30.82,
-      "currentPrice": 29.08,
-      "type": "stock",
-      "boughtAt": "2026-12-08",
-      "previousClose": 30.59
     },
     {
       "symbol": "EWY",
@@ -67,72 +49,31 @@
       "previousClose": 146.53
     },
     {
-      "symbol": "EEM",
-      "shares": 17.02665701540261,
-      "avgCost": 58.36,
-      "currentPrice": 59,
+      "symbol": "CNQ",
+      "shares": 19.761109965564,
+      "avgCost": 47.71,
+      "currentPrice": 47.71,
+      "type": "stock",
+      "boughtAt": "2026-12-10"
+    },
+    {
+      "symbol": "CBRS",
+      "shares": 8.892685874901513,
+      "avgCost": 106.02,
+      "currentPrice": 106.02,
+      "type": "stock",
+      "boughtAt": "2026-12-10"
+    },
+    {
+      "symbol": "SOXX",
+      "shares": 7.206926334705005,
+      "avgCost": 135.55,
+      "currentPrice": 135.55,
       "type": "etf",
-      "boughtAt": "2026-12-08",
-      "previousClose": 58.42
+      "boughtAt": "2026-12-10"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-02",
-      "symbol": "RIG",
-      "action": "SELL",
-      "shares": 177.3527,
-      "price": 6.54,
-      "total": 1159.89,
-      "realizedPnL": -63.92,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-02",
-      "symbol": "BMNR",
-      "action": "SELL",
-      "shares": 60.7691,
-      "price": 20.345,
-      "total": 1236.35,
-      "realizedPnL": 12.54,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-02",
-      "symbol": "MRVL",
-      "action": "BUY",
-      "shares": 6.7326,
-      "price": 179.4252,
-      "total": 1207.99,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-02",
-      "symbol": "ORCL",
-      "action": "BUY",
-      "shares": 9.8179,
-      "price": 123.04,
-      "total": 1207.99,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-02",
-      "symbol": "RDDT",
-      "action": "BUY",
-      "shares": 12.7979,
-      "price": 94.39,
-      "total": 1207.99,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-02",
-      "symbol": "SPY",
-      "action": "BUY",
-      "shares": 1.6588,
-      "price": 759.795,
-      "total": 1260.36,
-      "reason": "Top 3 ETF pick"
-    },
     {
       "date": "2026-11-02",
       "symbol": "INTC",
@@ -1971,6 +1912,63 @@
       "price": 58.36,
       "total": 993.68,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "PR",
+      "action": "SELL",
+      "shares": 44.5473,
+      "price": 21.87,
+      "total": 974.25,
+      "realizedPnL": 13.36,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "EXTR",
+      "action": "SELL",
+      "shares": 30.3576,
+      "price": 29.08,
+      "total": 882.8,
+      "realizedPnL": -52.82,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "EEM",
+      "action": "SELL",
+      "shares": 17.0267,
+      "price": 59,
+      "total": 1004.57,
+      "realizedPnL": 10.9,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CNQ",
+      "action": "BUY",
+      "shares": 19.7611,
+      "price": 47.71,
+      "total": 942.8,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "CBRS",
+      "action": "BUY",
+      "shares": 8.8927,
+      "price": 106.02,
+      "total": 942.8,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-10",
+      "symbol": "SOXX",
+      "action": "BUY",
+      "shares": 7.2069,
+      "price": 135.55,
+      "total": 976.9,
+      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3358,6 +3356,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2026-12-10",
+      "totalValue": 7856.69,
+      "cash": 51.42,
+      "positionsValue": 7805.27,
+      "positionCount": 8,
+      "tradesExecuted": 6,
+      "session": "open"
     }
   ]
 }
