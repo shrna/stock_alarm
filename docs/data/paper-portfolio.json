@@ -1913,53 +1913,6 @@
       "price": 58.36,
       "total": 993.68,
       "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "VG",
-      "action": "SELL",
-      "shares": 80.7981,
-      "price": 11.4,
-      "total": 921.1,
-      "realizedPnL": -49.51,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "CBRS",
-      "action": "SELL",
-      "shares": 8.8927,
-      "price": 100.69,
-      "total": 895.4,
-      "realizedPnL": -47.4,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "APH",
-      "action": "BUY",
-      "shares": 12.396,
-      "price": 73.26,
-      "total": 908.13,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "PR",
-      "action": "BUY",
-      "shares": 43.0802,
-      "price": 21.08,
-      "total": 908.13,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-12-11",
-      "symbol": "SOXX",
-      "action": "BUY",
-      "shares": 0.3812,
-      "price": 128.74,
-      "total": 49.07,
-      "reason": "Rebalance: 8.0% drift"
     }
   ],
   "history": [
@@ -3363,7 +3316,7 @@
       "cash": 2.58,
       "positionsValue": 7565.17,
       "positionCount": 8,
-      "tradesExecuted": 5,
+      "tradesExecuted": 0,
       "session": "open"
     }
   ]
