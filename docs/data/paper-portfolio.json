@@ -1,7 +1,7 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 51.41572971943492,
+  "cash": 2.5828698633622835,
   "positions": [
     {
       "symbol": "SMCI",
@@ -20,15 +20,6 @@
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 62.82
-    },
-    {
-      "symbol": "VG",
-      "shares": 80.79805662545708,
-      "avgCost": 12.012797700052046,
-      "currentPrice": 11.4,
-      "type": "stock",
-      "boughtAt": "2026-11-27",
-      "previousClose": 11.46
     },
     {
       "symbol": "OXY",
@@ -58,22 +49,29 @@
       "previousClose": 47.71
     },
     {
-      "symbol": "CBRS",
-      "shares": 8.892685874901513,
-      "avgCost": 106.02,
-      "currentPrice": 100.69,
-      "type": "stock",
-      "boughtAt": "2026-12-10",
-      "previousClose": 106.02
-    },
-    {
       "symbol": "SOXX",
-      "shares": 7.206926334705005,
-      "avgCost": 135.55,
+      "shares": 7.588117319666038,
+      "avgCost": 135.20789793459613,
       "currentPrice": 128.74,
       "type": "etf",
       "boughtAt": "2026-12-10",
       "previousClose": 135.55
+    },
+    {
+      "symbol": "APH",
+      "shares": 12.395991801298344,
+      "avgCost": 73.26,
+      "currentPrice": 73.26,
+      "type": "stock",
+      "boughtAt": "2026-12-11"
+    },
+    {
+      "symbol": "PR",
+      "shares": 43.0801878255748,
+      "avgCost": 21.08,
+      "currentPrice": 21.08,
+      "type": "stock",
+      "boughtAt": "2026-12-11"
     }
   ],
   "trades": [
@@ -1915,6 +1913,53 @@
       "price": 58.36,
       "total": 993.68,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "VG",
+      "action": "SELL",
+      "shares": 80.7981,
+      "price": 11.4,
+      "total": 921.1,
+      "realizedPnL": -49.51,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "CBRS",
+      "action": "SELL",
+      "shares": 8.8927,
+      "price": 100.69,
+      "total": 895.4,
+      "realizedPnL": -47.4,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "APH",
+      "action": "BUY",
+      "shares": 12.396,
+      "price": 73.26,
+      "total": 908.13,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "PR",
+      "action": "BUY",
+      "shares": 43.0802,
+      "price": 21.08,
+      "total": 908.13,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "SOXX",
+      "action": "BUY",
+      "shares": 0.3812,
+      "price": 128.74,
+      "total": 49.07,
+      "reason": "Rebalance: 8.0% drift"
     }
   ],
   "history": [
@@ -3315,11 +3360,11 @@
     {
       "date": "2026-12-11",
       "totalValue": 7567.75,
-      "cash": 51.42,
-      "positionsValue": 7516.34,
+      "cash": 2.58,
+      "positionsValue": 7565.17,
       "positionCount": 8,
-      "tradesExecuted": 0,
-      "session": "close"
+      "tradesExecuted": 5,
+      "session": "open"
     }
   ]
 }
