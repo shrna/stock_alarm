@@ -1,63 +1,105 @@
 {
-  "date": "2026-12-09T22:39:28.105Z",
+  "date": "2026-12-11T00:29:36.818Z",
   "stocks": [
     {
-      "symbol": "VG",
-      "name": "Venture Global, Inc.",
-      "price": 11.46,
-      "dayChangePct": 0.350262,
-      "marketCap": 28852258816,
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
-      "pe": 5.6732674,
-      "forwardPE": 6.769369,
-      "eps": 2.02,
-      "forwardEps": 1.69292,
-      "pegRatio": 2.08,
-      "beta": 0,
-      "priceToBook": 2.6069155,
-      "dividendYield": 0.0137,
-      "revenueGrowth": 0.429,
-      "earningsGrowth": 5,
-      "profitMargins": 0.31619,
-      "grossMargins": 0.48792,
-      "operatingMargins": 0.40004003,
-      "debtToEquity": 316.656,
-      "returnOnEquity": 0.46306,
-      "freeCashflow": -8146874880,
-      "totalRevenue": 18378000384,
-      "ebitda": 8370999808,
+      "symbol": "APH",
+      "name": "Amphenol Corporation",
+      "price": 73.26,
+      "dayChangePct": -5.2509,
+      "marketCap": 180898086912,
+      "sector": "Technology",
+      "industry": "Electronic Components",
+      "pe": 31.577587,
+      "forwardPE": 19.990995,
+      "eps": 2.32,
+      "forwardEps": 3.66465,
+      "pegRatio": 1.05,
+      "beta": 1.272,
+      "priceToBook": 10.560761,
+      "dividendYield": 0.0078,
+      "revenueGrowth": 0.651,
+      "earningsGrowth": 0.612,
+      "profitMargins": 0.17950001,
+      "grossMargins": 0.39209,
+      "operatingMargins": 0.28728,
+      "debtToEquity": 103.47,
+      "returnOnEquity": 0.40078,
+      "freeCashflow": 4296674816,
+      "totalRevenue": 33046900736,
+      "ebitda": 10917799936,
       "zacks": {
         "rank": 1,
         "label": "Strong Buy"
       },
-      "targetMean": 17.31579,
-      "targetHigh": 22,
-      "targetLow": 13,
+      "targetMean": 105.78947,
+      "targetHigh": 130,
+      "targetLow": 85,
       "strongBuy": 4,
-      "buy": 7,
-      "hold": 7,
+      "buy": 13,
+      "hold": 2,
       "sell": 0,
       "strongSell": 0,
-      "earningsDate": "2027-03-01T13:30:00.000Z",
-      "analysis": "Venture Global, Inc., a liquefied natural gas (LNG) company, engages in the ownership, development, construction, and operation of. Sector: Energy. Zacks #1 (Strong Buy). Analysts: 11 Buy vs 0 Sell. Target: $17 (+51.1%). Revenue: 43% YoY. EPS: $2.02. P/E: 5.7. Finviz: Buy (1.9). Earnings: Mar 1.",
+      "earningsDate": "2027-01-27T13:30:00.000Z",
+      "analysis": "Amphenol Corporation, together with its subsidiaries, designs, manufactures, and markets electrical, electronic, and fiber optic c. Sector: Technology. Zacks #1 (Strong Buy). Analysts: 17 Buy vs 0 Sell. Target: $106 (+44.4%). Revenue: 65% YoY. EPS: $2.32. P/E: 31.6. Finviz: Strong Buy (1.4). Earnings: Jan 27.",
+      "source": "growth_technology_stocks"
+    },
+    {
+      "symbol": "PR",
+      "name": "Permian Resources Corporation",
+      "price": 21.08,
+      "dayChangePct": -3.61226,
+      "marketCap": 17680340992,
+      "sector": "Energy",
+      "industry": "Oil & Gas E&P",
+      "pe": 10.810256,
+      "forwardPE": 7.8442464,
+      "eps": 1.95,
+      "forwardEps": 2.74613,
+      "pegRatio": 0.38,
+      "beta": 0.642,
+      "priceToBook": 1.4360651,
+      "dividendYield": 0.0293,
+      "revenueGrowth": 0.481,
+      "earningsGrowth": 5.125,
+      "profitMargins": 0.25038,
+      "grossMargins": 0.77141,
+      "operatingMargins": 0.35351002,
+      "debtToEquity": 26.323,
+      "returnOnEquity": 0.13949999,
+      "freeCashflow": 381848384,
+      "totalRevenue": 6373258752,
+      "ebitda": 4404825088,
+      "zacks": {
+        "rank": 1,
+        "label": "Strong Buy"
+      },
+      "targetMean": 28.3913,
+      "targetHigh": 33,
+      "targetLow": 25,
+      "strongBuy": 4,
+      "buy": 20,
+      "hold": 2,
+      "sell": 0,
+      "strongSell": 0,
+      "earningsDate": "2027-02-24T21:00:00.000Z",
+      "analysis": "Permian Resources Corporation, an independent oil and natural gas company, focuses on the development of crude oil and associated . Sector: Energy. Zacks #1 (Strong Buy). Analysts: 24 Buy vs 0 Sell. Target: $28 (+34.7%). Revenue: 48% YoY. EPS: $1.95. P/E: 10.8. Finviz: Strong Buy (1.2). Earnings: Feb 24.",
       "source": "undervalued_large_caps"
     },
     {
       "symbol": "SMCI",
       "name": "Super Micro Computer, Inc.",
-      "price": 23.87,
-      "dayChangePct": 6.848705,
-      "marketCap": 15735758848,
+      "price": 22.37,
+      "dayChangePct": -6.284038,
+      "marketCap": 14746916864,
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "pe": 5.0358653,
-      "forwardPE": 3.4369755,
+      "pe": 4.7194095,
+      "forwardPE": 3.2209947,
       "eps": 4.74,
       "forwardEps": 6.94506,
       "pegRatio": 0.06,
       "beta": 2.27,
-      "priceToBook": 1.3286947,
+      "priceToBook": 1.2451991,
       "dividendYield": 0,
       "revenueGrowth": 2.975,
       "earningsGrowth": 5.813,
@@ -82,25 +124,67 @@
       "sell": 2,
       "strongSell": 1,
       "earningsDate": "2027-02-02T21:00:00.000Z",
-      "analysis": "Super Micro Computer, Inc., together with its subsidiaries, develops and sells server and storage solutions based on modular and o. Sector: Technology. Zacks #1 (Strong Buy). Analysts: 4 Buy vs 3 Sell. Target: $44 (+82.7%). Revenue: 298% YoY. EPS: $4.74. P/E: 5.0. Finviz: Hold (2.9). Earnings: Feb 2.",
+      "analysis": "Super Micro Computer, Inc., together with its subsidiaries, develops and sells server and storage solutions based on modular and o. Sector: Technology. Zacks #1 (Strong Buy). Analysts: 4 Buy vs 3 Sell. Target: $44 (+94.9%). Revenue: 298% YoY. EPS: $4.74. P/E: 4.7. Finviz: Hold (2.9). Earnings: Feb 2.",
       "source": "undervalued_large_caps"
+    },
+    {
+      "symbol": "VSNT",
+      "name": "Versant Media Group, Inc.",
+      "price": 37.72,
+      "dayChangePct": 5.4220304,
+      "marketCap": 5156048384,
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "pe": 7.2538466,
+      "forwardPE": 4.8672915,
+      "eps": 5.2,
+      "forwardEps": 7.74969,
+      "pegRatio": 0,
+      "beta": 0,
+      "priceToBook": 0.64122397,
+      "dividendYield": 0.0427,
+      "revenueGrowth": -0.041,
+      "earningsGrowth": -0.387,
+      "profitMargins": 0.11094,
+      "grossMargins": 0.55976003,
+      "operatingMargins": 0.16098,
+      "debtToEquity": 38.922,
+      "returnOnEquity": 0.07876,
+      "freeCashflow": 1778249984,
+      "totalRevenue": 6535000064,
+      "ebitda": 2075000064,
+      "zacks": {
+        "rank": 1,
+        "label": "Strong Buy"
+      },
+      "targetMean": 44.11111,
+      "targetHigh": 63,
+      "targetLow": 38,
+      "strongBuy": 0,
+      "buy": 4,
+      "hold": 6,
+      "sell": 0,
+      "strongSell": 0,
+      "earningsDate": "2027-03-02T13:30:00.000Z",
+      "analysis": "Versant Media Group, Inc. Sector: Communication Services. Zacks #1 (Strong Buy). Analysts: 4 Buy vs 0 Sell. Target: $44 (+16.9%). Revenue: -4% YoY. EPS: $5.20. P/E: 7.3. Finviz: Buy (2.4). Earnings: Mar 2.",
+      "source": "day_gainers"
     },
     {
       "symbol": "CNQ",
       "name": "Canadian Natural Resources Limi",
-      "price": 47.71,
-      "dayChangePct": 0.866807,
-      "marketCap": 97096048640,
+      "price": 46.64,
+      "dayChangePct": -2.24272,
+      "marketCap": 94918459392,
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
-      "pe": 9.697154,
-      "forwardPE": 8.153367,
-      "eps": 4.92,
+      "pe": 9.460446,
+      "forwardPE": 7.97051,
+      "eps": 4.93,
       "forwardEps": 4.166786,
       "pegRatio": 0.43,
       "beta": 0.957,
-      "priceToBook": 2.9203198,
-      "dividendYield": 0.0374,
+      "priceToBook": 2.8548253,
+      "dividendYield": 0.037100002,
       "revenueGrowth": 0.344,
       "earningsGrowth": 4.046,
       "profitMargins": 0.2951,
@@ -115,118 +199,76 @@
         "rank": 1,
         "label": "Strong Buy"
       },
-      "targetMean": 48.659992,
-      "targetHigh": 56.11427,
-      "targetLow": 43.378483,
+      "targetMean": 48.278637,
+      "targetHigh": 55.674496,
+      "targetLow": 43.03852,
       "strongBuy": 2,
       "buy": 8,
       "hold": 13,
       "sell": 0,
       "strongSell": 0,
       "earningsDate": "2027-03-04T13:30:00.000Z",
-      "analysis": "Canadian Natural Resources Limited engages in the acquisition, exploration, development, production, marketing, and sale of crude . Sector: Energy. Zacks #1 (Strong Buy). Analysts: 10 Buy vs 0 Sell. Target: $49 (+2.0%). Revenue: 34% YoY. EPS: $4.92. P/E: 9.7. Finviz: Buy (2.2). Earnings: Mar 4.",
+      "analysis": "Canadian Natural Resources Limited engages in the acquisition, exploration, development, production, marketing, and sale of crude . Sector: Energy. Zacks #1 (Strong Buy). Analysts: 10 Buy vs 0 Sell. Target: $48 (+3.5%). Revenue: 34% YoY. EPS: $4.93. P/E: 9.5. Finviz: Buy (2.2). Earnings: Mar 4.",
       "source": "undervalued_large_caps"
     },
     {
-      "symbol": "CBRS",
-      "name": "Cerebras Systems Inc.",
-      "price": 106.02,
-      "dayChangePct": 10.219351,
-      "marketCap": 25763215360,
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor Manufactur",
+      "price": 324.26,
+      "dayChangePct": -4.73305,
+      "marketCap": 1681765826560,
       "sector": "Technology",
       "industry": "Semiconductors",
-      "pe": 0,
-      "forwardPE": 56.74009,
-      "eps": -5.06,
-      "forwardEps": 1.85737,
-      "pegRatio": 0,
-      "beta": 0,
-      "priceToBook": 2.8059494,
-      "dividendYield": 0,
-      "revenueGrowth": 0.553,
-      "earningsGrowth": 0,
-      "profitMargins": -0.86186,
-      "grossMargins": 0.29709,
-      "operatingMargins": -0.99258006,
-      "debtToEquity": 15.834,
-      "returnOnEquity": 0,
-      "freeCashflow": 0,
-      "totalRevenue": 755766976,
-      "ebitda": -661307008,
+      "pe": 20.785898,
+      "forwardPE": 13.848216,
+      "eps": 15.6,
+      "forwardEps": 23.41529,
+      "pegRatio": 0.63,
+      "beta": 1.236,
+      "priceToBook": 62.284397,
+      "dividendYield": 0.0112,
+      "revenueGrowth": 0.509,
+      "earningsGrowth": 0.687,
+      "profitMargins": 0.51116,
+      "grossMargins": 0.65846,
+      "operatingMargins": 0.57961,
+      "debtToEquity": 15.188,
+      "returnOnEquity": 0.4186,
+      "freeCashflow": 1042594725888,
+      "totalRevenue": 4944817553408,
+      "ebitda": 3600238510080,
       "zacks": {
         "rank": 2,
         "label": "Buy"
       },
-      "targetMean": 200.92308,
-      "targetHigh": 280,
-      "targetLow": 105,
-      "strongBuy": 3,
-      "buy": 9,
+      "targetMean": 590.09296,
+      "targetHigh": 1000,
+      "targetLow": 440,
+      "strongBuy": 6,
+      "buy": 14,
       "hold": 1,
       "sell": 0,
       "strongSell": 0,
-      "earningsDate": "2027-03-18T20:00:00.000Z",
-      "analysis": "Cerebras Systems Inc. Sector: Technology. Zacks #2 (Buy). Analysts: 12 Buy vs 0 Sell. Target: $201 (+89.5%). Revenue: 55% YoY. EPS: $-5.06. Finviz: Strong Buy (1.4). Earnings: Mar 18.",
-      "source": "day_gainers"
-    },
-    {
-      "symbol": "DNTH",
-      "name": "Dianthus Therapeutics, Inc.",
-      "price": 98.09,
-      "dayChangePct": 20.964361,
-      "marketCap": 5523713536,
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "pe": 0,
-      "forwardPE": -23.15874,
-      "eps": -4.08,
-      "forwardEps": -4.23555,
-      "pegRatio": 0,
-      "beta": 0.108,
-      "priceToBook": 4.4481225,
-      "dividendYield": 0,
-      "revenueGrowth": 2.056,
-      "earningsGrowth": 0,
-      "profitMargins": 0,
-      "grossMargins": 1,
-      "operatingMargins": -86.838844,
-      "debtToEquity": 0.097,
-      "returnOnEquity": -0.22610001,
-      "freeCashflow": -109141504,
-      "totalRevenue": 2718000,
-      "ebitda": -235895008,
-      "zacks": {
-        "rank": 2,
-        "label": "Buy"
-      },
-      "targetMean": 139.25,
-      "targetHigh": 200,
-      "targetLow": 113,
-      "strongBuy": 1,
-      "buy": 16,
-      "hold": 0,
-      "sell": 0,
-      "strongSell": 0,
-      "earningsDate": "2027-03-09T21:00:00.000Z",
-      "analysis": "Dianthus Therapeutics, Inc., a clinical-stage biotechnology company, engages in the development of therapies for patients with sev. Sector: Healthcare. Zacks #2 (Buy). Analysts: 17 Buy vs 0 Sell. Target: $139 (+42.0%). Revenue: 206% YoY. EPS: $-4.08. Finviz: Strong Buy (1.1). Earnings: Mar 9.",
-      "source": "day_gainers"
+      "earningsDate": "2027-01-14T13:30:00.000Z",
+      "analysis": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integ. Sector: Technology. Zacks #2 (Buy). Analysts: 20 Buy vs 0 Sell. Target: $590 (+82.0%). Revenue: 51% YoY. EPS: $15.60. P/E: 20.8. Finviz: Strong Buy (1.3). Earnings: Jan 14.",
+      "source": "growth_technology_stocks"
     },
     {
       "symbol": "OXY",
       "name": "Occidental Petroleum Corporatio",
-      "price": 54.4,
-      "dayChangePct": -0.036745,
-      "marketCap": 54394273792,
+      "price": 52.58,
+      "dayChangePct": -2.84552,
+      "marketCap": 52574466048,
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
-      "pe": 12.142858,
-      "forwardPE": 10.150106,
-      "eps": 4.48,
-      "forwardEps": 5.35955,
+      "pe": 11.710468,
+      "forwardPE": 9.959088,
+      "eps": 4.49,
+      "forwardEps": 5.2796,
       "pegRatio": 0.07,
       "beta": 0.201,
-      "priceToBook": 1.5593201,
-      "dividendYield": 0.020499999,
+      "priceToBook": 1.5071517,
+      "dividendYield": 0.020599999,
       "revenueGrowth": 0.19,
       "earningsGrowth": 1.494,
       "profitMargins": 0.32953998,
@@ -241,34 +283,76 @@
         "rank": 2,
         "label": "Buy"
       },
-      "targetMean": 71.11111,
+      "targetMean": 70.39286,
       "targetHigh": 90,
       "targetLow": 60,
       "strongBuy": 3,
       "buy": 9,
-      "hold": 16,
+      "hold": 17,
       "sell": 0,
       "strongSell": 0,
       "earningsDate": "2027-02-17T21:00:00.000Z",
-      "analysis": "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil . Sector: Energy. Zacks #2 (Buy). Analysts: 12 Buy vs 0 Sell. Target: $71 (+30.7%). Revenue: 19% YoY. EPS: $4.48. P/E: 12.1. Finviz: Buy (2.2). Earnings: Feb 17.",
+      "analysis": "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil . Sector: Energy. Zacks #2 (Buy). Analysts: 12 Buy vs 0 Sell. Target: $70 (+33.9%). Revenue: 19% YoY. EPS: $4.49. P/E: 11.7. Finviz: Buy (2.2). Earnings: Feb 17.",
       "source": "undervalued_large_caps"
+    },
+    {
+      "symbol": "SOFI",
+      "name": "SoFi Technologies, Inc.",
+      "price": 12.65,
+      "dayChangePct": -5.101278,
+      "marketCap": 16417680384,
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "pe": 22.999998,
+      "forwardPE": 14.094079,
+      "eps": 0.55,
+      "forwardEps": 0.89754,
+      "pegRatio": 4.96,
+      "beta": 2.283,
+      "priceToBook": 1.4521868,
+      "dividendYield": 0,
+      "revenueGrowth": 0.439,
+      "earningsGrowth": 0.644,
+      "profitMargins": 0.15745,
+      "grossMargins": 0.84154,
+      "operatingMargins": 0.19354,
+      "debtToEquity": 35.252,
+      "returnOnEquity": 0.07351,
+      "freeCashflow": 0,
+      "totalRevenue": 4686398976,
+      "ebitda": 0,
+      "zacks": {
+        "rank": 2,
+        "label": "Buy"
+      },
+      "targetMean": 20.55909,
+      "targetHigh": 30,
+      "targetLow": 12,
+      "strongBuy": 5,
+      "buy": 6,
+      "hold": 10,
+      "sell": 2,
+      "strongSell": 1,
+      "earningsDate": "2027-01-29T13:30:00.000Z",
+      "analysis": "SoFi Technologies, Inc. Sector: Financial Services. Zacks #2 (Buy). Analysts: 11 Buy vs 3 Sell. Target: $21 (+62.5%). Revenue: 44% YoY. EPS: $0.55. P/E: 23.0. Finviz: Buy (2.5). Earnings: Jan 29.",
+      "source": "most_actives"
     },
     {
       "symbol": "NLY",
       "name": "Annaly Capital Management Inc.",
-      "price": 17.32,
-      "dayChangePct": 1.46456,
-      "marketCap": 13645786112,
+      "price": 17.55,
+      "dayChangePct": 1.32794,
+      "marketCap": 13826994176,
       "sector": "Real Estate",
       "industry": "REIT - Mortgage",
-      "pe": 12.027777,
-      "forwardPE": 5.5444403,
+      "pe": 12.187499,
+      "forwardPE": 5.618067,
       "eps": 1.44,
       "forwardEps": 3.12385,
       "pegRatio": 0.04,
       "beta": 1.303,
-      "priceToBook": 0.9695477,
-      "dividendYield": 0.174,
+      "priceToBook": 0.9824227,
+      "dividendYield": 0.1757,
       "revenueGrowth": 0,
       "earningsGrowth": 0,
       "profitMargins": 0.8027,
@@ -292,109 +376,25 @@
       "sell": 0,
       "strongSell": 0,
       "earningsDate": "2027-01-27T21:00:00.000Z",
-      "analysis": "Annaly Capital Management, Inc., a diversified capital manager, engages in the residential mortgage finance business. Sector: Real Estate. Zacks #2 (Buy). Analysts: 9 Buy vs 0 Sell. Target: $21 (+21.8%). EPS: $1.44. P/E: 12.0. Finviz: Buy (1.6). Earnings: Jan 27.",
+      "analysis": "Annaly Capital Management, Inc., a diversified capital manager, engages in the residential mortgage finance business. Sector: Real Estate. Zacks #2 (Buy). Analysts: 9 Buy vs 0 Sell. Target: $21 (+20.2%). EPS: $1.44. P/E: 12.2. Finviz: Buy (1.6). Earnings: Jan 27.",
       "source": "undervalued_large_caps"
-    },
-    {
-      "symbol": "SOFI",
-      "name": "SoFi Technologies, Inc.",
-      "price": 13.33,
-      "dayChangePct": 1.911315,
-      "marketCap": 17300211712,
-      "sector": "Financial Services",
-      "industry": "Credit Services",
-      "pe": 24.236362,
-      "forwardPE": 14.8517065,
-      "eps": 0.55,
-      "forwardEps": 0.89754,
-      "pegRatio": 5.06,
-      "beta": 2.283,
-      "priceToBook": 1.530249,
-      "dividendYield": 0,
-      "revenueGrowth": 0.439,
-      "earningsGrowth": 0.644,
-      "profitMargins": 0.15745,
-      "grossMargins": 0.84154,
-      "operatingMargins": 0.19354,
-      "debtToEquity": 35.252,
-      "returnOnEquity": 0.07351,
-      "freeCashflow": 0,
-      "totalRevenue": 4686398976,
-      "ebitda": 0,
-      "zacks": {
-        "rank": 2,
-        "label": "Buy"
-      },
-      "targetMean": 20.60455,
-      "targetHigh": 30,
-      "targetLow": 12,
-      "strongBuy": 5,
-      "buy": 6,
-      "hold": 9,
-      "sell": 2,
-      "strongSell": 2,
-      "earningsDate": "2027-01-29T13:30:00.000Z",
-      "analysis": "SoFi Technologies, Inc. Sector: Financial Services. Zacks #2 (Buy). Analysts: 11 Buy vs 4 Sell. Target: $21 (+54.6%). Revenue: 44% YoY. EPS: $0.55. P/E: 24.2. Finviz: Hold (2.5). Earnings: Jan 29.",
-      "source": "most_actives"
-    },
-    {
-      "symbol": "NAVN",
-      "name": "Navan, Inc.",
-      "price": 33.84,
-      "dayChangePct": 17.704348,
-      "marketCap": 8812291072,
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "pe": 0,
-      "forwardPE": 73.52366,
-      "eps": -1.38,
-      "forwardEps": 0.40276,
-      "pegRatio": 0,
-      "beta": 0,
-      "priceToBook": 6.685105,
-      "dividendYield": 0,
-      "revenueGrowth": 0.403,
-      "earningsGrowth": 0,
-      "profitMargins": -0.14581999,
-      "grossMargins": 0.74063003,
-      "operatingMargins": -0.13845,
-      "debtToEquity": 14.062,
-      "returnOnEquity": -0.10090999,
-      "freeCashflow": 69844128,
-      "totalRevenue": 904412992,
-      "ebitda": -79371000,
-      "zacks": {
-        "rank": 2,
-        "label": "Buy"
-      },
-      "targetMean": 37,
-      "targetHigh": 42,
-      "targetLow": 31,
-      "strongBuy": 4,
-      "buy": 11,
-      "hold": 0,
-      "sell": 0,
-      "strongSell": 0,
-      "earningsDate": "2027-03-24T20:00:00.000Z",
-      "analysis": "Navan, Inc. Sector: Technology. Zacks #2 (Buy). Analysts: 15 Buy vs 0 Sell. Target: $37 (+9.3%). Revenue: 40% YoY. EPS: $-1.38. Finviz: Strong Buy (1.0). Earnings: Mar 24.",
-      "source": "day_gainers"
     },
     {
       "symbol": "HST",
       "name": "Host Hotels & Resorts, Inc.",
-      "price": 25.66,
-      "dayChangePct": -1.4592974,
-      "marketCap": 17822251008,
+      "price": 25.28,
+      "dayChangePct": -1.4809009,
+      "marketCap": 17558321152,
       "sector": "Real Estate",
       "industry": "REIT - Hotel & Motel",
-      "pe": 18.867647,
-      "forwardPE": 21.918324,
+      "pe": 18.588236,
+      "forwardPE": 21.593735,
       "eps": 1.36,
       "forwardEps": 1.17071,
       "pegRatio": 0.39,
       "beta": 1.102,
-      "priceToBook": 2.772256,
-      "dividendYield": 0.0309,
+      "priceToBook": 2.7312016,
+      "dividendYield": 0.0307,
       "revenueGrowth": 0.014,
       "earningsGrowth": -0.565,
       "profitMargins": 0.14969,
@@ -418,17 +418,117 @@
       "sell": 0,
       "strongSell": 0,
       "earningsDate": "2027-02-10T21:00:00.000Z",
-      "analysis": "Host Hotels & Resorts, Inc. Sector: Real Estate. Zacks #2 (Buy). Analysts: 12 Buy vs 0 Sell. Target: $27 (+5.0%). Revenue: 1% YoY. EPS: $1.36. P/E: 18.9. Finviz: Buy (2.0). Earnings: Feb 10.",
+      "analysis": "Host Hotels & Resorts, Inc. Sector: Real Estate. Zacks #2 (Buy). Analysts: 12 Buy vs 0 Sell. Target: $27 (+6.6%). Revenue: 1% YoY. EPS: $1.36. P/E: 18.6. Finviz: Buy (2.0). Earnings: Feb 10.",
       "source": "undervalued_large_caps"
     }
   ],
   "etfs": [
     {
+      "symbol": "XLE",
+      "name": "State Street Energy Select Sect",
+      "price": 61.79,
+      "dayChangePct": -1.6396,
+      "fiftyTwoWeekChangePct": 36.68407,
+      "category": "Equity Energy",
+      "fundFamily": "State Street Investment Management",
+      "legalType": "Exchange Traded Fund",
+      "expenseRatio": 0.0008,
+      "yield": 0.024500001,
+      "totalAssets": 39193612288,
+      "beta": -0.04,
+      "holdings": [
+        {
+          "symbol": "XOM",
+          "name": "ExxonMobil Holdings Corp",
+          "pct": 0.235992
+        },
+        {
+          "symbol": "CVX",
+          "name": "Chevron Corp",
+          "pct": 0.1854586
+        },
+        {
+          "symbol": "COP",
+          "name": "ConocoPhillips",
+          "pct": 0.0736627
+        },
+        {
+          "symbol": "PSX",
+          "name": "Phillips 66",
+          "pct": 0.0442773
+        },
+        {
+          "symbol": "MPC",
+          "name": "Marathon Petroleum Corp",
+          "pct": 0.043685097
+        },
+        {
+          "symbol": "WMB",
+          "name": "Williams Companies Inc",
+          "pct": 0.0422733
+        },
+        {
+          "symbol": "EOG",
+          "name": "EOG Resources Inc",
+          "pct": 0.041936997
+        },
+        {
+          "symbol": "VLO",
+          "name": "Valero Energy Corp",
+          "pct": 0.041001603
+        },
+        {
+          "symbol": "SLB",
+          "name": "SLB Ltd",
+          "pct": 0.0387022
+        },
+        {
+          "symbol": "KMI",
+          "name": "Kinder Morgan Inc Class P",
+          "pct": 0.033067502
+        }
+      ],
+      "topHoldings": [
+        "ExxonMobil Holdings Corp",
+        "Chevron Corp",
+        "ConocoPhillips",
+        "Phillips 66",
+        "Marathon Petroleum Corp"
+      ],
+      "sectorWeightings": [
+        {
+          "sector": "energy",
+          "pct": 1
+        }
+      ],
+      "returns": {
+        "ytd": 0.4185212,
+        "oneMonth": -0.1112344,
+        "threeMonth": -0.0209909,
+        "oneYear": 0.4142633,
+        "threeYear": 0.17370991,
+        "fiveYear": 0.2212568
+      },
+      "risk": {
+        "alpha": 14.54,
+        "beta": -0.04,
+        "sharpe": 0.63,
+        "stdDev": 22.44,
+        "rSquared": 0.03,
+        "treynor": -353.38
+      },
+      "zacks": {
+        "rank": 1,
+        "label": "Strong Buy"
+      },
+      "analysis": "State Street Energy Select Sect (Equity Energy). By State Street Investment Management. 52wk: +36.7%. YTD: 41.9%. Yield: 2.45%. ER: 0.08%. AUM: $39.2B. Sharpe: 0.63. Zacks #1 (Strong Buy). Top: ExxonMobil Holdings Corp, Chevron Corp, ConocoPhillips. $61.79 (-1.6% today)."
+    },
+    {
       "symbol": "EWY",
       "name": "iShares MSCI South Korea ETF",
-      "price": 150.86,
-      "dayChangePct": 2.95503,
-      "fiftyTwoWeekChangePct": 51.452194,
+      "price": 142.93,
+      "dayChangePct": -5.25653,
+      "fiftyTwoWeekChangePct": 58.866894,
       "category": "Focused Region",
       "fundFamily": "iShares",
       "legalType": "Exchange Traded Fund",
@@ -557,494 +657,14 @@
         "rank": 2,
         "label": "Buy"
       },
-      "analysis": "iShares MSCI South Korea ETF (Focused Region). By iShares. 52wk: +51.5%. Yield: 1.40%. ER: 0.59%. AUM: $21.2B. Zacks #2 (Buy). Top: SK hynix Inc, Samsung Electronics Co Ltd, SK Square. $150.86 (+3.0% today)."
-    },
-    {
-      "symbol": "SOXX",
-      "name": "iShares PHLX SOX Semiconductor ",
-      "price": 135.55,
-      "dayChangePct": 3.512796,
-      "fiftyTwoWeekChangePct": 24.189926,
-      "category": "Technology",
-      "fundFamily": "iShares",
-      "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.0033000002,
-      "yield": 0.003,
-      "totalAssets": 38023151616,
-      "beta": 2.58,
-      "holdings": [
-        {
-          "symbol": "AMD",
-          "name": "Advanced Micro Devices Inc",
-          "pct": 0.0889152
-        },
-        {
-          "symbol": "AVGO",
-          "name": "Broadcom Inc",
-          "pct": 0.0856753
-        },
-        {
-          "symbol": "MU",
-          "name": "Micron Technology Inc",
-          "pct": 0.070461705
-        },
-        {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "pct": 0.0676025
-        },
-        {
-          "symbol": "INTC",
-          "name": "Intel Corp",
-          "pct": 0.0647091
-        },
-        {
-          "symbol": "TXN",
-          "name": "Texas Instruments Inc",
-          "pct": 0.0533313
-        },
-        {
-          "symbol": "QCOM",
-          "name": "Qualcomm Inc",
-          "pct": 0.0489912
-        },
-        {
-          "symbol": "ADI",
-          "name": "Analog Devices Inc",
-          "pct": 0.047396403
-        },
-        {
-          "symbol": "NXPI",
-          "name": "NXP Semiconductors NV",
-          "pct": 0.0422709
-        },
-        {
-          "symbol": "MPWR",
-          "name": "Monolithic Power Systems Inc",
-          "pct": 0.0421912
-        }
-      ],
-      "topHoldings": [
-        "Advanced Micro Devices Inc",
-        "Broadcom Inc",
-        "Micron Technology Inc",
-        "NVIDIA Corp",
-        "Intel Corp"
-      ],
-      "sectorWeightings": [
-        {
-          "sector": "technology",
-          "pct": 1
-        }
-      ],
-      "returns": {
-        "ytd": 0.37623218,
-        "oneMonth": -0.1227705,
-        "threeMonth": -0.1901577,
-        "oneYear": 0.39742538,
-        "threeYear": 0.3494417,
-        "fiveYear": 0.195221
-      },
-      "risk": {
-        "alpha": 1.53,
-        "beta": 2.58,
-        "sharpe": 0.83,
-        "stdDev": 39.7,
-        "rSquared": 53.47,
-        "treynor": 11.77
-      },
-      "zacks": {
-        "rank": 1,
-        "label": "Strong Buy"
-      },
-      "analysis": "iShares PHLX SOX Semiconductor  (Technology). By iShares. 52wk: +24.2%. YTD: 37.6%. Yield: 0.30%. ER: 0.33%. AUM: $38.0B. Sharpe: 0.83. Zacks #1 (Strong Buy). Top: Advanced Micro Devices Inc, Broadcom Inc, Micron Technology Inc. $135.55 (+3.5% today)."
-    },
-    {
-      "symbol": "XLE",
-      "name": "State Street Energy Select Sect",
-      "price": 62.82,
-      "dayChangePct": 0.255346,
-      "fiftyTwoWeekChangePct": 35.686447,
-      "category": "Equity Energy",
-      "fundFamily": "State Street Investment Management",
-      "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.0008,
-      "yield": 0.024500001,
-      "totalAssets": 39193612288,
-      "beta": -0.04,
-      "holdings": [
-        {
-          "symbol": "XOM",
-          "name": "ExxonMobil Holdings Corp",
-          "pct": 0.235992
-        },
-        {
-          "symbol": "CVX",
-          "name": "Chevron Corp",
-          "pct": 0.1854586
-        },
-        {
-          "symbol": "COP",
-          "name": "ConocoPhillips",
-          "pct": 0.0736627
-        },
-        {
-          "symbol": "PSX",
-          "name": "Phillips 66",
-          "pct": 0.0442773
-        },
-        {
-          "symbol": "MPC",
-          "name": "Marathon Petroleum Corp",
-          "pct": 0.043685097
-        },
-        {
-          "symbol": "WMB",
-          "name": "Williams Companies Inc",
-          "pct": 0.0422733
-        },
-        {
-          "symbol": "EOG",
-          "name": "EOG Resources Inc",
-          "pct": 0.041936997
-        },
-        {
-          "symbol": "VLO",
-          "name": "Valero Energy Corp",
-          "pct": 0.041001603
-        },
-        {
-          "symbol": "SLB",
-          "name": "SLB Ltd",
-          "pct": 0.0387022
-        },
-        {
-          "symbol": "KMI",
-          "name": "Kinder Morgan Inc Class P",
-          "pct": 0.033067502
-        }
-      ],
-      "topHoldings": [
-        "ExxonMobil Holdings Corp",
-        "Chevron Corp",
-        "ConocoPhillips",
-        "Phillips 66",
-        "Marathon Petroleum Corp"
-      ],
-      "sectorWeightings": [
-        {
-          "sector": "energy",
-          "pct": 1
-        }
-      ],
-      "returns": {
-        "ytd": 0.4185212,
-        "oneMonth": -0.1112344,
-        "threeMonth": -0.0209909,
-        "oneYear": 0.4142633,
-        "threeYear": 0.17370991,
-        "fiveYear": 0.2212568
-      },
-      "risk": {
-        "alpha": 14.54,
-        "beta": -0.04,
-        "sharpe": 0.63,
-        "stdDev": 22.44,
-        "rSquared": 0.03,
-        "treynor": -353.38
-      },
-      "zacks": {
-        "rank": 1,
-        "label": "Strong Buy"
-      },
-      "analysis": "State Street Energy Select Sect (Equity Energy). By State Street Investment Management. 52wk: +35.7%. YTD: 41.9%. Yield: 2.45%. ER: 0.08%. AUM: $39.2B. Sharpe: 0.63. Zacks #1 (Strong Buy). Top: ExxonMobil Holdings Corp, Chevron Corp, ConocoPhillips. $62.82 (+0.3% today)."
-    },
-    {
-      "symbol": "FLKR",
-      "name": "Franklin FTSE South Korea ETF",
-      "price": 50.19,
-      "dayChangePct": 2.93273,
-      "fiftyTwoWeekChangePct": 51.42857,
-      "category": "Focused Region",
-      "fundFamily": "Franklin Templeton, Inc",
-      "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.00090000004,
-      "yield": 0.0308,
-      "totalAssets": 1718561792,
-      "beta": 2.88,
-      "holdings": [
-        {
-          "symbol": "000660.KQ",
-          "name": "SK hynix Inc",
-          "pct": 0.1772655
-        },
-        {
-          "symbol": "005930.KQ",
-          "name": "Samsung Electronics Co Ltd",
-          "pct": 0.1698675
-        },
-        {
-          "symbol": "402340.KQ",
-          "name": "SK Square",
-          "pct": 0.0393309
-        },
-        {
-          "symbol": "009150.KQ",
-          "name": "Samsung Electro-Mechanics Co Ltd",
-          "pct": 0.0288166
-        },
-        {
-          "symbol": "105560.KQ",
-          "name": "KB Financial Group Inc",
-          "pct": 0.0283251
-        },
-        {
-          "symbol": "005935",
-          "name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-          "pct": 0.0239951
-        },
-        {
-          "symbol": "005380.KQ",
-          "name": "Hyundai Motor Co",
-          "pct": 0.0216009
-        },
-        {
-          "symbol": "055550.KQ",
-          "name": "Shinhan Financial Group Co Ltd",
-          "pct": 0.020359099
-        },
-        {
-          "symbol": "068270.KS",
-          "name": "Celltrion Inc",
-          "pct": 0.0187922
-        },
-        {
-          "symbol": "086790.KQ",
-          "name": "Hana Financial Group Inc",
-          "pct": 0.0177167
-        }
-      ],
-      "topHoldings": [
-        "SK hynix Inc",
-        "Samsung Electronics Co Ltd",
-        "SK Square",
-        "Samsung Electro-Mechanics Co Ltd",
-        "KB Financial Group Inc"
-      ],
-      "sectorWeightings": [
-        {
-          "sector": "technology",
-          "pct": 0.443
-        },
-        {
-          "sector": "industrials",
-          "pct": 0.17790002
-        },
-        {
-          "sector": "financial services",
-          "pct": 0.1748
-        },
-        {
-          "sector": "consumer cyclical",
-          "pct": 0.0608
-        },
-        {
-          "sector": "healthcare",
-          "pct": 0.044099998
-        },
-        {
-          "sector": "communication services",
-          "pct": 0.0321
-        },
-        {
-          "sector": "consumer defensive",
-          "pct": 0.0249
-        },
-        {
-          "sector": "basic materials",
-          "pct": 0.024600001
-        },
-        {
-          "sector": "energy",
-          "pct": 0.0093
-        },
-        {
-          "sector": "utilities",
-          "pct": 0.0046
-        },
-        {
-          "sector": "realestate",
-          "pct": 0.0038
-        }
-      ],
-      "returns": {
-        "ytd": null,
-        "oneMonth": null,
-        "threeMonth": null,
-        "oneYear": null,
-        "threeYear": null,
-        "fiveYear": null
-      },
-      "risk": {
-        "alpha": null,
-        "beta": null,
-        "sharpe": null,
-        "stdDev": null,
-        "rSquared": null,
-        "treynor": null
-      },
-      "zacks": {
-        "rank": 2,
-        "label": "Buy"
-      },
-      "analysis": "Franklin FTSE South Korea ETF (Focused Region). By Franklin Templeton, Inc. 52wk: +51.4%. Yield: 3.08%. ER: 0.09%. AUM: $1.7B. Zacks #2 (Buy). Top: SK hynix Inc, Samsung Electronics Co Ltd, SK Square. $50.19 (+2.9% today)."
-    },
-    {
-      "symbol": "IWM",
-      "name": "iShares Russell 2000 Index Fund",
-      "price": 272.44,
-      "dayChangePct": 0.720918,
-      "fiftyTwoWeekChangePct": 6.1536074,
-      "category": "Small Blend",
-      "fundFamily": "iShares",
-      "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.0019,
-      "yield": 0.01,
-      "totalAssets": 76071895040,
-      "beta": 1.28,
-      "holdings": [
-        {
-          "symbol": "GKOS",
-          "name": "Glaukos Corp",
-          "pct": 0.0052128
-        },
-        {
-          "symbol": "FROG",
-          "name": "JFrog Ltd Ordinary Shares",
-          "pct": 0.0044012
-        },
-        {
-          "symbol": "BTSG",
-          "name": "BrightSpring Health Services Inc",
-          "pct": 0.0038420002
-        },
-        {
-          "symbol": "HZN",
-          "name": "Bright Horizon Energy Corp",
-          "pct": 0.0038393
-        },
-        {
-          "symbol": "KYMR",
-          "name": "Kymera Therapeutics Inc Ordinary Shares",
-          "pct": 0.0037342
-        },
-        {
-          "symbol": "TGTX",
-          "name": "TG Therapeutics Inc",
-          "pct": 0.0034531
-        },
-        {
-          "symbol": "MOG-A",
-          "name": "Moog Inc Class A",
-          "pct": 0.0033691002
-        },
-        {
-          "symbol": "VSAT",
-          "name": "Viasat Inc",
-          "pct": 0.0032783
-        },
-        {
-          "symbol": "UMBF",
-          "name": "UMB Financial Corp",
-          "pct": 0.0032735
-        },
-        {
-          "symbol": "PRAX",
-          "name": "Praxis Precision Medicines Inc Ordinary Shares",
-          "pct": 0.0031988001
-        }
-      ],
-      "topHoldings": [
-        "Glaukos Corp",
-        "JFrog Ltd Ordinary Shares",
-        "BrightSpring Health Services Inc",
-        "Bright Horizon Energy Corp",
-        "Kymera Therapeutics Inc Ordinary Shares"
-      ],
-      "sectorWeightings": [
-        {
-          "sector": "healthcare",
-          "pct": 0.2191
-        },
-        {
-          "sector": "financial services",
-          "pct": 0.1808
-        },
-        {
-          "sector": "technology",
-          "pct": 0.1356
-        },
-        {
-          "sector": "industrials",
-          "pct": 0.1279
-        },
-        {
-          "sector": "consumer cyclical",
-          "pct": 0.0955
-        },
-        {
-          "sector": "realestate",
-          "pct": 0.0657
-        },
-        {
-          "sector": "energy",
-          "pct": 0.0582
-        },
-        {
-          "sector": "basic materials",
-          "pct": 0.0392
-        },
-        {
-          "sector": "utilities",
-          "pct": 0.0295
-        },
-        {
-          "sector": "consumer defensive",
-          "pct": 0.026300002
-        },
-        {
-          "sector": "communication services",
-          "pct": 0.0223
-        }
-      ],
-      "returns": {
-        "ytd": 0.1194772,
-        "oneMonth": -0.020242902,
-        "threeMonth": -0.0663887,
-        "oneYear": 0.1126877,
-        "threeYear": 0.1637864,
-        "fiveYear": 0.059288003
-      },
-      "risk": {
-        "alpha": -4.51,
-        "beta": 1.28,
-        "sharpe": 0.67,
-        "stdDev": 18.51,
-        "rSquared": 69.61,
-        "treynor": 9.26
-      },
-      "zacks": {
-        "rank": 2,
-        "label": "Buy"
-      },
-      "analysis": "iShares Russell 2000 Index Fund (Small Blend). By iShares. 52wk: +6.2%. YTD: 11.9%. Yield: 1.00%. ER: 0.19%. AUM: $76.1B. Sharpe: 0.67. Zacks #2 (Buy). Top: Glaukos Corp, JFrog Ltd Ordinary Shares, BrightSpring Health Services Inc. $272.44 (+0.7% today)."
+      "analysis": "iShares MSCI South Korea ETF (Focused Region). By iShares. 52wk: +58.9%. Yield: 1.40%. ER: 0.59%. AUM: $21.2B. Zacks #2 (Buy). Top: SK hynix Inc, Samsung Electronics Co Ltd, SK Square. $142.93 (-5.3% today)."
     },
     {
       "symbol": "XBI",
       "name": "State Street SPDR S&P Biotech E",
-      "price": 160.52,
-      "dayChangePct": 1.87218,
-      "fiftyTwoWeekChangePct": 29.102825,
+      "price": 156.48,
+      "dayChangePct": -2.51683,
+      "fiftyTwoWeekChangePct": 30.482853,
       "category": "Health",
       "fundFamily": "State Street Investment Management",
       "legalType": "Exchange Traded Fund",
@@ -1141,79 +761,79 @@
         "rank": 3,
         "label": "Hold"
       },
-      "analysis": "State Street SPDR S&P Biotech E (Health). By State Street Investment Management. 52wk: +29.1%. YTD: 31.5%. Yield: 0.34%. ER: 0.35%. AUM: $10.9B. Sharpe: 1.00. Zacks #3 (Hold). Top: Moderna Inc, Insmed Inc, TG Therapeutics Inc. $160.52 (+1.9% today)."
+      "analysis": "State Street SPDR S&P Biotech E (Health). By State Street Investment Management. 52wk: +30.5%. YTD: 31.5%. Yield: 0.34%. ER: 0.35%. AUM: $10.9B. Sharpe: 1.00. Zacks #3 (Hold). Top: Moderna Inc, Insmed Inc, TG Therapeutics Inc. $156.48 (-2.5% today)."
     },
     {
-      "symbol": "SMH",
-      "name": "VanEck Semiconductor ETF",
-      "price": 435.76,
-      "dayChangePct": 3.038473,
-      "fiftyTwoWeekChangePct": 13.047314,
+      "symbol": "SOXX",
+      "name": "iShares PHLX SOX Semiconductor ",
+      "price": 128.74,
+      "dayChangePct": -5.0239744,
+      "fiftyTwoWeekChangePct": 29.29225,
       "category": "Technology",
-      "fundFamily": "VanEck",
+      "fundFamily": "iShares",
       "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.0034999999,
-      "yield": 0.0025,
-      "totalAssets": 60126281728,
-      "beta": 2.32,
+      "expenseRatio": 0.0033000002,
+      "yield": 0.003,
+      "totalAssets": 38023151616,
+      "beta": 2.58,
       "holdings": [
         {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "pct": 0.17672819
-        },
-        {
-          "symbol": "TSM",
-          "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-          "pct": 0.0991496
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices Inc",
+          "pct": 0.0889152
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
-          "pct": 0.0640895
-        },
-        {
-          "symbol": "TXN",
-          "name": "Texas Instruments Inc",
-          "pct": 0.0636204
-        },
-        {
-          "symbol": "AMD",
-          "name": "Advanced Micro Devices Inc",
-          "pct": 0.053499397
-        },
-        {
-          "symbol": "QCOM",
-          "name": "Qualcomm Inc",
-          "pct": 0.0502477
-        },
-        {
-          "symbol": "ADI",
-          "name": "Analog Devices Inc",
-          "pct": 0.0489893
-        },
-        {
-          "symbol": "KLAC",
-          "name": "KLA Corp",
-          "pct": 0.0454725
-        },
-        {
-          "symbol": "ASML",
-          "name": "ASML Holding NV ADR",
-          "pct": 0.0453045
+          "pct": 0.0856753
         },
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
-          "pct": 0.041335
+          "pct": 0.070461705
+        },
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corp",
+          "pct": 0.0676025
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel Corp",
+          "pct": 0.0647091
+        },
+        {
+          "symbol": "TXN",
+          "name": "Texas Instruments Inc",
+          "pct": 0.0533313
+        },
+        {
+          "symbol": "QCOM",
+          "name": "Qualcomm Inc",
+          "pct": 0.0489912
+        },
+        {
+          "symbol": "ADI",
+          "name": "Analog Devices Inc",
+          "pct": 0.047396403
+        },
+        {
+          "symbol": "NXPI",
+          "name": "NXP Semiconductors NV",
+          "pct": 0.0422709
+        },
+        {
+          "symbol": "MPWR",
+          "name": "Monolithic Power Systems Inc",
+          "pct": 0.0421912
         }
       ],
       "topHoldings": [
-        "NVIDIA Corp",
-        "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+        "Advanced Micro Devices Inc",
         "Broadcom Inc",
-        "Texas Instruments Inc",
-        "Advanced Micro Devices Inc"
+        "Micron Technology Inc",
+        "NVIDIA Corp",
+        "Intel Corp"
       ],
       "sectorWeightings": [
         {
@@ -1222,173 +842,165 @@
         }
       ],
       "returns": {
-        "ytd": 0.2460915,
-        "oneMonth": -0.1416137,
-        "threeMonth": -0.1937727,
-        "oneYear": 0.27682912,
-        "threeYear": 0.4150426,
-        "fiveYear": 0.2483469
+        "ytd": 0.37623218,
+        "oneMonth": -0.1227705,
+        "threeMonth": -0.1901577,
+        "oneYear": 0.39742538,
+        "threeYear": 0.3494417,
+        "fiveYear": 0.195221
       },
       "risk": {
-        "alpha": 8.1,
-        "beta": 2.32,
-        "sharpe": 1.05,
-        "stdDev": 34.78,
-        "rSquared": 56.13,
-        "treynor": 15.95
+        "alpha": 1.53,
+        "beta": 2.58,
+        "sharpe": 0.83,
+        "stdDev": 39.7,
+        "rSquared": 53.47,
+        "treynor": 11.77
       },
       "zacks": {
         "rank": 1,
         "label": "Strong Buy"
       },
-      "analysis": "VanEck Semiconductor ETF (Technology). By VanEck. 52wk: +13.0%. YTD: 24.6%. Yield: 0.25%. ER: 0.35%. AUM: $60.1B. Sharpe: 1.05. Zacks #1 (Strong Buy). Top: NVIDIA Corp, Taiwan Semiconductor Manufacturing Co Ltd ADR, Broadcom Inc. $435.76 (+3.0% today)."
+      "analysis": "iShares PHLX SOX Semiconductor  (Technology). By iShares. 52wk: +29.3%. YTD: 37.6%. Yield: 0.30%. ER: 0.33%. AUM: $38.0B. Sharpe: 0.83. Zacks #1 (Strong Buy). Top: Advanced Micro Devices Inc, Broadcom Inc, Micron Technology Inc. $128.74 (-5.0% today)."
     },
     {
-      "symbol": "EEM",
-      "name": "iShares MSCI Emerging Index Fun",
-      "price": 59,
-      "dayChangePct": 0.992814,
-      "fiftyTwoWeekChangePct": 5.948496,
-      "category": "Diversified Emerging Mkts",
-      "fundFamily": "iShares",
+      "symbol": "SCHD",
+      "name": "Schwab US Dividend Equity ETF",
+      "price": 34.35,
+      "dayChangePct": -2.3593,
+      "fiftyTwoWeekChangePct": 27.095377,
+      "category": "Large Value",
+      "fundFamily": "Schwab ETFs",
       "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.0072000003,
-      "yield": 0.0186,
-      "totalAssets": 27821395968,
-      "beta": 1.08,
+      "expenseRatio": 0.00059999997,
+      "yield": 0.0298,
+      "totalAssets": 123371577344,
+      "beta": 0.48,
       "holdings": [
         {
-          "symbol": "2330.TW",
-          "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-          "pct": 0.1551188
+          "symbol": "PG",
+          "name": "Procter & Gamble Co",
+          "pct": 0.045671802
         },
         {
-          "symbol": "005930.KQ",
-          "name": "Samsung Electronics Co Ltd",
-          "pct": 0.0615914
+          "symbol": "HD",
+          "name": "The Home Depot Inc",
+          "pct": 0.044352498
         },
         {
-          "symbol": "000660.KQ",
-          "name": "SK hynix Inc",
-          "pct": 0.047821596
+          "symbol": "TXN",
+          "name": "Texas Instruments Inc",
+          "pct": 0.0431496
         },
         {
-          "symbol": "0700.HK",
-          "name": "Tencent Holdings Ltd",
-          "pct": 0.0256138
+          "symbol": "KO",
+          "name": "Coca-Cola Co",
+          "pct": 0.0430577
         },
         {
-          "symbol": "9988.HK",
-          "name": "Alibaba Group Holding Ltd Ordinary Shares",
-          "pct": 0.0179998
+          "symbol": "AMGN",
+          "name": "Amgen Inc",
+          "pct": 0.0417599
         },
         {
-          "symbol": "2454.TW",
-          "name": "MediaTek Inc",
-          "pct": 0.015931701
+          "symbol": "QCOM",
+          "name": "Qualcomm Inc",
+          "pct": 0.0411451
         },
         {
-          "symbol": "00939",
-          "name": "China Construction Bank Corp Class H",
-          "pct": 0.0099511
+          "symbol": "PEP",
+          "name": "PepsiCo Inc",
+          "pct": 0.040141102
         },
         {
-          "symbol": "HDFCBANK.NS",
-          "name": "HDFC Bank Ltd",
-          "pct": 0.0098234
+          "symbol": "CVX",
+          "name": "Chevron Corp",
+          "pct": 0.0391315
         },
         {
-          "symbol": "ICICIBANK.NS",
-          "name": "ICICI Bank Ltd",
-          "pct": 0.0087837
+          "symbol": "COP",
+          "name": "ConocoPhillips",
+          "pct": 0.0388448
         },
         {
-          "symbol": "005935",
-          "name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-          "pct": 0.0085889
+          "symbol": "ABT",
+          "name": "Abbott Laboratories",
+          "pct": 0.0381607
         }
       ],
       "topHoldings": [
-        "Taiwan Semiconductor Manufacturing Co Ltd",
-        "Samsung Electronics Co Ltd",
-        "SK hynix Inc",
-        "Tencent Holdings Ltd",
-        "Alibaba Group Holding Ltd Ordinary Shares"
+        "Procter & Gamble Co",
+        "The Home Depot Inc",
+        "Texas Instruments Inc",
+        "Coca-Cola Co",
+        "Amgen Inc"
       ],
       "sectorWeightings": [
         {
-          "sector": "technology",
-          "pct": 0.3964
-        },
-        {
-          "sector": "financial services",
-          "pct": 0.2197
-        },
-        {
-          "sector": "consumer cyclical",
-          "pct": 0.0804
-        },
-        {
-          "sector": "communication services",
-          "pct": 0.0608
-        },
-        {
-          "sector": "industrials",
-          "pct": 0.060700003
-        },
-        {
-          "sector": "basic materials",
-          "pct": 0.0525
-        },
-        {
-          "sector": "energy",
-          "pct": 0.0382
+          "sector": "consumer defensive",
+          "pct": 0.207
         },
         {
           "sector": "healthcare",
-          "pct": 0.0323
+          "pct": 0.1807
         },
         {
-          "sector": "consumer defensive",
-          "pct": 0.028199999
+          "sector": "technology",
+          "pct": 0.16379999
+        },
+        {
+          "sector": "energy",
+          "pct": 0.1466
+        },
+        {
+          "sector": "financial services",
+          "pct": 0.09
+        },
+        {
+          "sector": "industrials",
+          "pct": 0.0769
+        },
+        {
+          "sector": "consumer cyclical",
+          "pct": 0.073699996
+        },
+        {
+          "sector": "communication services",
+          "pct": 0.060399998
         },
         {
           "sector": "utilities",
-          "pct": 0.0197
-        },
-        {
-          "sector": "realestate",
-          "pct": 0.0111
+          "pct": 0.00090000004
         }
       ],
       "returns": {
-        "ytd": 0.100334704,
-        "oneMonth": -0.0169648,
-        "threeMonth": -0.1076259,
-        "oneYear": 0.1285443,
-        "threeYear": 0.1759275,
-        "fiveYear": 0.066927
+        "ytd": 0.3229231,
+        "oneMonth": -0.0095052,
+        "threeMonth": 0.0239024,
+        "oneYear": 0.3275638,
+        "threeYear": 0.17901368,
+        "fiveYear": 0.1086823
       },
       "risk": {
-        "alpha": 0.79,
-        "beta": 1.08,
-        "sharpe": 0.82,
-        "stdDev": 16.07,
-        "rSquared": 71.77,
-        "treynor": 12.05
+        "alpha": 6.77,
+        "beta": 0.48,
+        "sharpe": 0.93,
+        "stdDev": 14.09,
+        "rSquared": 16.65,
+        "treynor": 28.04
       },
       "zacks": {
-        "rank": 4,
-        "label": "Sell"
+        "rank": 3,
+        "label": "Hold"
       },
-      "analysis": "iShares MSCI Emerging Index Fun (Diversified Emerging Mkts). By iShares. 52wk: +5.9%. YTD: 10.0%. Yield: 1.86%. ER: 0.72%. AUM: $27.8B. Sharpe: 0.82. Zacks #4 (Sell). Top: Taiwan Semiconductor Manufacturing Co Ltd, Samsung Electronics Co Ltd, SK hynix Inc. $59.00 (+1.0% today)."
+      "analysis": "Schwab US Dividend Equity ETF (Large Value). By Schwab ETFs. 52wk: +27.1%. YTD: 32.3%. Yield: 2.98%. ER: 0.06%. AUM: $123.4B. Sharpe: 0.93. Zacks #3 (Hold). Top: Procter & Gamble Co, The Home Depot Inc, Texas Instruments Inc. $34.35 (-2.4% today)."
     },
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
-      "price": 724.75,
-      "dayChangePct": 0.0538427,
-      "fiftyTwoWeekChangePct": 5.350733,
+      "price": 703.5,
+      "dayChangePct": -2.93205,
+      "fiftyTwoWeekChangePct": 5.162728,
       "category": "Large Blend",
       "fundFamily": "State Street Investment Management",
       "legalType": "Exchange Traded Fund",
@@ -1521,143 +1133,448 @@
         "rank": 2,
         "label": "Buy"
       },
-      "analysis": "State Street SPDR S&P 500 ETF T (Large Blend). By State Street Investment Management. 52wk: +5.4%. YTD: 8.3%. Yield: 1.03%. ER: 0.09%. AUM: $783.6B. Sharpe: 1.13. Zacks #2 (Buy). Top: Apple Inc, NVIDIA Corp, Microsoft Corp. $724.75 (+0.1% today)."
+      "analysis": "State Street SPDR S&P 500 ETF T (Large Blend). By State Street Investment Management. 52wk: +5.2%. YTD: 8.3%. Yield: 1.03%. ER: 0.09%. AUM: $783.6B. Sharpe: 1.13. Zacks #2 (Buy). Top: Apple Inc, NVIDIA Corp, Microsoft Corp. $703.50 (-2.9% today)."
     },
     {
-      "symbol": "QQQ",
-      "name": "Invesco QQQ Trust, Series 1",
-      "price": 653.69,
-      "dayChangePct": 0.60948735,
-      "fiftyTwoWeekChangePct": 3.5244823,
-      "category": "Large Growth",
-      "fundFamily": "Invesco",
+      "symbol": "IWM",
+      "name": "iShares Russell 2000 Index Fund",
+      "price": 264.13,
+      "dayChangePct": -3.05021,
+      "fiftyTwoWeekChangePct": 5.6788206,
+      "category": "Small Blend",
+      "fundFamily": "iShares",
       "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.0018000001,
-      "yield": 0.0047,
-      "totalAssets": 462439645184,
-      "beta": 1.27,
+      "expenseRatio": 0.0019,
+      "yield": 0.01,
+      "totalAssets": 76071895040,
+      "beta": 1.28,
       "holdings": [
         {
-          "symbol": "AAPL",
-          "name": "Apple Inc",
-          "pct": 0.0880378
+          "symbol": "GKOS",
+          "name": "Glaukos Corp",
+          "pct": 0.0052128
         },
         {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "pct": 0.062649205
+          "symbol": "FROG",
+          "name": "JFrog Ltd Ordinary Shares",
+          "pct": 0.0044012
         },
         {
-          "symbol": "MSFT",
-          "name": "Microsoft Corp",
-          "pct": 0.061648402
+          "symbol": "BTSG",
+          "name": "BrightSpring Health Services Inc",
+          "pct": 0.0038420002
         },
         {
-          "symbol": "AMZN",
-          "name": "Amazon.com Inc",
-          "pct": 0.0475579
+          "symbol": "HZN",
+          "name": "Bright Horizon Energy Corp",
+          "pct": 0.0038393
         },
         {
-          "symbol": "TSLA",
-          "name": "Tesla Inc",
-          "pct": 0.0370368
+          "symbol": "KYMR",
+          "name": "Kymera Therapeutics Inc Ordinary Shares",
+          "pct": 0.0037342
         },
         {
-          "symbol": "MU",
-          "name": "Micron Technology Inc",
-          "pct": 0.0366849
+          "symbol": "TGTX",
+          "name": "TG Therapeutics Inc",
+          "pct": 0.0034531
         },
         {
-          "symbol": "AMD",
-          "name": "Advanced Micro Devices Inc",
-          "pct": 0.032852698
+          "symbol": "MOG-A",
+          "name": "Moog Inc Class A",
+          "pct": 0.0033691002
         },
         {
-          "symbol": "META",
-          "name": "Meta Platforms Inc Class A",
-          "pct": 0.0320989
+          "symbol": "VSAT",
+          "name": "Viasat Inc",
+          "pct": 0.0032783
         },
         {
-          "symbol": "WMT",
-          "name": "Walmart Inc",
-          "pct": 0.0297492
+          "symbol": "UMBF",
+          "name": "UMB Financial Corp",
+          "pct": 0.0032735
         },
         {
-          "symbol": "GOOGL",
-          "name": "Alphabet Inc Class A",
-          "pct": 0.0295144
+          "symbol": "PRAX",
+          "name": "Praxis Precision Medicines Inc Ordinary Shares",
+          "pct": 0.0031988001
         }
       ],
       "topHoldings": [
-        "Apple Inc",
-        "NVIDIA Corp",
-        "Microsoft Corp",
-        "Amazon.com Inc",
-        "Tesla Inc"
+        "Glaukos Corp",
+        "JFrog Ltd Ordinary Shares",
+        "BrightSpring Health Services Inc",
+        "Bright Horizon Energy Corp",
+        "Kymera Therapeutics Inc Ordinary Shares"
       ],
       "sectorWeightings": [
         {
-          "sector": "technology",
-          "pct": 0.5427
-        },
-        {
-          "sector": "communication services",
-          "pct": 0.1234
-        },
-        {
-          "sector": "consumer cyclical",
-          "pct": 0.12149999
-        },
-        {
-          "sector": "consumer defensive",
-          "pct": 0.074200004
-        },
-        {
-          "sector": "industrials",
-          "pct": 0.0561
-        },
-        {
           "sector": "healthcare",
-          "pct": 0.0517
-        },
-        {
-          "sector": "utilities",
-          "pct": 0.0119
-        },
-        {
-          "sector": "basic materials",
-          "pct": 0.0115
-        },
-        {
-          "sector": "energy",
-          "pct": 0.0047
+          "pct": 0.2191
         },
         {
           "sector": "financial services",
-          "pct": 0.0023999999
+          "pct": 0.1808
+        },
+        {
+          "sector": "technology",
+          "pct": 0.1356
+        },
+        {
+          "sector": "industrials",
+          "pct": 0.1279
+        },
+        {
+          "sector": "consumer cyclical",
+          "pct": 0.0955
+        },
+        {
+          "sector": "realestate",
+          "pct": 0.0657
+        },
+        {
+          "sector": "energy",
+          "pct": 0.0582
+        },
+        {
+          "sector": "basic materials",
+          "pct": 0.0392
+        },
+        {
+          "sector": "utilities",
+          "pct": 0.0295
+        },
+        {
+          "sector": "consumer defensive",
+          "pct": 0.026300002
+        },
+        {
+          "sector": "communication services",
+          "pct": 0.0223
         }
       ],
       "returns": {
-        "ytd": 0.0760958,
-        "oneMonth": -0.0460398,
-        "threeMonth": -0.080226004,
-        "oneYear": 0.0686884,
-        "threeYear": 0.19876169,
-        "fiveYear": 0.115264
+        "ytd": 0.1194772,
+        "oneMonth": -0.020242902,
+        "threeMonth": -0.0663887,
+        "oneYear": 0.1126877,
+        "threeYear": 0.1637864,
+        "fiveYear": 0.059288003
       },
       "risk": {
-        "alpha": -1.57,
-        "beta": 1.27,
-        "sharpe": 0.88,
-        "stdDev": 17.44,
-        "rSquared": 77.22,
-        "treynor": 12.08
+        "alpha": -4.51,
+        "beta": 1.28,
+        "sharpe": 0.67,
+        "stdDev": 18.51,
+        "rSquared": 69.61,
+        "treynor": 9.26
       },
       "zacks": {
         "rank": 2,
         "label": "Buy"
       },
-      "analysis": "Invesco QQQ Trust, Series 1 (Large Growth). By Invesco. 52wk: +3.5%. YTD: 7.6%. Yield: 0.47%. ER: 0.18%. AUM: $462.4B. Sharpe: 0.88. Zacks #2 (Buy). Top: Apple Inc, NVIDIA Corp, Microsoft Corp. $653.69 (+0.6% today)."
+      "analysis": "iShares Russell 2000 Index Fund (Small Blend). By iShares. 52wk: +5.7%. YTD: 11.9%. Yield: 1.00%. ER: 0.19%. AUM: $76.1B. Sharpe: 0.67. Zacks #2 (Buy). Top: Glaukos Corp, JFrog Ltd Ordinary Shares, BrightSpring Health Services Inc. $264.13 (-3.1% today)."
+    },
+    {
+      "symbol": "ARKG",
+      "name": "ARK Genomic Revolution ETF",
+      "price": 42,
+      "dayChangePct": -6.12428,
+      "fiftyTwoWeekChangePct": 45.02431,
+      "category": "Health",
+      "fundFamily": "ARK ETF Trust",
+      "legalType": "Exchange Traded Fund",
+      "expenseRatio": 0.0075,
+      "yield": null,
+      "totalAssets": 1685986176,
+      "beta": 2.17,
+      "holdings": [
+        {
+          "symbol": "TWST",
+          "name": "Twist Bioscience Corp",
+          "pct": 0.0846501
+        },
+        {
+          "symbol": "TEM",
+          "name": "Tempus AI Inc Class A common stock",
+          "pct": 0.083276704
+        },
+        {
+          "symbol": "TXG",
+          "name": "10x Genomics Inc Ordinary Shares - Class A",
+          "pct": 0.073789805
+        },
+        {
+          "symbol": "CRSP",
+          "name": "CRISPR Therapeutics AG",
+          "pct": 0.054790802
+        },
+        {
+          "symbol": "ABSI",
+          "name": "Absci Corp",
+          "pct": 0.0515305
+        },
+        {
+          "symbol": "GH",
+          "name": "Guardant Health Inc",
+          "pct": 0.0511945
+        },
+        {
+          "symbol": "NTRA",
+          "name": "Natera Inc",
+          "pct": 0.0463572
+        },
+        {
+          "symbol": "ILMN",
+          "name": "Illumina Inc",
+          "pct": 0.045653902
+        },
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Co",
+          "pct": 0.0445996
+        },
+        {
+          "symbol": "BEAM",
+          "name": "Beam Therapeutics Inc",
+          "pct": 0.0391864
+        }
+      ],
+      "topHoldings": [
+        "Twist Bioscience Corp",
+        "Tempus AI Inc Class A common stock",
+        "10x Genomics Inc Ordinary Shares - Class A",
+        "CRISPR Therapeutics AG",
+        "Absci Corp"
+      ],
+      "sectorWeightings": [
+        {
+          "sector": "healthcare",
+          "pct": 0.9839
+        },
+        {
+          "sector": "technology",
+          "pct": 0.0161
+        }
+      ],
+      "returns": {
+        "ytd": 0.5054945,
+        "oneMonth": -0.1526103,
+        "threeMonth": -0.0781634,
+        "oneYear": 0.3980489,
+        "threeYear": 0.1626707,
+        "fiveYear": -0.071465604
+      },
+      "risk": {
+        "alpha": -7.88,
+        "beta": 2.17,
+        "sharpe": 0.46,
+        "stdDev": 40.64,
+        "rSquared": 35.89,
+        "treynor": 5.41
+      },
+      "zacks": null,
+      "analysis": "ARK Genomic Revolution ETF (Health). By ARK ETF Trust. 52wk: +45.0%. YTD: 50.5%. ER: 0.75%. AUM: $1.7B. Sharpe: 0.46. Top: Twist Bioscience Corp, Tempus AI Inc Class A common stock, 10x Genomics Inc Ordinary Shares - Class A. $42.00 (-6.1% today)."
+    },
+    {
+      "symbol": "XLV",
+      "name": "State Street Health Care Select",
+      "price": 179.64,
+      "dayChangePct": -2.26865,
+      "fiftyTwoWeekChangePct": 19.683552,
+      "category": "Health",
+      "fundFamily": "State Street Investment Management",
+      "legalType": "Exchange Traded Fund",
+      "expenseRatio": 0.0008,
+      "yield": 0.0139,
+      "totalAssets": 47356424192,
+      "beta": 0.39,
+      "holdings": [
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Co",
+          "pct": 0.1677038
+        },
+        {
+          "symbol": "JNJ",
+          "name": "Johnson & Johnson",
+          "pct": 0.0981545
+        },
+        {
+          "symbol": "ABBV",
+          "name": "AbbVie Inc",
+          "pct": 0.0773239
+        },
+        {
+          "symbol": "MRK",
+          "name": "Merck & Co Inc",
+          "pct": 0.052721
+        },
+        {
+          "symbol": "UNH",
+          "name": "UnitedHealth Group Inc",
+          "pct": 0.047915
+        },
+        {
+          "symbol": "TMO",
+          "name": "Thermo Fisher Scientific Inc",
+          "pct": 0.0382335
+        },
+        {
+          "symbol": "AMGN",
+          "name": "Amgen Inc",
+          "pct": 0.0379127
+        },
+        {
+          "symbol": "GILD",
+          "name": "Gilead Sciences Inc",
+          "pct": 0.0326285
+        },
+        {
+          "symbol": "ABT",
+          "name": "Abbott Laboratories",
+          "pct": 0.0276309
+        },
+        {
+          "symbol": "PFE",
+          "name": "Pfizer Inc",
+          "pct": 0.0244946
+        }
+      ],
+      "topHoldings": [
+        "Eli Lilly and Co",
+        "Johnson & Johnson",
+        "AbbVie Inc",
+        "Merck & Co Inc",
+        "UnitedHealth Group Inc"
+      ],
+      "sectorWeightings": [
+        {
+          "sector": "healthcare",
+          "pct": 1
+        }
+      ],
+      "returns": {
+        "ytd": 0.19926491,
+        "oneMonth": -0.008311,
+        "threeMonth": 0.0796588,
+        "oneYear": 0.182793,
+        "threeYear": 0.1364622,
+        "fiveYear": 0.089071795
+      },
+      "risk": {
+        "alpha": 4.67,
+        "beta": 0.39,
+        "sharpe": 0.64,
+        "stdDev": 14.64,
+        "rSquared": 8.98,
+        "treynor": 23.32
+      },
+      "zacks": {
+        "rank": 1,
+        "label": "Strong Buy"
+      },
+      "analysis": "State Street Health Care Select (Health). By State Street Investment Management. 52wk: +19.7%. YTD: 19.9%. Yield: 1.39%. ER: 0.08%. AUM: $47.4B. Sharpe: 0.64. Zacks #1 (Strong Buy). Top: Eli Lilly and Co, Johnson & Johnson, AbbVie Inc. $179.64 (-2.3% today)."
+    },
+    {
+      "symbol": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "price": 413.49,
+      "dayChangePct": -5.1106157,
+      "fiftyTwoWeekChangePct": 17.490364,
+      "category": "Technology",
+      "fundFamily": "VanEck",
+      "legalType": "Exchange Traded Fund",
+      "expenseRatio": 0.0034999999,
+      "yield": 0.0025,
+      "totalAssets": 60126281728,
+      "beta": 2.32,
+      "holdings": [
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corp",
+          "pct": 0.17672819
+        },
+        {
+          "symbol": "TSM",
+          "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+          "pct": 0.0991496
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom Inc",
+          "pct": 0.0640895
+        },
+        {
+          "symbol": "TXN",
+          "name": "Texas Instruments Inc",
+          "pct": 0.0636204
+        },
+        {
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices Inc",
+          "pct": 0.053499397
+        },
+        {
+          "symbol": "QCOM",
+          "name": "Qualcomm Inc",
+          "pct": 0.0502477
+        },
+        {
+          "symbol": "ADI",
+          "name": "Analog Devices Inc",
+          "pct": 0.0489893
+        },
+        {
+          "symbol": "KLAC",
+          "name": "KLA Corp",
+          "pct": 0.0454725
+        },
+        {
+          "symbol": "ASML",
+          "name": "ASML Holding NV ADR",
+          "pct": 0.0453045
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "pct": 0.041335
+        }
+      ],
+      "topHoldings": [
+        "NVIDIA Corp",
+        "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+        "Broadcom Inc",
+        "Texas Instruments Inc",
+        "Advanced Micro Devices Inc"
+      ],
+      "sectorWeightings": [
+        {
+          "sector": "technology",
+          "pct": 1
+        }
+      ],
+      "returns": {
+        "ytd": 0.2460915,
+        "oneMonth": -0.1416137,
+        "threeMonth": -0.1937727,
+        "oneYear": 0.27682912,
+        "threeYear": 0.4150426,
+        "fiveYear": 0.2483469
+      },
+      "risk": {
+        "alpha": 8.1,
+        "beta": 2.32,
+        "sharpe": 1.05,
+        "stdDev": 34.78,
+        "rSquared": 56.13,
+        "treynor": 15.95
+      },
+      "zacks": {
+        "rank": 1,
+        "label": "Strong Buy"
+      },
+      "analysis": "VanEck Semiconductor ETF (Technology). By VanEck. 52wk: +17.5%. YTD: 24.6%. Yield: 0.25%. ER: 0.35%. AUM: $60.1B. Sharpe: 1.05. Zacks #1 (Strong Buy). Top: NVIDIA Corp, Taiwan Semiconductor Manufacturing Co Ltd ADR, Broadcom Inc. $413.49 (-5.1% today)."
     }
   ]
 }
