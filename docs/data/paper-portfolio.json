@@ -1,7 +1,7 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 2.5828698633622835,
+  "cash": 45.219563670390926,
   "positions": [
     {
       "symbol": "SMCI",
@@ -58,15 +58,6 @@
       "previousClose": 128.74
     },
     {
-      "symbol": "APH",
-      "shares": 12.395991801298344,
-      "avgCost": 73.26,
-      "currentPrice": 72.75,
-      "type": "stock",
-      "boughtAt": "2026-12-11",
-      "previousClose": 73.26
-    },
-    {
       "symbol": "PR",
       "shares": 43.0801878255748,
       "avgCost": 21.08,
@@ -74,6 +65,14 @@
       "type": "stock",
       "boughtAt": "2026-12-11",
       "previousClose": 21.08
+    },
+    {
+      "symbol": "VG",
+      "shares": 81.59275496081916,
+      "avgCost": 10.53,
+      "currentPrice": 10.53,
+      "type": "stock",
+      "boughtAt": "2026-12-15"
     }
   ],
   "trades": [
@@ -1915,6 +1914,25 @@
       "price": 58.36,
       "total": 993.68,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "APH",
+      "action": "SELL",
+      "shares": 12.396,
+      "price": 72.75,
+      "total": 901.81,
+      "realizedPnL": -6.32,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "VG",
+      "action": "BUY",
+      "shares": 81.5928,
+      "price": 10.53,
+      "total": 859.17,
+      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3324,11 +3342,11 @@
     {
       "date": "2026-12-15",
       "totalValue": 7239.35,
-      "cash": 2.58,
-      "positionsValue": 7236.77,
+      "cash": 45.22,
+      "positionsValue": 7194.13,
       "positionCount": 8,
-      "tradesExecuted": 0,
-      "session": "close"
+      "tradesExecuted": 2,
+      "session": "open"
     }
   ]
 }
