@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 45.219563670390926,
+  "cash": 2.2609781835195477,
   "positions": [
     {
       "symbol": "SMCI",
       "shares": 40.92414566514702,
       "avgCost": 28.0149313575652,
-      "currentPrice": 21.2,
+      "currentPrice": 21.555,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 22.37
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 58.28,
+      "currentPrice": 58.42,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 61.79
@@ -25,16 +25,16 @@
       "symbol": "OXY",
       "shares": 17.756503050701898,
       "avgCost": 54.115,
-      "currentPrice": 49.13,
+      "currentPrice": 49.04,
       "type": "stock",
       "boughtAt": "2026-12-04",
       "previousClose": 52.58
     },
     {
       "symbol": "EWY",
-      "shares": 7.102897452353695,
-      "avgCost": 146.36,
-      "currentPrice": 139.47,
+      "shares": 7.4598149123642585,
+      "avgCost": 145.1160208839909,
+      "currentPrice": 120.36,
       "type": "etf",
       "boughtAt": "2026-12-08",
       "previousClose": 142.93
@@ -43,7 +43,7 @@
       "symbol": "CNQ",
       "shares": 19.761109965564,
       "avgCost": 47.71,
-      "currentPrice": 44.13,
+      "currentPrice": 43.545,
       "type": "stock",
       "boughtAt": "2026-12-10",
       "previousClose": 46.64
@@ -52,7 +52,7 @@
       "symbol": "SOXX",
       "shares": 7.588117319666038,
       "avgCost": 135.20789793459613,
-      "currentPrice": 129.36,
+      "currentPrice": 131.13,
       "type": "etf",
       "boughtAt": "2026-12-10",
       "previousClose": 128.74
@@ -61,7 +61,7 @@
       "symbol": "PR",
       "shares": 43.0801878255748,
       "avgCost": 21.08,
-      "currentPrice": 19.05,
+      "currentPrice": 19.28,
       "type": "stock",
       "boughtAt": "2026-12-11",
       "previousClose": 21.08
@@ -70,7 +70,7 @@
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 10.53,
+      "currentPrice": 10.495,
       "type": "stock",
       "boughtAt": "2026-12-15"
     }
@@ -1917,22 +1917,12 @@
     },
     {
       "date": "2026-12-15",
-      "symbol": "APH",
-      "action": "SELL",
-      "shares": 12.396,
-      "price": 72.75,
-      "total": 901.81,
-      "realizedPnL": -6.32,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-15",
-      "symbol": "VG",
+      "symbol": "EWY",
       "action": "BUY",
-      "shares": 81.5928,
-      "price": 10.53,
-      "total": 859.17,
-      "reason": "Top 5 stock pick"
+      "shares": 0.3569,
+      "price": 120.36,
+      "total": 42.96,
+      "reason": "Rebalance: 10.0% drift"
     }
   ],
   "history": [
@@ -3341,11 +3331,11 @@
     },
     {
       "date": "2026-12-15",
-      "totalValue": 7239.35,
-      "cash": 45.22,
-      "positionsValue": 7194.13,
+      "totalValue": 7127.7,
+      "cash": 2.26,
+      "positionsValue": 7125.44,
       "positionCount": 8,
-      "tradesExecuted": 2,
+      "tradesExecuted": 1,
       "session": "open"
     }
   ]
