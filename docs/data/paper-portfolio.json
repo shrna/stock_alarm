@@ -7,71 +7,73 @@
       "symbol": "SMCI",
       "shares": 40.92414566514702,
       "avgCost": 28.0149313575652,
-      "currentPrice": 22.435,
+      "currentPrice": 23.105,
       "type": "stock",
       "boughtAt": "2026-11-12",
-      "previousClose": 21.555
+      "previousClose": 22.435
     },
     {
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 57.03,
+      "currentPrice": 57.18,
       "type": "etf",
       "boughtAt": "2026-11-24",
-      "previousClose": 58.42
+      "previousClose": 57.03
     },
     {
       "symbol": "EWY",
       "shares": 7.4598149123642585,
       "avgCost": 145.1160208839909,
-      "currentPrice": 120.94,
+      "currentPrice": 123.78,
       "type": "etf",
       "boughtAt": "2026-12-08",
-      "previousClose": 120.36
+      "previousClose": 120.94
     },
     {
       "symbol": "SOXX",
       "shares": 7.588117319666038,
       "avgCost": 135.20789793459613,
-      "currentPrice": 134.13,
+      "currentPrice": 138.095,
       "type": "etf",
       "boughtAt": "2026-12-10",
-      "previousClose": 131.13
+      "previousClose": 134.13
     },
     {
       "symbol": "PR",
       "shares": 43.0801878255748,
       "avgCost": 21.08,
-      "currentPrice": 19.0132,
+      "currentPrice": 19.145,
       "type": "stock",
       "boughtAt": "2026-12-11",
-      "previousClose": 19.28
+      "previousClose": 19.0132
     },
     {
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 10.055,
+      "currentPrice": 10.365,
       "type": "stock",
       "boughtAt": "2026-12-15",
-      "previousClose": 10.495
+      "previousClose": 10.055
     },
     {
       "symbol": "CBRS",
       "shares": 7.458865978375114,
       "avgCost": 108.97,
-      "currentPrice": 121.65,
+      "currentPrice": 128.625,
       "type": "stock",
-      "boughtAt": "2026-12-16"
+      "boughtAt": "2026-12-16",
+      "previousClose": 121.65
     },
     {
       "symbol": "CLS",
       "shares": 3.773010151445822,
       "avgCost": 222.69,
-      "currentPrice": 222.69,
+      "currentPrice": 229.105,
       "type": "stock",
-      "boughtAt": "2026-12-16"
+      "boughtAt": "2026-12-16",
+      "previousClose": 222.69
     }
   ],
   "trades": [
@@ -3358,12 +3360,12 @@
     },
     {
       "date": "2026-12-16",
-      "totalValue": 7179.5,
+      "totalValue": 7367.79,
       "cash": 44.22,
-      "positionsValue": 7135.28,
+      "positionsValue": 7323.57,
       "positionCount": 8,
-      "tradesExecuted": 2,
-      "session": "open"
+      "tradesExecuted": 0,
+      "session": "close"
     }
   ]
 }
