@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 42.77855924544929,
+  "cash": 44.221664769761674,
   "positions": [
     {
       "symbol": "SMCI",
       "shares": 40.92414566514702,
       "avgCost": 28.0149313575652,
-      "currentPrice": 21.09,
+      "currentPrice": 22.435,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 21.555
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 15.957757109162879,
       "avgCost": 60.505,
-      "currentPrice": 56.96,
+      "currentPrice": 57.03,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 58.42
@@ -25,7 +25,7 @@
       "symbol": "EWY",
       "shares": 7.4598149123642585,
       "avgCost": 145.1160208839909,
-      "currentPrice": 119.32,
+      "currentPrice": 120.94,
       "type": "etf",
       "boughtAt": "2026-12-08",
       "previousClose": 120.36
@@ -34,7 +34,7 @@
       "symbol": "SOXX",
       "shares": 7.588117319666038,
       "avgCost": 135.20789793459613,
-      "currentPrice": 128.4,
+      "currentPrice": 134.13,
       "type": "etf",
       "boughtAt": "2026-12-10",
       "previousClose": 131.13
@@ -43,7 +43,7 @@
       "symbol": "PR",
       "shares": 43.0801878255748,
       "avgCost": 21.08,
-      "currentPrice": 18.71,
+      "currentPrice": 19.0132,
       "type": "stock",
       "boughtAt": "2026-12-11",
       "previousClose": 19.28
@@ -52,24 +52,24 @@
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 10.15,
+      "currentPrice": 10.055,
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 10.495
     },
     {
-      "symbol": "CVE",
-      "shares": 33.83536627737819,
-      "avgCost": 24.69,
-      "currentPrice": 24.69,
+      "symbol": "CBRS",
+      "shares": 7.458865978375114,
+      "avgCost": 108.97,
+      "currentPrice": 121.65,
       "type": "stock",
       "boughtAt": "2026-12-16"
     },
     {
-      "symbol": "CBRS",
-      "shares": 7.458865978375114,
-      "avgCost": 108.97,
-      "currentPrice": 108.97,
+      "symbol": "CLS",
+      "shares": 3.773010151445822,
+      "avgCost": 222.69,
+      "currentPrice": 222.69,
       "type": "stock",
       "boughtAt": "2026-12-16"
     }
@@ -1922,6 +1922,25 @@
       "price": 120.36,
       "total": 42.96,
       "reason": "Rebalance: 10.0% drift"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CVE",
+      "action": "SELL",
+      "shares": 33.8354,
+      "price": 24.875,
+      "total": 841.65,
+      "realizedPnL": 6.26,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CLS",
+      "action": "BUY",
+      "shares": 3.773,
+      "price": 222.69,
+      "total": 840.21,
+      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3339,11 +3358,11 @@
     },
     {
       "date": "2026-12-16",
-      "totalValue": 6961.63,
-      "cash": 42.78,
-      "positionsValue": 6918.85,
+      "totalValue": 7179.5,
+      "cash": 44.22,
+      "positionsValue": 7135.28,
       "positionCount": 8,
-      "tradesExecuted": 0,
+      "tradesExecuted": 2,
       "session": "open"
     }
   ]
