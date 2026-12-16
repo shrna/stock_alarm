@@ -1,7 +1,7 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 2.2609781835195477,
+  "cash": 42.77855924544929,
   "positions": [
     {
       "symbol": "SMCI",
@@ -22,15 +22,6 @@
       "previousClose": 58.42
     },
     {
-      "symbol": "OXY",
-      "shares": 17.756503050701898,
-      "avgCost": 54.115,
-      "currentPrice": 47.85,
-      "type": "stock",
-      "boughtAt": "2026-12-04",
-      "previousClose": 49.04
-    },
-    {
       "symbol": "EWY",
       "shares": 7.4598149123642585,
       "avgCost": 145.1160208839909,
@@ -38,15 +29,6 @@
       "type": "etf",
       "boughtAt": "2026-12-08",
       "previousClose": 120.36
-    },
-    {
-      "symbol": "CNQ",
-      "shares": 19.761109965564,
-      "avgCost": 47.71,
-      "currentPrice": 42.46,
-      "type": "stock",
-      "boughtAt": "2026-12-10",
-      "previousClose": 43.545
     },
     {
       "symbol": "SOXX",
@@ -74,6 +56,22 @@
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 10.495
+    },
+    {
+      "symbol": "CVE",
+      "shares": 33.83536627737819,
+      "avgCost": 24.69,
+      "currentPrice": 24.69,
+      "type": "stock",
+      "boughtAt": "2026-12-16"
+    },
+    {
+      "symbol": "CBRS",
+      "shares": 7.458865978375114,
+      "avgCost": 108.97,
+      "currentPrice": 108.97,
+      "type": "stock",
+      "boughtAt": "2026-12-16"
     }
   ],
   "trades": [
@@ -1924,6 +1922,44 @@
       "price": 120.36,
       "total": 42.96,
       "reason": "Rebalance: 10.0% drift"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "OXY",
+      "action": "SELL",
+      "shares": 17.7565,
+      "price": 47.85,
+      "total": 849.65,
+      "realizedPnL": -111.24,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CNQ",
+      "action": "SELL",
+      "shares": 19.7611,
+      "price": 42.46,
+      "total": 839.06,
+      "realizedPnL": -103.75,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CVE",
+      "action": "BUY",
+      "shares": 33.8354,
+      "price": 24.69,
+      "total": 835.4,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CBRS",
+      "action": "BUY",
+      "shares": 7.4589,
+      "price": 108.97,
+      "total": 812.79,
+      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3342,11 +3378,11 @@
     {
       "date": "2026-12-16",
       "totalValue": 6961.63,
-      "cash": 2.26,
-      "positionsValue": 6959.37,
+      "cash": 42.78,
+      "positionsValue": 6918.85,
       "positionCount": 8,
-      "tradesExecuted": 0,
-      "session": "close"
+      "tradesExecuted": 4,
+      "session": "open"
     }
   ]
 }
