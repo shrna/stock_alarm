@@ -1922,44 +1922,6 @@
       "price": 120.36,
       "total": 42.96,
       "reason": "Rebalance: 10.0% drift"
-    },
-    {
-      "date": "2026-12-16",
-      "symbol": "OXY",
-      "action": "SELL",
-      "shares": 17.7565,
-      "price": 47.85,
-      "total": 849.65,
-      "realizedPnL": -111.24,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-16",
-      "symbol": "CNQ",
-      "action": "SELL",
-      "shares": 19.7611,
-      "price": 42.46,
-      "total": 839.06,
-      "realizedPnL": -103.75,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-12-16",
-      "symbol": "CVE",
-      "action": "BUY",
-      "shares": 33.8354,
-      "price": 24.69,
-      "total": 835.4,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-12-16",
-      "symbol": "CBRS",
-      "action": "BUY",
-      "shares": 7.4589,
-      "price": 108.97,
-      "total": 812.79,
-      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3381,7 +3343,7 @@
       "cash": 42.78,
       "positionsValue": 6918.85,
       "positionCount": 8,
-      "tradesExecuted": 4,
+      "tradesExecuted": 0,
       "session": "open"
     }
   ]
