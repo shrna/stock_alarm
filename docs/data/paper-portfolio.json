@@ -7,72 +7,73 @@
       "symbol": "SMCI",
       "shares": 37.401038693931085,
       "avgCost": 28.0149313575652,
-      "currentPrice": 24.16,
+      "currentPrice": 24.925,
       "type": "stock",
       "boughtAt": "2026-11-12",
-      "previousClose": 22.435
+      "previousClose": 24.16
     },
     {
       "symbol": "XLE",
       "shares": 17.39298580136423,
       "avgCost": 60.27560087268013,
-      "currentPrice": 57.725,
+      "currentPrice": 58.595,
       "type": "etf",
       "boughtAt": "2026-11-24",
-      "previousClose": 57.03
+      "previousClose": 57.725
     },
     {
       "symbol": "EWY",
       "shares": 7.4598149123642585,
       "avgCost": 145.1160208839909,
-      "currentPrice": 124.54,
+      "currentPrice": 127.45,
       "type": "etf",
       "boughtAt": "2026-12-08",
-      "previousClose": 120.94
+      "previousClose": 124.54
     },
     {
       "symbol": "SOXX",
       "shares": 7.0257171224502315,
       "avgCost": 135.20789793459613,
-      "currentPrice": 142.905,
+      "currentPrice": 146.65,
       "type": "etf",
       "boughtAt": "2026-12-10",
-      "previousClose": 134.13
+      "previousClose": 142.905
     },
     {
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 10.4883,
+      "currentPrice": 10.605,
       "type": "stock",
       "boughtAt": "2026-12-15",
-      "previousClose": 10.055
+      "previousClose": 10.4883
     },
     {
       "symbol": "CBRS",
       "shares": 7.458865978375114,
       "avgCost": 108.97,
-      "currentPrice": 129.6,
+      "currentPrice": 139.0894,
       "type": "stock",
       "boughtAt": "2026-12-16",
-      "previousClose": 121.65
+      "previousClose": 129.6
     },
     {
       "symbol": "CLS",
       "shares": 3.773010151445822,
       "avgCost": 222.69,
-      "currentPrice": 240.83,
+      "currentPrice": 237.31,
       "type": "stock",
       "boughtAt": "2026-12-16",
-      "previousClose": 222.69
+      "previousClose": 240.83
     },
     {
       "symbol": "MXL",
       "shares": 15.970163665064069,
       "avgCost": 52.09,
-      "currentPrice": 52.09,
+      "currentPrice": 53.9,
       "type": "stock",
-      "boughtAt": "2026-12-17"
+      "boughtAt": "2026-12-17",
+      "previousClose": 52.09
     }
   ],
   "trades": [
@@ -3397,12 +3398,12 @@
     },
     {
       "date": "2026-12-17",
-      "totalValue": 7530.08,
+      "totalValue": 7717.77,
       "cash": 126.42,
-      "positionsValue": 7403.65,
+      "positionsValue": 7591.34,
       "positionCount": 8,
-      "tradesExecuted": 5,
-      "session": "open"
+      "tradesExecuted": 0,
+      "session": "close"
     }
   ]
 }
