@@ -1,22 +1,22 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 44.221664769761674,
+  "cash": 126.4229528405467,
   "positions": [
     {
       "symbol": "SMCI",
-      "shares": 40.92414566514702,
+      "shares": 37.401038693931085,
       "avgCost": 28.0149313575652,
-      "currentPrice": 23.04,
+      "currentPrice": 24.16,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 22.435
     },
     {
       "symbol": "XLE",
-      "shares": 15.957757109162879,
-      "avgCost": 60.505,
-      "currentPrice": 57.19,
+      "shares": 17.39298580136423,
+      "avgCost": 60.27560087268013,
+      "currentPrice": 57.725,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 57.03
@@ -25,34 +25,25 @@
       "symbol": "EWY",
       "shares": 7.4598149123642585,
       "avgCost": 145.1160208839909,
-      "currentPrice": 123.53,
+      "currentPrice": 124.54,
       "type": "etf",
       "boughtAt": "2026-12-08",
       "previousClose": 120.94
     },
     {
       "symbol": "SOXX",
-      "shares": 7.588117319666038,
+      "shares": 7.0257171224502315,
       "avgCost": 135.20789793459613,
-      "currentPrice": 136.84,
+      "currentPrice": 142.905,
       "type": "etf",
       "boughtAt": "2026-12-10",
       "previousClose": 134.13
     },
     {
-      "symbol": "PR",
-      "shares": 43.0801878255748,
-      "avgCost": 21.08,
-      "currentPrice": 19.12,
-      "type": "stock",
-      "boughtAt": "2026-12-11",
-      "previousClose": 19.0132
-    },
-    {
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 10.35,
+      "currentPrice": 10.4883,
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 10.055
@@ -61,7 +52,7 @@
       "symbol": "CBRS",
       "shares": 7.458865978375114,
       "avgCost": 108.97,
-      "currentPrice": 127.61,
+      "currentPrice": 129.6,
       "type": "stock",
       "boughtAt": "2026-12-16",
       "previousClose": 121.65
@@ -70,32 +61,21 @@
       "symbol": "CLS",
       "shares": 3.773010151445822,
       "avgCost": 222.69,
-      "currentPrice": 230.11,
+      "currentPrice": 240.83,
       "type": "stock",
       "boughtAt": "2026-12-16",
       "previousClose": 222.69
+    },
+    {
+      "symbol": "MXL",
+      "shares": 15.970163665064069,
+      "avgCost": 52.09,
+      "currentPrice": 52.09,
+      "type": "stock",
+      "boughtAt": "2026-12-17"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-02",
-      "symbol": "INTC",
-      "action": "BUY",
-      "shares": 1.0019,
-      "price": 62.9,
-      "total": 63.02,
-      "reason": "Rebalance: 18.0% drift"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "INTC",
-      "action": "SELL",
-      "shares": 16.7587,
-      "price": 61.59,
-      "total": 1032.17,
-      "realizedPnL": -405.01,
-      "reason": "Dropped out of top 8 picks"
-    },
     {
       "date": "2026-11-03",
       "symbol": "XLE",
@@ -1943,6 +1923,54 @@
       "price": 222.69,
       "total": 840.21,
       "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "PR",
+      "action": "SELL",
+      "shares": 43.0802,
+      "price": 19.3,
+      "total": 831.45,
+      "realizedPnL": -76.68,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "MXL",
+      "action": "BUY",
+      "shares": 15.9702,
+      "price": 52.09,
+      "total": 831.89,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "SMCI",
+      "action": "SELL",
+      "shares": 3.5231,
+      "price": 24.16,
+      "total": 85.12,
+      "realizedPnL": -13.58,
+      "reason": "Rebalance: 9.4% drift"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "XLE",
+      "action": "BUY",
+      "shares": 1.4352,
+      "price": 57.725,
+      "total": 82.85,
+      "reason": "Rebalance: 8.3% drift"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "SOXX",
+      "action": "SELL",
+      "shares": 0.5624,
+      "price": 142.905,
+      "total": 80.37,
+      "realizedPnL": 4.33,
+      "reason": "Rebalance: 8.0% drift"
     }
   ],
   "history": [
@@ -3369,11 +3397,11 @@
     },
     {
       "date": "2026-12-17",
-      "totalValue": 7347.82,
-      "cash": 44.22,
-      "positionsValue": 7303.6,
+      "totalValue": 7530.08,
+      "cash": 126.42,
+      "positionsValue": 7403.65,
       "positionCount": 8,
-      "tradesExecuted": 0,
+      "tradesExecuted": 5,
       "session": "open"
     }
   ]
