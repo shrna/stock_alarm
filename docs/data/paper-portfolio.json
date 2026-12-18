@@ -1,7 +1,7 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 126.4229528405467,
+  "cash": 210.92949681151413,
   "positions": [
     {
       "symbol": "SMCI",
@@ -49,24 +49,6 @@
       "previousClose": 10.605
     },
     {
-      "symbol": "CBRS",
-      "shares": 7.458865978375114,
-      "avgCost": 108.97,
-      "currentPrice": 141.5,
-      "type": "stock",
-      "boughtAt": "2026-12-16",
-      "previousClose": 139.0894
-    },
-    {
-      "symbol": "CLS",
-      "shares": 3.773010151445822,
-      "avgCost": 222.69,
-      "currentPrice": 239.36,
-      "type": "stock",
-      "boughtAt": "2026-12-16",
-      "previousClose": 237.31
-    },
-    {
       "symbol": "MXL",
       "shares": 15.970163665064069,
       "avgCost": 52.09,
@@ -74,49 +56,25 @@
       "type": "stock",
       "boughtAt": "2026-12-17",
       "previousClose": 53.9
+    },
+    {
+      "symbol": "SITM",
+      "shares": 5.299860582067825,
+      "avgCost": 176.8,
+      "currentPrice": 176.8,
+      "type": "stock",
+      "boughtAt": "2026-12-18"
+    },
+    {
+      "symbol": "INIO",
+      "shares": 59.911467449462364,
+      "avgCost": 15.64,
+      "currentPrice": 15.64,
+      "type": "stock",
+      "boughtAt": "2026-12-18"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-03",
-      "symbol": "XLE",
-      "action": "SELL",
-      "shares": 20.6202,
-      "price": 66.99,
-      "total": 1381.35,
-      "realizedPnL": -38.35,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "SCHD",
-      "action": "SELL",
-      "shares": 36.4615,
-      "price": 35.56,
-      "total": 1296.57,
-      "realizedPnL": 6.38,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "ORCL",
-      "action": "SELL",
-      "shares": 9.8179,
-      "price": 124.94,
-      "total": 1226.65,
-      "realizedPnL": 18.65,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "RDDT",
-      "action": "SELL",
-      "shares": 12.7979,
-      "price": 94.4,
-      "total": 1208.12,
-      "realizedPnL": 0.13,
-      "reason": "Dropped out of top 8 picks"
-    },
     {
       "date": "2026-11-03",
       "symbol": "SPY",
@@ -1972,6 +1930,44 @@
       "total": 80.37,
       "realizedPnL": 4.33,
       "reason": "Rebalance: 8.0% drift"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "CBRS",
+      "action": "SELL",
+      "shares": 7.4589,
+      "price": 141.5,
+      "total": 1055.43,
+      "realizedPnL": 242.64,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "CLS",
+      "action": "SELL",
+      "shares": 3.773,
+      "price": 239.36,
+      "total": 903.11,
+      "realizedPnL": 62.9,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "SITM",
+      "action": "BUY",
+      "shares": 5.2999,
+      "price": 176.8,
+      "total": 937.02,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "INIO",
+      "action": "BUY",
+      "shares": 59.9115,
+      "price": 15.64,
+      "total": 937.02,
+      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3404,6 +3400,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2026-12-18",
+      "totalValue": 7808.46,
+      "cash": 210.93,
+      "positionsValue": 7597.53,
+      "positionCount": 8,
+      "tradesExecuted": 4,
+      "session": "open"
     }
   ]
 }
