@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19T13:28:42.750Z",
+  "date": "2026-12-20T13:37:48.593Z",
   "stocks": [
     {
       "symbol": "VG",
@@ -220,7 +220,7 @@
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "pe": 0,
-      "forwardPE": -37.464157,
+      "forwardPE": -48.35828,
       "eps": -0.68,
       "forwardEps": -1.43253,
       "pegRatio": 0,
@@ -325,7 +325,7 @@
         "rank": 2,
         "label": "Buy"
       },
-      "targetMean": 72.30769,
+      "targetMean": 73.07692,
       "targetHigh": 155,
       "targetLow": 50,
       "strongBuy": 3,
@@ -334,7 +334,7 @@
       "sell": 0,
       "strongSell": 0,
       "earningsDate": "2027-03-23T20:00:00.000Z",
-      "analysis": "Quantinuum Inc. Sector: Technology. Zacks #2 (Buy). Analysts: 14 Buy vs 0 Sell. Target: $72 (+6.8%). Revenue: 233% YoY. EPS: $-0.40. Finviz: Strong Buy (1.1). Earnings: Mar 23.",
+      "analysis": "Quantinuum Inc. Sector: Technology. Zacks #2 (Buy). Analysts: 14 Buy vs 0 Sell. Target: $73 (+7.9%). Revenue: 233% YoY. EPS: $-0.40. Finviz: Strong Buy (1.1). Earnings: Mar 23.",
       "source": "day_gainers"
     },
     {
@@ -659,7 +659,7 @@
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
       "price": 727.39,
-      "dayChangePct": 1.47691,
+      "dayChangePct": 1.47698,
       "fiftyTwoWeekChangePct": 6.2146783,
       "category": "Large Blend",
       "fundFamily": "State Street Investment Management",
@@ -796,166 +796,6 @@
       "analysis": "State Street SPDR S&P 500 ETF T (Large Blend). By State Street Investment Management. 52wk: +6.2%. YTD: 8.3%. Yield: 1.03%. ER: 0.09%. AUM: $783.6B. Sharpe: 1.13. Zacks #2 (Buy). Top: Apple Inc, NVIDIA Corp, Microsoft Corp. $727.39 (+1.5% today)."
     },
     {
-      "symbol": "SOXX",
-      "name": "iShares PHLX SOX Semiconductor ",
-      "price": 148.74,
-      "dayChangePct": -0.026880821,
-      "fiftyTwoWeekChangePct": 46.860195,
-      "category": "Technology",
-      "fundFamily": "iShares",
-      "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.0033000002,
-      "yield": 0.003,
-      "totalAssets": 38023151616,
-      "beta": 2.58,
-      "holdings": [
-        {
-          "symbol": "AMD",
-          "name": "Advanced Micro Devices Inc",
-          "pct": 0.0889152
-        },
-        {
-          "symbol": "AVGO",
-          "name": "Broadcom Inc",
-          "pct": 0.0856753
-        },
-        {
-          "symbol": "MU",
-          "name": "Micron Technology Inc",
-          "pct": 0.070461705
-        },
-        {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "pct": 0.0676025
-        },
-        {
-          "symbol": "INTC",
-          "name": "Intel Corp",
-          "pct": 0.0647091
-        },
-        {
-          "symbol": "TXN",
-          "name": "Texas Instruments Inc",
-          "pct": 0.0533313
-        },
-        {
-          "symbol": "QCOM",
-          "name": "Qualcomm Inc",
-          "pct": 0.0489912
-        },
-        {
-          "symbol": "ADI",
-          "name": "Analog Devices Inc",
-          "pct": 0.047396403
-        },
-        {
-          "symbol": "NXPI",
-          "name": "NXP Semiconductors NV",
-          "pct": 0.0422709
-        },
-        {
-          "symbol": "MPWR",
-          "name": "Monolithic Power Systems Inc",
-          "pct": 0.0421912
-        }
-      ],
-      "topHoldings": [
-        "Advanced Micro Devices Inc",
-        "Broadcom Inc",
-        "Micron Technology Inc",
-        "NVIDIA Corp",
-        "Intel Corp"
-      ],
-      "sectorWeightings": [
-        {
-          "sector": "technology",
-          "pct": 1
-        }
-      ],
-      "returns": {
-        "ytd": 0.37623218,
-        "oneMonth": -0.1227705,
-        "threeMonth": -0.1901577,
-        "oneYear": 0.39742538,
-        "threeYear": 0.3494417,
-        "fiveYear": 0.195221
-      },
-      "risk": {
-        "alpha": 1.53,
-        "beta": 2.58,
-        "sharpe": 0.83,
-        "stdDev": 39.7,
-        "rSquared": 53.47,
-        "treynor": 11.77
-      },
-      "zacks": {
-        "rank": 1,
-        "label": "Strong Buy"
-      },
-      "analysis": "iShares PHLX SOX Semiconductor  (Technology). By iShares. 52wk: +46.9%. YTD: 37.6%. Yield: 0.30%. ER: 0.33%. AUM: $38.0B. Sharpe: 0.83. Zacks #1 (Strong Buy). Top: Advanced Micro Devices Inc, Broadcom Inc, Micron Technology Inc. $148.74 (-0.0% today)."
-    },
-    {
-      "symbol": "DRAM",
-      "name": "Roundhill Memory ETF",
-      "price": 41.96,
-      "dayChangePct": -5.4955,
-      "fiftyTwoWeekChangePct": 51.15274,
-      "category": "Technology",
-      "fundFamily": "Roundhill Investments",
-      "legalType": "Exchange Traded Fund",
-      "expenseRatio": 0.0064999997,
-      "yield": null,
-      "totalAssets": 13096993792,
-      "beta": null,
-      "holdings": [
-        {
-          "symbol": "005930.KQ",
-          "name": "Samsung Electronics Co Ltd",
-          "pct": 0.18213801
-        },
-        {
-          "symbol": "000660.KQ",
-          "name": "SK hynix Inc",
-          "pct": 0.1545527
-        },
-        {
-          "symbol": "FGXXX",
-          "name": "First American Government Obligs X",
-          "pct": 0.0957432
-        }
-      ],
-      "topHoldings": [
-        "Samsung Electronics Co Ltd",
-        "SK hynix Inc",
-        "First American Government Obligs X"
-      ],
-      "sectorWeightings": [
-        {
-          "sector": "technology",
-          "pct": 1
-        }
-      ],
-      "returns": {
-        "ytd": null,
-        "oneMonth": -0.16932619,
-        "threeMonth": -0.2837394,
-        "oneYear": null,
-        "threeYear": null,
-        "fiveYear": null
-      },
-      "risk": {
-        "alpha": 0,
-        "beta": 0,
-        "sharpe": 0,
-        "stdDev": 0,
-        "rSquared": 0,
-        "treynor": 0
-      },
-      "zacks": null,
-      "analysis": "Roundhill Memory ETF (Technology). By Roundhill Investments. 52wk: +51.2%. ER: 0.65%. AUM: $13.1B. Sharpe: 0.00. Top: Samsung Electronics Co Ltd, SK hynix Inc, First American Government Obligs X. $41.96 (-5.5% today)."
-    },
-    {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
       "price": 677.9,
@@ -1090,6 +930,106 @@
         "label": "Buy"
       },
       "analysis": "Invesco QQQ Trust, Series 1 (Large Growth). By Invesco. 52wk: +9.5%. YTD: 7.6%. Yield: 0.47%. ER: 0.18%. AUM: $462.4B. Sharpe: 0.88. Zacks #2 (Buy). Top: Apple Inc, NVIDIA Corp, Microsoft Corp. $677.90 (+1.6% today)."
+    },
+    {
+      "symbol": "SOXX",
+      "name": "iShares PHLX SOX Semiconductor ",
+      "price": 148.74,
+      "dayChangePct": -0.026880821,
+      "fiftyTwoWeekChangePct": 46.860195,
+      "category": "Technology",
+      "fundFamily": "iShares",
+      "legalType": "Exchange Traded Fund",
+      "expenseRatio": 0.0033000002,
+      "yield": 0.003,
+      "totalAssets": 38023151616,
+      "beta": 2.58,
+      "holdings": [
+        {
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices Inc",
+          "pct": 0.0889152
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom Inc",
+          "pct": 0.0856753
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "pct": 0.070461705
+        },
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corp",
+          "pct": 0.0676025
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel Corp",
+          "pct": 0.0647091
+        },
+        {
+          "symbol": "TXN",
+          "name": "Texas Instruments Inc",
+          "pct": 0.0533313
+        },
+        {
+          "symbol": "QCOM",
+          "name": "Qualcomm Inc",
+          "pct": 0.0489912
+        },
+        {
+          "symbol": "ADI",
+          "name": "Analog Devices Inc",
+          "pct": 0.047396403
+        },
+        {
+          "symbol": "NXPI",
+          "name": "NXP Semiconductors NV",
+          "pct": 0.0422709
+        },
+        {
+          "symbol": "MPWR",
+          "name": "Monolithic Power Systems Inc",
+          "pct": 0.0421912
+        }
+      ],
+      "topHoldings": [
+        "Advanced Micro Devices Inc",
+        "Broadcom Inc",
+        "Micron Technology Inc",
+        "NVIDIA Corp",
+        "Intel Corp"
+      ],
+      "sectorWeightings": [
+        {
+          "sector": "technology",
+          "pct": 1
+        }
+      ],
+      "returns": {
+        "ytd": 0.37623218,
+        "oneMonth": -0.1227705,
+        "threeMonth": -0.1901577,
+        "oneYear": 0.39742538,
+        "threeYear": 0.3494417,
+        "fiveYear": 0.195221
+      },
+      "risk": {
+        "alpha": 1.53,
+        "beta": 2.58,
+        "sharpe": 0.83,
+        "stdDev": 39.7,
+        "rSquared": 53.47,
+        "treynor": 11.77
+      },
+      "zacks": {
+        "rank": 1,
+        "label": "Strong Buy"
+      },
+      "analysis": "iShares PHLX SOX Semiconductor  (Technology). By iShares. 52wk: +46.9%. YTD: 37.6%. Yield: 0.30%. ER: 0.33%. AUM: $38.0B. Sharpe: 0.83. Zacks #1 (Strong Buy). Top: Advanced Micro Devices Inc, Broadcom Inc, Micron Technology Inc. $148.74 (-0.0% today)."
     },
     {
       "symbol": "IWM",
@@ -1430,6 +1370,146 @@
         "label": "Strong Buy"
       },
       "analysis": "VanEck Semiconductor ETF (Technology). By VanEck. 52wk: +30.8%. YTD: 24.6%. Yield: 0.25%. ER: 0.35%. AUM: $60.1B. Sharpe: 1.05. Zacks #1 (Strong Buy). Top: NVIDIA Corp, Taiwan Semiconductor Manufacturing Co Ltd ADR, Broadcom Inc. $470.61 (+0.5% today)."
+    },
+    {
+      "symbol": "IVV",
+      "name": "iShares Core S&P 500 ETF",
+      "price": 729.86,
+      "dayChangePct": 1.46951,
+      "fiftyTwoWeekChangePct": 6.110525,
+      "category": "Large Blend",
+      "fundFamily": "iShares",
+      "legalType": "Exchange Traded Fund",
+      "expenseRatio": 0.00029999999,
+      "yield": 0.0114,
+      "totalAssets": 853376565248,
+      "beta": 0.97,
+      "holdings": [
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc",
+          "pct": 0.081503294
+        },
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corp",
+          "pct": 0.0582398
+        },
+        {
+          "symbol": "MSFT",
+          "name": "Microsoft Corp",
+          "pct": 0.0570725
+        },
+        {
+          "symbol": "AMZN",
+          "name": "Amazon.com Inc",
+          "pct": 0.040065397
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet Inc Class A",
+          "pct": 0.027323699
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom Inc",
+          "pct": 0.024340201
+        },
+        {
+          "symbol": "META",
+          "name": "Meta Platforms Inc Class A",
+          "pct": 0.0220369
+        },
+        {
+          "symbol": "GOOG",
+          "name": "Alphabet Inc Class C",
+          "pct": 0.0218794
+        },
+        {
+          "symbol": "TSLA",
+          "name": "Tesla Inc",
+          "pct": 0.0183945
+        },
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Co",
+          "pct": 0.017600799
+        }
+      ],
+      "topHoldings": [
+        "Apple Inc",
+        "NVIDIA Corp",
+        "Microsoft Corp",
+        "Amazon.com Inc",
+        "Alphabet Inc Class A"
+      ],
+      "sectorWeightings": [
+        {
+          "sector": "technology",
+          "pct": 0.35790002
+        },
+        {
+          "sector": "financial services",
+          "pct": 0.1245
+        },
+        {
+          "sector": "healthcare",
+          "pct": 0.1047
+        },
+        {
+          "sector": "consumer cyclical",
+          "pct": 0.0995
+        },
+        {
+          "sector": "communication services",
+          "pct": 0.0921
+        },
+        {
+          "sector": "industrials",
+          "pct": 0.0779
+        },
+        {
+          "sector": "consumer defensive",
+          "pct": 0.0513
+        },
+        {
+          "sector": "energy",
+          "pct": 0.0356
+        },
+        {
+          "sector": "utilities",
+          "pct": 0.0215
+        },
+        {
+          "sector": "realestate",
+          "pct": 0.0187
+        },
+        {
+          "sector": "basic materials",
+          "pct": 0.0162
+        }
+      ],
+      "returns": {
+        "ytd": 0.0837908,
+        "oneMonth": -0.030042801,
+        "threeMonth": -0.0418459,
+        "oneYear": 0.084412806,
+        "threeYear": 0.1861214,
+        "fiveYear": 0.1150636
+      },
+      "risk": {
+        "alpha": 0.51,
+        "beta": 0.97,
+        "sharpe": 1.14,
+        "stdDev": 11.83,
+        "rSquared": 99.01,
+        "treynor": 14.46
+      },
+      "zacks": {
+        "rank": 2,
+        "label": "Buy"
+      },
+      "analysis": "iShares Core S&P 500 ETF (Large Blend). By iShares. 52wk: +6.1%. YTD: 8.4%. Yield: 1.14%. ER: 0.03%. AUM: $853.4B. Sharpe: 1.14. Zacks #2 (Buy). Top: Apple Inc, NVIDIA Corp, Microsoft Corp. $729.86 (+1.5% today)."
     },
     {
       "symbol": "VOO",
