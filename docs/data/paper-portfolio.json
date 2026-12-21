@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 210.92949681151413,
+  "cash": 50.93052814395628,
   "positions": [
     {
       "symbol": "SMCI",
       "shares": 37.401038693931085,
       "avgCost": 28.0149313575652,
-      "currentPrice": 26.06,
+      "currentPrice": 26.54,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 25.665
@@ -16,25 +16,16 @@
       "symbol": "XLE",
       "shares": 17.39298580136423,
       "avgCost": 60.27560087268013,
-      "currentPrice": 60.05,
+      "currentPrice": 60.46,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 60.105
     },
     {
-      "symbol": "EWY",
-      "shares": 7.4598149123642585,
-      "avgCost": 145.1160208839909,
-      "currentPrice": 125.38,
-      "type": "etf",
-      "boughtAt": "2026-12-08",
-      "previousClose": 125.46
-    },
-    {
       "symbol": "SOXX",
       "shares": 7.0257171224502315,
       "avgCost": 135.20789793459613,
-      "currentPrice": 148.74,
+      "currentPrice": 145.18,
       "type": "etf",
       "boughtAt": "2026-12-10",
       "previousClose": 148.12
@@ -43,114 +34,45 @@
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 11.22,
+      "currentPrice": 11.185,
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 11.115
     },
     {
-      "symbol": "MXL",
-      "shares": 15.970163665064069,
-      "avgCost": 52.09,
-      "currentPrice": 53.34,
+      "symbol": "APH",
+      "shares": 11.913530178645592,
+      "avgCost": 78.62,
+      "currentPrice": 78.62,
       "type": "stock",
-      "boughtAt": "2026-12-17",
-      "previousClose": 53.28
+      "boughtAt": "2026-12-21"
     },
     {
-      "symbol": "SITM",
-      "shares": 5.299860582067825,
-      "avgCost": 176.8,
-      "currentPrice": 175.14,
+      "symbol": "U",
+      "shares": 17.16404146316871,
+      "avgCost": 54.57,
+      "currentPrice": 54.57,
       "type": "stock",
-      "boughtAt": "2026-12-18",
-      "previousClose": 178.545
+      "boughtAt": "2026-12-21"
     },
     {
-      "symbol": "INIO",
-      "shares": 59.911467449462364,
-      "avgCost": 15.64,
-      "currentPrice": 15.99,
+      "symbol": "PR",
+      "shares": 46.902440793446,
+      "avgCost": 19.97,
+      "currentPrice": 19.97,
       "type": "stock",
-      "boughtAt": "2026-12-18",
-      "previousClose": 15.77
+      "boughtAt": "2026-12-21"
+    },
+    {
+      "symbol": "ARKG",
+      "shares": 20.2231982180808,
+      "avgCost": 47.85,
+      "currentPrice": 47.85,
+      "type": "etf",
+      "boughtAt": "2026-12-21"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-03",
-      "symbol": "SPY",
-      "action": "SELL",
-      "shares": 1.6588,
-      "price": 754.21,
-      "total": 1251.1,
-      "realizedPnL": -9.26,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "AEIS",
-      "action": "BUY",
-      "shares": 5.0232,
-      "price": 237.86,
-      "total": 1194.81,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "FORM",
-      "action": "BUY",
-      "shares": 12.4641,
-      "price": 95.86,
-      "total": 1194.81,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "PENG",
-      "action": "BUY",
-      "shares": 22.7974,
-      "price": 52.41,
-      "total": 1194.81,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "SOXL",
-      "action": "BUY",
-      "shares": 17.9352,
-      "price": 74.0202,
-      "total": 1327.57,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "XBI",
-      "action": "BUY",
-      "shares": 8.5101,
-      "price": 156,
-      "total": 1327.57,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-03",
-      "symbol": "SMH",
-      "action": "BUY",
-      "shares": 2.3625,
-      "price": 519.17,
-      "total": 1226.54,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "MRVL",
-      "action": "SELL",
-      "shares": 6.7326,
-      "price": 161.7601,
-      "total": 1089.06,
-      "realizedPnL": -118.93,
-      "reason": "Dropped out of top 8 picks"
-    },
     {
       "date": "2026-11-04",
       "symbol": "AEIS",
@@ -1970,6 +1892,82 @@
       "price": 15.64,
       "total": 937.02,
       "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "EWY",
+      "action": "SELL",
+      "shares": 7.4598,
+      "price": 126.27,
+      "total": 941.95,
+      "realizedPnL": -140.59,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "MXL",
+      "action": "SELL",
+      "shares": 15.9702,
+      "price": 52.4,
+      "total": 836.84,
+      "realizedPnL": 4.95,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "SITM",
+      "action": "SELL",
+      "shares": 5.2999,
+      "price": 169.93,
+      "total": 900.61,
+      "realizedPnL": -36.41,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "INIO",
+      "action": "SELL",
+      "shares": 59.9115,
+      "price": 15.66,
+      "total": 938.21,
+      "realizedPnL": 1.2,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "APH",
+      "action": "BUY",
+      "shares": 11.9135,
+      "price": 78.62,
+      "total": 936.64,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "U",
+      "action": "BUY",
+      "shares": 17.164,
+      "price": 54.57,
+      "total": 936.64,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "PR",
+      "action": "BUY",
+      "shares": 46.9024,
+      "price": 19.97,
+      "total": 936.64,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "ARKG",
+      "action": "BUY",
+      "shares": 20.2232,
+      "price": 47.85,
+      "total": 967.68,
+      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3411,6 +3409,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2026-12-21",
+      "totalValue": 7805.35,
+      "cash": 50.93,
+      "positionsValue": 7754.42,
+      "positionCount": 8,
+      "tradesExecuted": 8,
+      "session": "open"
     }
   ]
 }
