@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 50.93052814395628,
+  "cash": 49.93932281864602,
   "positions": [
     {
       "symbol": "SMCI",
       "shares": 37.401038693931085,
       "avgCost": 28.0149313575652,
-      "currentPrice": 26.45,
+      "currentPrice": 25.5,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 26.54
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 17.39298580136423,
       "avgCost": 60.27560087268013,
-      "currentPrice": 60.55,
+      "currentPrice": 61.615,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 60.46
@@ -25,7 +25,7 @@
       "symbol": "SOXX",
       "shares": 7.0257171224502315,
       "avgCost": 135.20789793459613,
-      "currentPrice": 147.52,
+      "currentPrice": 138.46,
       "type": "etf",
       "boughtAt": "2026-12-10",
       "previousClose": 145.18
@@ -34,127 +34,45 @@
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 11.17,
+      "currentPrice": 11.57,
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 11.185
     },
     {
-      "symbol": "APH",
-      "shares": 11.913530178645592,
-      "avgCost": 78.62,
-      "currentPrice": 79.21,
+      "symbol": "BEKE",
+      "shares": 49.58179085051868,
+      "avgCost": 18.685,
+      "currentPrice": 18.685,
       "type": "stock",
-      "boughtAt": "2026-12-21",
-      "previousClose": 78.62
+      "boughtAt": "2026-12-22"
     },
     {
-      "symbol": "U",
-      "shares": 17.16404146316871,
-      "avgCost": 54.57,
-      "currentPrice": 54.13,
+      "symbol": "APLD",
+      "shares": 86.58278149924686,
+      "avgCost": 10.7,
+      "currentPrice": 10.7,
       "type": "stock",
-      "boughtAt": "2026-12-21",
-      "previousClose": 54.57
+      "boughtAt": "2026-12-22"
     },
     {
-      "symbol": "PR",
-      "shares": 46.902440793446,
-      "avgCost": 19.97,
-      "currentPrice": 19.99,
+      "symbol": "KLAC",
+      "shares": 6.739675265836908,
+      "avgCost": 137.46,
+      "currentPrice": 137.46,
       "type": "stock",
-      "boughtAt": "2026-12-21",
-      "previousClose": 19.97
+      "boughtAt": "2026-12-22"
     },
     {
-      "symbol": "ARKG",
-      "shares": 20.2231982180808,
-      "avgCost": 47.85,
-      "currentPrice": 47.76,
+      "symbol": "SCHD",
+      "shares": 27.634982774261626,
+      "avgCost": 34.335,
+      "currentPrice": 34.335,
       "type": "etf",
-      "boughtAt": "2026-12-21",
-      "previousClose": 47.85
+      "boughtAt": "2026-12-22"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-04",
-      "symbol": "AEIS",
-      "action": "SELL",
-      "shares": 5.0232,
-      "price": 221.66,
-      "total": 1113.44,
-      "realizedPnL": -81.38,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "FORM",
-      "action": "SELL",
-      "shares": 12.4641,
-      "price": 88.08,
-      "total": 1097.84,
-      "realizedPnL": -96.97,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "PENG",
-      "action": "SELL",
-      "shares": 22.7974,
-      "price": 50.09,
-      "total": 1141.92,
-      "realizedPnL": -52.89,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "SOXL",
-      "action": "SELL",
-      "shares": 17.9352,
-      "price": 69.85,
-      "total": 1252.78,
-      "realizedPnL": -74.79,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "XBI",
-      "action": "SELL",
-      "shares": 8.5101,
-      "price": 154.76,
-      "total": 1317.02,
-      "realizedPnL": -10.55,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "SMH",
-      "action": "SELL",
-      "shares": 2.3625,
-      "price": 512.8806,
-      "total": 1211.68,
-      "realizedPnL": -14.86,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "CVE",
-      "action": "BUY",
-      "shares": 39.4293,
-      "price": 29.07,
-      "total": 1146.21,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "PR",
-      "action": "BUY",
-      "shares": 49.1408,
-      "price": 23.325,
-      "total": 1146.21,
-      "reason": "Top 5 stock pick"
-    },
     {
       "date": "2026-11-04",
       "symbol": "VG",
@@ -1972,6 +1890,82 @@
       "price": 47.85,
       "total": 967.68,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "APH",
+      "action": "SELL",
+      "shares": 11.9135,
+      "price": 76.56,
+      "total": 912.1,
+      "realizedPnL": -24.54,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "U",
+      "action": "SELL",
+      "shares": 17.164,
+      "price": 52.67,
+      "total": 904.03,
+      "realizedPnL": -32.61,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "PR",
+      "action": "SELL",
+      "shares": 46.9024,
+      "price": 20.665,
+      "total": 969.24,
+      "realizedPnL": 32.6,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "ARKG",
+      "action": "SELL",
+      "shares": 20.2232,
+      "price": 46.57,
+      "total": 941.79,
+      "realizedPnL": -25.89,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "BEKE",
+      "action": "BUY",
+      "shares": 49.5818,
+      "price": 18.685,
+      "total": 926.44,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "APLD",
+      "action": "BUY",
+      "shares": 86.5828,
+      "price": 10.7,
+      "total": 926.44,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "KLAC",
+      "action": "BUY",
+      "shares": 6.7397,
+      "price": 137.46,
+      "total": 926.44,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "SCHD",
+      "action": "BUY",
+      "shares": 27.635,
+      "price": 34.335,
+      "total": 948.85,
+      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3425,11 +3419,11 @@
     },
     {
       "date": "2026-12-22",
-      "totalValue": 7817.36,
-      "cash": 50.93,
-      "positionsValue": 7766.43,
+      "totalValue": 7720.3,
+      "cash": 49.94,
+      "positionsValue": 7670.36,
       "positionCount": 8,
-      "tradesExecuted": 0,
+      "tradesExecuted": 8,
       "session": "open"
     }
   ]
