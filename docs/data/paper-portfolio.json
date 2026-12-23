@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 2.496966140932301,
+  "cash": 47.46306312157935,
   "positions": [
     {
       "symbol": "SMCI",
       "shares": 37.401038693931085,
       "avgCost": 28.0149313575652,
-      "currentPrice": 25.98,
+      "currentPrice": 26.95,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 25.5
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 17.39298580136423,
       "avgCost": 60.27560087268013,
-      "currentPrice": 61.45,
+      "currentPrice": 61.51,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 61.615
@@ -25,7 +25,7 @@
       "symbol": "SOXX",
       "shares": 7.0257171224502315,
       "avgCost": 135.20789793459613,
-      "currentPrice": 140.61,
+      "currentPrice": 141.19,
       "type": "etf",
       "boughtAt": "2026-12-10",
       "previousClose": 138.46
@@ -34,25 +34,16 @@
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 11.56,
+      "currentPrice": 11.475,
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 11.57
     },
     {
-      "symbol": "BEKE",
-      "shares": 49.58179085051868,
-      "avgCost": 18.685,
-      "currentPrice": 19,
-      "type": "stock",
-      "boughtAt": "2026-12-22",
-      "previousClose": 18.685
-    },
-    {
       "symbol": "APLD",
       "shares": 86.58278149924686,
       "avgCost": 10.7,
-      "currentPrice": 10.68,
+      "currentPrice": 10.775,
       "type": "stock",
       "boughtAt": "2026-12-22",
       "previousClose": 10.7
@@ -61,7 +52,7 @@
       "symbol": "KLAC",
       "shares": 6.739675265836908,
       "avgCost": 137.46,
-      "currentPrice": 138.395,
+      "currentPrice": 137.28,
       "type": "stock",
       "boughtAt": "2026-12-22",
       "previousClose": 137.46
@@ -70,22 +61,21 @@
       "symbol": "SCHD",
       "shares": 29.01653072643733,
       "avgCost": 34.335238062221364,
-      "currentPrice": 34.34,
+      "currentPrice": 34.5068,
       "type": "etf",
       "boughtAt": "2026-12-22",
       "previousClose": 34.335
+    },
+    {
+      "symbol": "COHR",
+      "shares": 3.5494084280316724,
+      "avgCost": 254.07,
+      "currentPrice": 254.07,
+      "type": "stock",
+      "boughtAt": "2026-12-23"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-04",
-      "symbol": "BKR",
-      "action": "BUY",
-      "shares": 22.63,
-      "price": 50.65,
-      "total": 1146.21,
-      "reason": "Top 5 stock pick"
-    },
     {
       "date": "2026-11-04",
       "symbol": "SCHD",
@@ -1964,12 +1954,22 @@
     },
     {
       "date": "2026-12-23",
-      "symbol": "SCHD",
+      "symbol": "BEKE",
+      "action": "SELL",
+      "shares": 49.5818,
+      "price": 19.095,
+      "total": 946.76,
+      "realizedPnL": 20.33,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "COHR",
       "action": "BUY",
-      "shares": 1.3815,
-      "price": 34.34,
-      "total": 47.44,
-      "reason": "Rebalance: 8.4% drift"
+      "shares": 3.5494,
+      "price": 254.07,
+      "total": 901.8,
+      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3432,11 +3432,11 @@
     },
     {
       "date": "2026-12-23",
-      "totalValue": 7770,
-      "cash": 2.5,
-      "positionsValue": 7767.5,
+      "totalValue": 7814.72,
+      "cash": 47.46,
+      "positionsValue": 7767.26,
       "positionCount": 8,
-      "tradesExecuted": 1,
+      "tradesExecuted": 2,
       "session": "open"
     }
   ]
