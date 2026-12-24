@@ -10,16 +10,16 @@
       "currentPrice": 27.68,
       "type": "stock",
       "boughtAt": "2026-11-12",
-      "previousClose": 27.905
+      "previousClose": 27.68
     },
     {
       "symbol": "XLE",
       "shares": 17.39298580136423,
       "avgCost": 60.27560087268013,
-      "currentPrice": 62.115,
+      "currentPrice": 62.08,
       "type": "etf",
       "boughtAt": "2026-11-24",
-      "previousClose": 61.919
+      "previousClose": 62.115
     },
     {
       "symbol": "SOXX",
@@ -28,7 +28,7 @@
       "currentPrice": 141.76,
       "type": "etf",
       "boughtAt": "2026-12-10",
-      "previousClose": 143.73
+      "previousClose": 141.76
     },
     {
       "symbol": "VG",
@@ -37,7 +37,7 @@
       "currentPrice": 11.56,
       "type": "stock",
       "boughtAt": "2026-12-15",
-      "previousClose": 11.41
+      "previousClose": 11.56
     },
     {
       "symbol": "APLD",
@@ -46,25 +46,25 @@
       "currentPrice": 11.76,
       "type": "stock",
       "boughtAt": "2026-12-22",
-      "previousClose": 11.66
+      "previousClose": 11.76
     },
     {
       "symbol": "SCHD",
       "shares": 29.01653072643733,
       "avgCost": 34.335238062221364,
-      "currentPrice": 34.825,
+      "currentPrice": 34.82,
       "type": "etf",
       "boughtAt": "2026-12-22",
-      "previousClose": 34.7016
+      "previousClose": 34.825
     },
     {
       "symbol": "TPR",
       "shares": 7.508185239384966,
       "avgCost": 127.86,
-      "currentPrice": 129.98,
+      "currentPrice": 129.87,
       "type": "stock",
       "boughtAt": "2026-12-24",
-      "previousClose": 127.86
+      "previousClose": 129.98
     },
     {
       "symbol": "ETON",
@@ -73,7 +73,7 @@
       "currentPrice": 69.28,
       "type": "stock",
       "boughtAt": "2026-12-24",
-      "previousClose": 70.54
+      "previousClose": 69.28
     }
   ],
   "trades": [
@@ -3444,9 +3444,9 @@
     },
     {
       "date": "2026-12-24",
-      "totalValue": 8005.87,
+      "totalValue": 8004.29,
       "cash": 131.78,
-      "positionsValue": 7874.08,
+      "positionsValue": 7872.51,
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
