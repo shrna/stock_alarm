@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 47.46306312157935,
+  "cash": 131.78380025726665,
   "positions": [
     {
       "symbol": "SMCI",
-      "shares": 37.401038693931085,
+      "shares": 34.40231373258418,
       "avgCost": 28.0149313575652,
-      "currentPrice": 27.4,
+      "currentPrice": 27.905,
       "type": "stock",
       "boughtAt": "2026-11-12",
       "previousClose": 27.185
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 17.39298580136423,
       "avgCost": 60.27560087268013,
-      "currentPrice": 61.54,
+      "currentPrice": 61.919,
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 61.6199
@@ -25,7 +25,7 @@
       "symbol": "SOXX",
       "shares": 7.0257171224502315,
       "avgCost": 135.20789793459613,
-      "currentPrice": 143.13,
+      "currentPrice": 143.73,
       "type": "etf",
       "boughtAt": "2026-12-10",
       "previousClose": 141.32
@@ -34,7 +34,7 @@
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 11.38,
+      "currentPrice": 11.41,
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 11.355
@@ -43,86 +43,38 @@
       "symbol": "APLD",
       "shares": 86.58278149924686,
       "avgCost": 10.7,
-      "currentPrice": 11.58,
+      "currentPrice": 11.66,
       "type": "stock",
       "boughtAt": "2026-12-22",
       "previousClose": 11.095
     },
     {
-      "symbol": "KLAC",
-      "shares": 6.739675265836908,
-      "avgCost": 137.46,
-      "currentPrice": 140.57,
-      "type": "stock",
-      "boughtAt": "2026-12-22",
-      "previousClose": 138.73
-    },
-    {
       "symbol": "SCHD",
       "shares": 29.01653072643733,
       "avgCost": 34.335238062221364,
-      "currentPrice": 34.51,
+      "currentPrice": 34.7016,
       "type": "etf",
       "boughtAt": "2026-12-22",
       "previousClose": 34.5368
     },
     {
-      "symbol": "COHR",
-      "shares": 3.5494084280316724,
-      "avgCost": 254.07,
-      "currentPrice": 261.73,
+      "symbol": "TPR",
+      "shares": 7.508185239384966,
+      "avgCost": 127.86,
+      "currentPrice": 127.86,
       "type": "stock",
-      "boughtAt": "2026-12-23",
-      "previousClose": 254.2601
+      "boughtAt": "2026-12-24"
+    },
+    {
+      "symbol": "ETON",
+      "shares": 12.956949588981349,
+      "avgCost": 70.54,
+      "currentPrice": 70.54,
+      "type": "stock",
+      "boughtAt": "2026-12-24"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-04",
-      "symbol": "SCHD",
-      "action": "BUY",
-      "shares": 35.4064,
-      "price": 35.9699,
-      "total": 1273.57,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "TQQQ",
-      "action": "BUY",
-      "shares": 19.9322,
-      "price": 63.895,
-      "total": 1273.57,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "XLP",
-      "action": "BUY",
-      "shares": 12.0193,
-      "price": 91.395,
-      "total": 1098.5,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "NVDA",
-      "action": "SELL",
-      "shares": 0.572,
-      "price": 204.97,
-      "total": 117.25,
-      "realizedPnL": -9.34,
-      "reason": "Rebalance: 10.2% drift"
-    },
-    {
-      "date": "2026-11-04",
-      "symbol": "XLP",
-      "action": "BUY",
-      "shares": 1.8197,
-      "price": 91.395,
-      "total": 166.31,
-      "reason": "Rebalance: 13.7% drift"
-    },
     {
       "date": "2026-11-05",
       "symbol": "CVE",
@@ -1971,6 +1923,54 @@
       "price": 254.07,
       "total": 901.8,
       "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "KLAC",
+      "action": "SELL",
+      "shares": 6.7397,
+      "price": 140.435,
+      "total": 946.49,
+      "realizedPnL": 20.05,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "COHR",
+      "action": "SELL",
+      "shares": 3.5494,
+      "price": 261.49,
+      "total": 928.13,
+      "realizedPnL": 26.34,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "TPR",
+      "action": "BUY",
+      "shares": 7.5082,
+      "price": 127.86,
+      "total": 960,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "ETON",
+      "action": "BUY",
+      "shares": 12.9569,
+      "price": 70.54,
+      "total": 913.98,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "SMCI",
+      "action": "SELL",
+      "shares": 2.9987,
+      "price": 27.905,
+      "total": 83.68,
+      "realizedPnL": -0.33,
+      "reason": "Rebalance: 8.7% drift"
     }
   ],
   "history": [
@@ -3439,6 +3439,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2026-12-24",
+      "totalValue": 7999.97,
+      "cash": 131.78,
+      "positionsValue": 7868.19,
+      "positionCount": 8,
+      "tradesExecuted": 5,
+      "session": "open"
     }
   ]
 }
