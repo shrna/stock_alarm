@@ -7,71 +7,73 @@
       "symbol": "SMCI",
       "shares": 34.40231373258418,
       "avgCost": 28.0149313575652,
-      "currentPrice": 27.905,
+      "currentPrice": 27.68,
       "type": "stock",
       "boughtAt": "2026-11-12",
-      "previousClose": 27.185
+      "previousClose": 27.905
     },
     {
       "symbol": "XLE",
       "shares": 17.39298580136423,
       "avgCost": 60.27560087268013,
-      "currentPrice": 61.919,
+      "currentPrice": 62.115,
       "type": "etf",
       "boughtAt": "2026-11-24",
-      "previousClose": 61.6199
+      "previousClose": 61.919
     },
     {
       "symbol": "SOXX",
       "shares": 7.0257171224502315,
       "avgCost": 135.20789793459613,
-      "currentPrice": 143.73,
+      "currentPrice": 141.76,
       "type": "etf",
       "boughtAt": "2026-12-10",
-      "previousClose": 141.32
+      "previousClose": 143.73
     },
     {
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 11.41,
+      "currentPrice": 11.56,
       "type": "stock",
       "boughtAt": "2026-12-15",
-      "previousClose": 11.355
+      "previousClose": 11.41
     },
     {
       "symbol": "APLD",
       "shares": 86.58278149924686,
       "avgCost": 10.7,
-      "currentPrice": 11.66,
+      "currentPrice": 11.76,
       "type": "stock",
       "boughtAt": "2026-12-22",
-      "previousClose": 11.095
+      "previousClose": 11.66
     },
     {
       "symbol": "SCHD",
       "shares": 29.01653072643733,
       "avgCost": 34.335238062221364,
-      "currentPrice": 34.7016,
+      "currentPrice": 34.825,
       "type": "etf",
       "boughtAt": "2026-12-22",
-      "previousClose": 34.5368
+      "previousClose": 34.7016
     },
     {
       "symbol": "TPR",
       "shares": 7.508185239384966,
       "avgCost": 127.86,
-      "currentPrice": 127.86,
+      "currentPrice": 129.98,
       "type": "stock",
-      "boughtAt": "2026-12-24"
+      "boughtAt": "2026-12-24",
+      "previousClose": 127.86
     },
     {
       "symbol": "ETON",
       "shares": 12.956949588981349,
       "avgCost": 70.54,
-      "currentPrice": 70.54,
+      "currentPrice": 69.28,
       "type": "stock",
-      "boughtAt": "2026-12-24"
+      "boughtAt": "2026-12-24",
+      "previousClose": 70.54
     }
   ],
   "trades": [
@@ -3442,12 +3444,12 @@
     },
     {
       "date": "2026-12-24",
-      "totalValue": 7999.97,
+      "totalValue": 8005.87,
       "cash": 131.78,
-      "positionsValue": 7868.19,
+      "positionsValue": 7874.08,
       "positionCount": 8,
-      "tradesExecuted": 5,
-      "session": "open"
+      "tradesExecuted": 0,
+      "session": "close"
     }
   ]
 }
