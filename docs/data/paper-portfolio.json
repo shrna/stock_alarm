@@ -1,17 +1,8 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 131.78380025726665,
+  "cash": 52.83168170565352,
   "positions": [
-    {
-      "symbol": "SMCI",
-      "shares": 34.40231373258418,
-      "avgCost": 28.0149313575652,
-      "currentPrice": 27.68,
-      "type": "stock",
-      "boughtAt": "2026-11-12",
-      "previousClose": 27.68
-    },
     {
       "symbol": "XLE",
       "shares": 17.39298580136423,
@@ -20,15 +11,6 @@
       "type": "etf",
       "boughtAt": "2026-11-24",
       "previousClose": 62.115
-    },
-    {
-      "symbol": "SOXX",
-      "shares": 7.0257171224502315,
-      "avgCost": 135.20789793459613,
-      "currentPrice": 141.76,
-      "type": "etf",
-      "boughtAt": "2026-12-10",
-      "previousClose": 141.76
     },
     {
       "symbol": "VG",
@@ -67,73 +49,31 @@
       "previousClose": 129.98
     },
     {
-      "symbol": "ETON",
-      "shares": 12.956949588981349,
-      "avgCost": 70.54,
-      "currentPrice": 69.28,
+      "symbol": "ANET",
+      "shares": 4.09531281884817,
+      "avgCost": 234.54,
+      "currentPrice": 234.54,
       "type": "stock",
-      "boughtAt": "2026-12-24",
-      "previousClose": 69.28
+      "boughtAt": "2026-12-25"
+    },
+    {
+      "symbol": "LYFT",
+      "shares": 59.21792037809184,
+      "avgCost": 16.22,
+      "currentPrice": 16.22,
+      "type": "stock",
+      "boughtAt": "2026-12-25"
+    },
+    {
+      "symbol": "SPY",
+      "shares": 1.3560676443908197,
+      "avgCost": 740.23,
+      "currentPrice": 740.23,
+      "type": "etf",
+      "boughtAt": "2026-12-25"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-05",
-      "symbol": "CVE",
-      "action": "SELL",
-      "shares": 39.4293,
-      "price": 28.365,
-      "total": 1118.41,
-      "realizedPnL": -27.8,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-05",
-      "symbol": "PR",
-      "action": "SELL",
-      "shares": 49.1408,
-      "price": 22.545,
-      "total": 1107.88,
-      "realizedPnL": -38.33,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-05",
-      "symbol": "TQQQ",
-      "action": "SELL",
-      "shares": 19.9322,
-      "price": 53.245,
-      "total": 1061.29,
-      "realizedPnL": -212.28,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-05",
-      "symbol": "OXY",
-      "action": "BUY",
-      "shares": 18.7932,
-      "price": 58.335,
-      "total": 1096.3,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-05",
-      "symbol": "NLY",
-      "action": "BUY",
-      "shares": 58.1131,
-      "price": 18.865,
-      "total": 1096.3,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-05",
-      "symbol": "XLE",
-      "action": "BUY",
-      "shares": 16.3197,
-      "price": 64.25,
-      "total": 1048.54,
-      "reason": "Top 3 ETF pick"
-    },
     {
       "date": "2026-11-05",
       "symbol": "XLE",
@@ -1973,6 +1913,63 @@
       "total": 83.68,
       "realizedPnL": -0.33,
       "reason": "Rebalance: 8.7% drift"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "SMCI",
+      "action": "SELL",
+      "shares": 34.4023,
+      "price": 27.68,
+      "total": 952.26,
+      "realizedPnL": -11.52,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "SOXX",
+      "action": "SELL",
+      "shares": 7.0257,
+      "price": 141.76,
+      "total": 995.97,
+      "realizedPnL": 46.03,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "ETON",
+      "action": "SELL",
+      "shares": 12.9569,
+      "price": 69.28,
+      "total": 897.66,
+      "realizedPnL": -16.33,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "ANET",
+      "action": "BUY",
+      "shares": 4.0953,
+      "price": 234.54,
+      "total": 960.51,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "LYFT",
+      "action": "BUY",
+      "shares": 59.2179,
+      "price": 16.22,
+      "total": 960.51,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "SPY",
+      "action": "BUY",
+      "shares": 1.3561,
+      "price": 740.23,
+      "total": 1003.8,
+      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3450,6 +3447,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2026-12-25",
+      "totalValue": 8004.29,
+      "cash": 52.83,
+      "positionsValue": 7951.46,
+      "positionCount": 8,
+      "tradesExecuted": 6,
+      "session": "open"
     }
   ]
 }
