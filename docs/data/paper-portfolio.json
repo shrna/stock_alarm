@@ -10,7 +10,7 @@
       "currentPrice": 62.08,
       "type": "etf",
       "boughtAt": "2026-11-24",
-      "previousClose": 62.115
+      "previousClose": 62.08
     },
     {
       "symbol": "VG",
@@ -37,7 +37,7 @@
       "currentPrice": 34.82,
       "type": "etf",
       "boughtAt": "2026-12-22",
-      "previousClose": 34.825
+      "previousClose": 34.82
     },
     {
       "symbol": "TPR",
@@ -46,7 +46,7 @@
       "currentPrice": 129.87,
       "type": "stock",
       "boughtAt": "2026-12-24",
-      "previousClose": 129.98
+      "previousClose": 129.87
     },
     {
       "symbol": "ANET",
@@ -54,7 +54,8 @@
       "avgCost": 234.54,
       "currentPrice": 234.54,
       "type": "stock",
-      "boughtAt": "2026-12-25"
+      "boughtAt": "2026-12-25",
+      "previousClose": 234.54
     },
     {
       "symbol": "LYFT",
@@ -62,7 +63,8 @@
       "avgCost": 16.22,
       "currentPrice": 16.22,
       "type": "stock",
-      "boughtAt": "2026-12-25"
+      "boughtAt": "2026-12-25",
+      "previousClose": 16.22
     },
     {
       "symbol": "SPY",
@@ -70,7 +72,8 @@
       "avgCost": 740.23,
       "currentPrice": 740.23,
       "type": "etf",
-      "boughtAt": "2026-12-25"
+      "boughtAt": "2026-12-25",
+      "previousClose": 740.23
     }
   ],
   "trades": [
@@ -3454,8 +3457,8 @@
       "cash": 52.83,
       "positionsValue": 7951.46,
       "positionCount": 8,
-      "tradesExecuted": 6,
-      "session": "open"
+      "tradesExecuted": 0,
+      "session": "close"
     }
   ]
 }
