@@ -1,98 +1,75 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 3219.409628184889,
+  "cash": 54.099993765404406,
   "positions": [
     {
       "symbol": "VG",
       "shares": 81.59275496081916,
       "avgCost": 10.53,
-      "currentPrice": 11.55,
+      "currentPrice": 11.69,
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 11.56
     },
     {
-      "symbol": "ANF",
-      "shares": 4.975221494129179,
-      "avgCost": 193.04,
-      "currentPrice": 193.04,
-      "type": "stock",
-      "boughtAt": "2026-12-29"
-    },
-    {
-      "symbol": "KSS",
-      "shares": 42.45874258296625,
-      "avgCost": 22.62,
-      "currentPrice": 22.62,
-      "type": "stock",
-      "boughtAt": "2026-12-29"
-    },
-    {
-      "symbol": "TECK",
-      "shares": 19.492931951018807,
-      "avgCost": 49.27,
-      "currentPrice": 49.27,
-      "type": "stock",
-      "boughtAt": "2026-12-29"
-    },
-    {
       "symbol": "SMCI",
       "shares": 35.93029394787492,
       "avgCost": 26.73,
-      "currentPrice": 26.73,
+      "currentPrice": 26.625,
       "type": "stock",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "INSW",
+      "shares": 8.33864923972386,
+      "avgCost": 115.35,
+      "currentPrice": 115.35,
+      "type": "stock",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "APLD",
+      "shares": 79.73003894248569,
+      "avgCost": 12.064,
+      "currentPrice": 12.064,
+      "type": "stock",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "QBTS",
+      "shares": 104.83522504655555,
+      "avgCost": 9.175,
+      "currentPrice": 9.175,
+      "type": "stock",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "XLE",
+      "shares": 17.053377568536533,
+      "avgCost": 62.6701,
+      "currentPrice": 62.6701,
+      "type": "etf",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "ARKG",
+      "shares": 23.180498374535116,
+      "avgCost": 46.105,
+      "currentPrice": 46.105,
+      "type": "etf",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "SOXX",
+      "shares": 7.288519333068743,
+      "avgCost": 141.03,
+      "currentPrice": 141.03,
+      "type": "etf",
       "boughtAt": "2026-12-29"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-06",
-      "symbol": "SOXX",
-      "action": "BUY",
-      "shares": 8.7144,
-      "price": 137.07,
-      "total": 1194.48,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-06",
-      "symbol": "QQQ",
-      "action": "BUY",
-      "shares": 1.8067,
-      "price": 661.1399,
-      "total": 1194.48,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-06",
-      "symbol": "XLE",
-      "action": "BUY",
-      "shares": 2.086,
-      "price": 61.9395,
-      "total": 129.21,
-      "reason": "Rebalance: 11.1% drift"
-    },
-    {
-      "date": "2026-11-09",
-      "symbol": "PENG",
-      "action": "SELL",
-      "shares": 24.9834,
-      "price": 45.67,
-      "total": 1140.99,
-      "realizedPnL": 65.96,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-09",
-      "symbol": "EXTR",
-      "action": "SELL",
-      "shares": 43.5237,
-      "price": 25.04,
-      "total": 1089.83,
-      "realizedPnL": 14.8,
-      "reason": "Dropped out of top 8 picks"
-    },
     {
       "date": "2026-11-09",
       "symbol": "SKHY",
@@ -1911,38 +1888,86 @@
     {
       "date": "2026-12-29",
       "symbol": "ANF",
-      "action": "BUY",
+      "action": "SELL",
       "shares": 4.9752,
-      "price": 193.04,
-      "total": 960.42,
-      "reason": "Top 5 stock pick"
+      "price": 191.81,
+      "total": 954.3,
+      "realizedPnL": -6.12,
+      "reason": "Dropped out of top 8 picks"
     },
     {
       "date": "2026-12-29",
       "symbol": "KSS",
-      "action": "BUY",
+      "action": "SELL",
       "shares": 42.4587,
-      "price": 22.62,
-      "total": 960.42,
-      "reason": "Top 5 stock pick"
+      "price": 23.04,
+      "total": 978.25,
+      "realizedPnL": 17.83,
+      "reason": "Dropped out of top 8 picks"
     },
     {
       "date": "2026-12-29",
       "symbol": "TECK",
-      "action": "BUY",
+      "action": "SELL",
       "shares": 19.4929,
-      "price": 49.27,
-      "total": 960.42,
+      "price": 48.895,
+      "total": 953.11,
+      "realizedPnL": -7.31,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "INSW",
+      "action": "BUY",
+      "shares": 8.3386,
+      "price": 115.35,
+      "total": 961.86,
       "reason": "Top 5 stock pick"
     },
     {
       "date": "2026-12-29",
-      "symbol": "SMCI",
+      "symbol": "APLD",
       "action": "BUY",
-      "shares": 35.9303,
-      "price": 26.73,
-      "total": 960.42,
+      "shares": 79.73,
+      "price": 12.064,
+      "total": 961.86,
       "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "QBTS",
+      "action": "BUY",
+      "shares": 104.8352,
+      "price": 9.175,
+      "total": 961.86,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "XLE",
+      "action": "BUY",
+      "shares": 17.0534,
+      "price": 62.6701,
+      "total": 1068.74,
+      "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "ARKG",
+      "action": "BUY",
+      "shares": 23.1805,
+      "price": 46.105,
+      "total": 1068.74,
+      "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "SOXX",
+      "action": "BUY",
+      "shares": 7.2885,
+      "price": 141.03,
+      "total": 1027.9,
+      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3441,11 +3466,11 @@
     },
     {
       "date": "2026-12-29",
-      "totalValue": 8003.47,
-      "cash": 3219.41,
-      "positionsValue": 4784.06,
-      "positionCount": 5,
-      "tradesExecuted": 4,
+      "totalValue": 8015.53,
+      "cash": 54.1,
+      "positionsValue": 7961.43,
+      "positionCount": 8,
+      "tradesExecuted": 9,
       "session": "open"
     }
   ]
