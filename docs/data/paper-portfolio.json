@@ -1,7 +1,7 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 7061.076657091677,
+  "cash": 3219.409628184889,
   "positions": [
     {
       "symbol": "VG",
@@ -11,45 +11,41 @@
       "type": "stock",
       "boughtAt": "2026-12-15",
       "previousClose": 11.56
+    },
+    {
+      "symbol": "ANF",
+      "shares": 4.975221494129179,
+      "avgCost": 193.04,
+      "currentPrice": 193.04,
+      "type": "stock",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "KSS",
+      "shares": 42.45874258296625,
+      "avgCost": 22.62,
+      "currentPrice": 22.62,
+      "type": "stock",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "TECK",
+      "shares": 19.492931951018807,
+      "avgCost": 49.27,
+      "currentPrice": 49.27,
+      "type": "stock",
+      "boughtAt": "2026-12-29"
+    },
+    {
+      "symbol": "SMCI",
+      "shares": 35.93029394787492,
+      "avgCost": 26.73,
+      "currentPrice": 26.73,
+      "type": "stock",
+      "boughtAt": "2026-12-29"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-06",
-      "symbol": "CECO",
-      "action": "BUY",
-      "shares": 25.6756,
-      "price": 41.87,
-      "total": 1075.04,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-06",
-      "symbol": "PENG",
-      "action": "BUY",
-      "shares": 24.9834,
-      "price": 43.03,
-      "total": 1075.04,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-06",
-      "symbol": "EXTR",
-      "action": "BUY",
-      "shares": 43.5237,
-      "price": 24.7,
-      "total": 1075.04,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-06",
-      "symbol": "SKHY",
-      "action": "BUY",
-      "shares": 8.3365,
-      "price": 128.955,
-      "total": 1075.04,
-      "reason": "Top 5 stock pick"
-    },
     {
       "date": "2026-11-06",
       "symbol": "SOXX",
@@ -1911,6 +1907,42 @@
       "total": 1003.8,
       "realizedPnL": 0,
       "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "ANF",
+      "action": "BUY",
+      "shares": 4.9752,
+      "price": 193.04,
+      "total": 960.42,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "KSS",
+      "action": "BUY",
+      "shares": 42.4587,
+      "price": 22.62,
+      "total": 960.42,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "TECK",
+      "action": "BUY",
+      "shares": 19.4929,
+      "price": 49.27,
+      "total": 960.42,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "SMCI",
+      "action": "BUY",
+      "shares": 35.9303,
+      "price": 26.73,
+      "total": 960.42,
+      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3406,6 +3438,15 @@
       "positionCount": 1,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2026-12-29",
+      "totalValue": 8003.47,
+      "cash": 3219.41,
+      "positionsValue": 4784.06,
+      "positionCount": 5,
+      "tradesExecuted": 4,
+      "session": "open"
     }
   ]
 }
