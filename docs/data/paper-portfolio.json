@@ -1,13 +1,13 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 54.15867021055351,
+  "cash": 69.10736137141453,
   "positions": [
     {
       "symbol": "SMCI",
       "shares": 35.93029394787492,
       "avgCost": 26.73,
-      "currentPrice": 26.07,
+      "currentPrice": 25.565,
       "type": "stock",
       "boughtAt": "2026-12-29",
       "previousClose": 26.4199
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 17.053377568536533,
       "avgCost": 62.6701,
-      "currentPrice": 62.67,
+      "currentPrice": 62.9,
       "type": "etf",
       "boughtAt": "2026-12-29",
       "previousClose": 62.875
@@ -25,116 +25,55 @@
       "symbol": "SOXX",
       "shares": 7.288519333068743,
       "avgCost": 141.03,
-      "currentPrice": 137.82,
+      "currentPrice": 136.15,
       "type": "etf",
       "boughtAt": "2026-12-29",
       "previousClose": 139.7268
     },
     {
-      "symbol": "CRWD",
-      "shares": 3.414187739594268,
-      "avgCost": 278.6842,
-      "currentPrice": 272.1,
-      "type": "stock",
-      "boughtAt": "2026-12-30",
-      "previousClose": 278.6842
-    },
-    {
       "symbol": "NVDA",
       "shares": 6.8775899299478604,
       "avgCost": 138.345,
-      "currentPrice": 136.67,
+      "currentPrice": 135.32,
       "type": "stock",
       "boughtAt": "2026-12-30",
       "previousClose": 138.345
     },
     {
-      "symbol": "DDOG",
-      "shares": 4.5792673927165115,
-      "avgCost": 207.78,
-      "currentPrice": 202.44,
-      "type": "stock",
-      "boughtAt": "2026-12-30",
-      "previousClose": 207.78
-    },
-    {
-      "symbol": "AVPT",
-      "shares": 44.22403805989481,
-      "avgCost": 21.515,
-      "currentPrice": 22.04,
-      "type": "stock",
-      "boughtAt": "2026-12-30",
-      "previousClose": 21.515
-    },
-    {
       "symbol": "DRAM",
       "shares": 26.92346242806159,
       "avgCost": 38.22,
-      "currentPrice": 37.69,
+      "currentPrice": 37.588,
       "type": "etf",
       "boughtAt": "2026-12-30",
       "previousClose": 38.22
+    },
+    {
+      "symbol": "VG",
+      "shares": 81.58676629788097,
+      "avgCost": 11.4801,
+      "currentPrice": 11.4801,
+      "type": "stock",
+      "boughtAt": "2026-12-31"
+    },
+    {
+      "symbol": "SKHY",
+      "shares": 8.104388991747888,
+      "avgCost": 115.57,
+      "currentPrice": 115.57,
+      "type": "stock",
+      "boughtAt": "2026-12-31"
+    },
+    {
+      "symbol": "APLD",
+      "shares": 88.18357788371512,
+      "avgCost": 10.6213,
+      "currentPrice": 10.6213,
+      "type": "stock",
+      "boughtAt": "2026-12-31"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-10",
-      "symbol": "FPS",
-      "action": "SELL",
-      "shares": 51.6864,
-      "price": 21.86,
-      "total": 1129.87,
-      "realizedPnL": -1.55,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-10",
-      "symbol": "SMTC",
-      "action": "SELL",
-      "shares": 9.7789,
-      "price": 113.05,
-      "total": 1105.5,
-      "realizedPnL": -25.91,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-10",
-      "symbol": "STRL",
-      "action": "SELL",
-      "shares": 3.9229,
-      "price": 294.89,
-      "total": 1156.82,
-      "realizedPnL": 25.4,
-      "reason": "Dropped out of top 8 picks"
-    },
-    {
-      "date": "2026-11-10",
-      "symbol": "XBI",
-      "action": "SELL",
-      "shares": 8.0818,
-      "price": 155.375,
-      "total": 1255.71,
-      "realizedPnL": -1.41,
-      "reason": "Dropped out of top 5 picks"
-    },
-    {
-      "date": "2026-11-10",
-      "symbol": "ASX",
-      "action": "BUY",
-      "shares": 31.4214,
-      "price": 35.7,
-      "total": 1121.74,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-10",
-      "symbol": "EMBJ",
-      "action": "BUY",
-      "shares": 13.7418,
-      "price": 81.63,
-      "total": 1121.74,
-      "reason": "Top 5 stock pick"
-    },
     {
       "date": "2026-11-10",
       "symbol": "SMCI",
@@ -1976,6 +1915,63 @@
       "price": 38.22,
       "total": 1029.01,
       "reason": "Top 3 ETF pick"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "CRWD",
+      "action": "SELL",
+      "shares": 3.4142,
+      "price": 270,
+      "total": 921.83,
+      "realizedPnL": -29.65,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "DDOG",
+      "action": "SELL",
+      "shares": 4.5793,
+      "price": 206,
+      "total": 943.33,
+      "realizedPnL": -8.15,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "AVPT",
+      "action": "SELL",
+      "shares": 44.224,
+      "price": 21.7,
+      "total": 959.66,
+      "realizedPnL": 8.18,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "VG",
+      "action": "BUY",
+      "shares": 81.5868,
+      "price": 11.4801,
+      "total": 936.62,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "SKHY",
+      "action": "BUY",
+      "shares": 8.1044,
+      "price": 115.57,
+      "total": 936.62,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "APLD",
+      "action": "BUY",
+      "shares": 88.1836,
+      "price": 10.6213,
+      "total": 936.62,
+      "reason": "Top 5 stock pick"
     }
   ],
   "history": [
@@ -3492,11 +3488,11 @@
     },
     {
       "date": "2026-12-31",
-      "totalValue": 7849.53,
-      "cash": 54.16,
-      "positionsValue": 7795.37,
+      "totalValue": 7805.2,
+      "cash": 69.11,
+      "positionsValue": 7736.09,
       "positionCount": 8,
-      "tradesExecuted": 0,
+      "tradesExecuted": 6,
       "session": "open"
     }
   ]
