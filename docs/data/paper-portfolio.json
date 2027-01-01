@@ -1,7 +1,7 @@
 {
   "startingCapital": 10000,
   "startDate": "2026-05-10",
-  "cash": 69.10736137141453,
+  "cash": 53.58234510663465,
   "positions": [
     {
       "symbol": "SMCI",
@@ -40,15 +40,6 @@
       "previousClose": 135.32
     },
     {
-      "symbol": "DRAM",
-      "shares": 26.92346242806159,
-      "avgCost": 38.22,
-      "currentPrice": 37.32,
-      "type": "etf",
-      "boughtAt": "2026-12-30",
-      "previousClose": 37.588
-    },
-    {
       "symbol": "VG",
       "shares": 81.58676629788097,
       "avgCost": 11.4801,
@@ -58,15 +49,6 @@
       "previousClose": 11.4801
     },
     {
-      "symbol": "SKHY",
-      "shares": 8.104388991747888,
-      "avgCost": 115.57,
-      "currentPrice": 115.24,
-      "type": "stock",
-      "boughtAt": "2026-12-31",
-      "previousClose": 115.57
-    },
-    {
       "symbol": "APLD",
       "shares": 88.18357788371512,
       "avgCost": 10.6213,
@@ -74,45 +56,25 @@
       "type": "stock",
       "boughtAt": "2026-12-31",
       "previousClose": 10.6213
+    },
+    {
+      "symbol": "GCT",
+      "shares": 14.474240328741582,
+      "avgCost": 64.68,
+      "currentPrice": 64.68,
+      "type": "stock",
+      "boughtAt": "2027-01-01"
+    },
+    {
+      "symbol": "SLV",
+      "shares": 26.77003831254429,
+      "avgCost": 38.03,
+      "currentPrice": 38.03,
+      "type": "etf",
+      "boughtAt": "2027-01-01"
     }
   ],
   "trades": [
-    {
-      "date": "2026-11-10",
-      "symbol": "SMCI",
-      "action": "BUY",
-      "shares": 39.75,
-      "price": 28.22,
-      "total": 1121.74,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-10",
-      "symbol": "TGTX",
-      "action": "BUY",
-      "shares": 17.031,
-      "price": 65.865,
-      "total": 1121.74,
-      "reason": "Top 5 stock pick"
-    },
-    {
-      "date": "2026-11-10",
-      "symbol": "SCHD",
-      "action": "BUY",
-      "shares": 35.1334,
-      "price": 35.4757,
-      "total": 1246.38,
-      "reason": "Top 3 ETF pick"
-    },
-    {
-      "date": "2026-11-10",
-      "symbol": "NVDA",
-      "action": "BUY",
-      "shares": 0.664,
-      "price": 170.73,
-      "total": 113.37,
-      "reason": "Rebalance: 10.1% drift"
-    },
     {
       "date": "2026-11-11",
       "symbol": "NVDA",
@@ -1975,6 +1937,44 @@
       "price": 10.6213,
       "total": 936.62,
       "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "DRAM",
+      "action": "SELL",
+      "shares": 26.9235,
+      "price": 37.32,
+      "total": 1004.78,
+      "realizedPnL": -24.23,
+      "reason": "Dropped out of top 5 picks"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "SKHY",
+      "action": "SELL",
+      "shares": 8.1044,
+      "price": 115.24,
+      "total": 933.95,
+      "realizedPnL": -2.67,
+      "reason": "Dropped out of top 8 picks"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "GCT",
+      "action": "BUY",
+      "shares": 14.4742,
+      "price": 64.68,
+      "total": 936.19,
+      "reason": "Top 5 stock pick"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "SLV",
+      "action": "BUY",
+      "shares": 26.77,
+      "price": 38.03,
+      "total": 1018.06,
+      "reason": "Top 3 ETF pick"
     }
   ],
   "history": [
@@ -3501,10 +3501,10 @@
     {
       "date": "2027-01-01",
       "totalValue": 7801.62,
-      "cash": 69.11,
-      "positionsValue": 7732.51,
+      "cash": 53.58,
+      "positionsValue": 7748.03,
       "positionCount": 8,
-      "tradesExecuted": 0,
+      "tradesExecuted": 4,
       "session": "open"
     }
   ]
