@@ -10,7 +10,7 @@
       "currentPrice": 25.65,
       "type": "stock",
       "boughtAt": "2026-12-29",
-      "previousClose": 25.565
+      "previousClose": 25.65
     },
     {
       "symbol": "XLE",
@@ -19,7 +19,7 @@
       "currentPrice": 62.74,
       "type": "etf",
       "boughtAt": "2026-12-29",
-      "previousClose": 62.9
+      "previousClose": 62.74
     },
     {
       "symbol": "SOXX",
@@ -28,7 +28,7 @@
       "currentPrice": 135.67,
       "type": "etf",
       "boughtAt": "2026-12-29",
-      "previousClose": 136.15
+      "previousClose": 135.67
     },
     {
       "symbol": "NVDA",
@@ -37,7 +37,7 @@
       "currentPrice": 134.85,
       "type": "stock",
       "boughtAt": "2026-12-30",
-      "previousClose": 135.32
+      "previousClose": 134.85
     },
     {
       "symbol": "VG",
@@ -46,7 +46,7 @@
       "currentPrice": 11.54,
       "type": "stock",
       "boughtAt": "2026-12-31",
-      "previousClose": 11.4801
+      "previousClose": 11.54
     },
     {
       "symbol": "APLD",
@@ -55,7 +55,7 @@
       "currentPrice": 10.71,
       "type": "stock",
       "boughtAt": "2026-12-31",
-      "previousClose": 10.6213
+      "previousClose": 10.71
     },
     {
       "symbol": "GCT",
@@ -63,7 +63,8 @@
       "avgCost": 64.68,
       "currentPrice": 64.68,
       "type": "stock",
-      "boughtAt": "2027-01-01"
+      "boughtAt": "2027-01-01",
+      "previousClose": 64.68
     },
     {
       "symbol": "SLV",
@@ -71,7 +72,8 @@
       "avgCost": 38.03,
       "currentPrice": 38.03,
       "type": "etf",
-      "boughtAt": "2027-01-01"
+      "boughtAt": "2027-01-01",
+      "previousClose": 38.03
     }
   ],
   "trades": [
@@ -3504,8 +3506,8 @@
       "cash": 53.58,
       "positionsValue": 7748.03,
       "positionCount": 8,
-      "tradesExecuted": 4,
-      "session": "open"
+      "tradesExecuted": 0,
+      "session": "close"
     }
   ]
 }
