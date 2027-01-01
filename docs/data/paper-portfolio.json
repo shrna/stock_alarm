@@ -7,7 +7,7 @@
       "symbol": "SMCI",
       "shares": 35.93029394787492,
       "avgCost": 26.73,
-      "currentPrice": 25.475,
+      "currentPrice": 25.65,
       "type": "stock",
       "boughtAt": "2026-12-29",
       "previousClose": 25.565
@@ -16,7 +16,7 @@
       "symbol": "XLE",
       "shares": 17.053377568536533,
       "avgCost": 62.6701,
-      "currentPrice": 62.655,
+      "currentPrice": 62.74,
       "type": "etf",
       "boughtAt": "2026-12-29",
       "previousClose": 62.9
@@ -25,7 +25,7 @@
       "symbol": "SOXX",
       "shares": 7.288519333068743,
       "avgCost": 141.03,
-      "currentPrice": 134.5501,
+      "currentPrice": 135.67,
       "type": "etf",
       "boughtAt": "2026-12-29",
       "previousClose": 136.15
@@ -34,7 +34,7 @@
       "symbol": "NVDA",
       "shares": 6.8775899299478604,
       "avgCost": 138.345,
-      "currentPrice": 134.03,
+      "currentPrice": 134.85,
       "type": "stock",
       "boughtAt": "2026-12-30",
       "previousClose": 135.32
@@ -43,7 +43,7 @@
       "symbol": "DRAM",
       "shares": 26.92346242806159,
       "avgCost": 38.22,
-      "currentPrice": 37.035,
+      "currentPrice": 37.32,
       "type": "etf",
       "boughtAt": "2026-12-30",
       "previousClose": 37.588
@@ -52,7 +52,7 @@
       "symbol": "VG",
       "shares": 81.58676629788097,
       "avgCost": 11.4801,
-      "currentPrice": 11.605,
+      "currentPrice": 11.54,
       "type": "stock",
       "boughtAt": "2026-12-31",
       "previousClose": 11.4801
@@ -61,7 +61,7 @@
       "symbol": "SKHY",
       "shares": 8.104388991747888,
       "avgCost": 115.57,
-      "currentPrice": 114.32,
+      "currentPrice": 115.24,
       "type": "stock",
       "boughtAt": "2026-12-31",
       "previousClose": 115.57
@@ -70,7 +70,7 @@
       "symbol": "APLD",
       "shares": 88.18357788371512,
       "avgCost": 10.6213,
-      "currentPrice": 10.525,
+      "currentPrice": 10.71,
       "type": "stock",
       "boughtAt": "2026-12-31",
       "previousClose": 10.6213
@@ -3497,6 +3497,15 @@
       "positionCount": 8,
       "tradesExecuted": 0,
       "session": "close"
+    },
+    {
+      "date": "2027-01-01",
+      "totalValue": 7801.62,
+      "cash": 69.11,
+      "positionsValue": 7732.51,
+      "positionCount": 8,
+      "tradesExecuted": 0,
+      "session": "open"
     }
   ]
 }
